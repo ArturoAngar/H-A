@@ -32,87 +32,71 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16670_2-e3c34e2f2c1b6ddfe317919235498444-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MAN 100ML EDT",
-    "url": "https://ufra.com.mx/giorgio-armani-noir-kogane-100ml-edp-le415700.html",
+    "name": "ABERCROMBIE & FITCH 100% PASSION MAN 100ML EDT",
+    "url": "https://ufra.com.mx/lancome-storm-roses-absolue-les-parfums-100ml-edp-le827000.html",
     "description": "",
     "shape": "bottle",
     "category": "fragancias",
     "gender": "unisex",
     "price": "$2,580",
     "providerPrice": "$1,550",
-    "regularPrice": "$8,900",
+    "regularPrice": "$6,990",
     "salePrice": "$2,580",
     "profit": "$1,030",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16601_2-9f8ae75ba58a8b459d17914422173353-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16670_2-e3c34e2f2c1b6ddfe317919235498444-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT WOMAN 100ML EDP",
-    "url": "https://ufra.com.mx/rabanne-million-gold-for-her-pure-diamonds-90ml-edp-65228861.html",
+    "name": "ABERCROMBIE & FITCH 100% PASSION WOMAN 100ML EDP",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$3,780",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/mon-guerlain-intense-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH 100% PASSION WOMAN 100ML EDP",
+    "url": "https://ufra.com.mx/lancome-rose-on-the-moon-absolue-les-parfums-100ml-edp-le826800.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$6,990",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC SELF MAN 100ML EDT",
+    "url": "https://ufra.com.mx/yves-saint-laurent-wild-leather-125ml-edp-lc518300.html",
     "description": "",
     "shape": "bottle",
     "category": "fragancias",
     "gender": "women",
     "price": "$2,580",
     "providerPrice": "$1,550",
-    "regularPrice": "$3,700",
+    "regularPrice": "$7,300",
     "salePrice": "$2,580",
     "profit": "$1,030",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16902_2-ea3f0a9a3078e4355817914552134775-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16811_2-69e9360c9e3c6726f817914585553041-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC WOMAN 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,550",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,550",
-    "salePrice": "$1,550",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/shakira-dance-80ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16651_2-34649b9a4965801eab17914523082286-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MAN 100ML EDT",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,550",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,550",
-    "salePrice": "$1,550",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/shakira-dance-midnight-muse-80ml-edt-set.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16601_2-9f8ae75ba58a8b459d17914422173353-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT WOMAN 100ML EDP",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$1,750",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,750",
-    "salePrice": "$1,750",
-    "profit": "$200",
-    "margin": "11.4%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/bharara-rohit-noir-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16962_2-a60ff45dafc2f7cc5017914555206826-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH 100% PASSION WOMAN 100ML EDP",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT MAN 100ML EDP",
     "url": "https://ufra.com.mx/giorgio-armani-cypres-pantelleria-100ml-edt-lc813900.html",
     "description": "",
     "shape": "bottle",
@@ -125,39 +109,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,030",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC WOMAN 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,550",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,550",
-    "salePrice": "$1,550",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/ferrioni-red-terrier-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16651_2-34649b9a4965801eab17914523082286-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT WOMAN 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$2,750",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/montblanc-legend-spirit-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/17028_2-33707869320ed0473617932355138261-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/51703_2-91604bc0d10babe3ca17932506327107-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH 100% PASSION WOMAN 100ML EDP",
@@ -192,71 +144,135 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT MAN 100ML EDT",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC SELF MAN 100ML EDT",
+    "url": "https://ufra.com.mx/perry-ellis-red-sky-100ml-edt-101101277.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$1,550",
+    "providerPrice": "$1,550",
+    "regularPrice": "$1,550",
+    "salePrice": "$1,550",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16811_2-69e9360c9e3c6726f817914585553041-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC WOMAN 100ML EDP",
+    "url": "https://ufra.com.mx/jean-paul-gaultier-le-male-elixir-absolu-200ml-parfum-intense-65214879.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$5,060",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16651_2-34649b9a4965801eab17914523082286-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT WOMAN 100ML EDP",
+    "url": "https://ufra.com.mx/yves-saint-laurent-supreme-bouquet-125ml-edp-l8249702.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$7,300",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16962_2-a60ff45dafc2f7cc5017914555206826-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT WOMAN 100ML EDP",
     "category": "fragancias",
     "gender": "men",
-    "price": "$1,620",
+    "price": "$1,550",
     "providerPrice": "$1,550",
-    "regularPrice": "$1,620",
-    "salePrice": "$1,620",
-    "profit": "$70",
-    "margin": "4.3%",
+    "regularPrice": "$1,550",
+    "salePrice": "$1,550",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
-    "url": "https://ufra.com.mx/halloween-man-rock-on-125ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16952_2-f5ed6f750eb3ebb0ed17914555182626-480-0.webp"
+    "url": "https://ufra.com.mx/liz-claiborne-curve-125ml-colonia.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/17028_2-33707869320ed0473617932355138261-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SELF MAN 100ML EDT",
+    "name": "ABERCROMBIE & FITCH 100% PASSION WOMAN 100ML EDP",
+    "url": "https://ufra.com.mx/carolina-herrera-bad-boy-cobalt-absolute-100ml-edp-65227863.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$3,590",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AWAY MAN 100ML EDT",
     "category": "fragancias",
     "gender": "men",
     "price": "$2,580",
     "providerPrice": "$1,550",
-    "regularPrice": "$3,800",
+    "regularPrice": "$2,950",
     "salePrice": "$2,580",
     "profit": "$1,030",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
-    "url": "https://ufra.com.mx/loewe-7-150ml-edt-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16811_2-69e9360c9e3c6726f817914585553041-480-0.webp"
+    "url": "https://ufra.com.mx/loewe-agua-mar-de-coral-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16970_2-79b0acdfa0d4681edf17914585600604-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT MAN 100ML EDT",
-    "url": "https://ufra.com.mx/giorgio-armani-figuier-eden-50ml-edt-lb545401.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$4,400",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16952_2-f5ed6f750eb3ebb0ed17914555182626-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SELF MAN 100ML EDT",
-    "url": "https://ufra.com.mx/giorgio-armani-the-yulong-100ml-set-lf242000.html",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT WOMAN 100ML EDP",
+    "url": "https://ufra.com.mx/giorgio-armani-noir-kogane-100ml-edp-le415700.html",
     "description": "",
     "shape": "bottle",
     "category": "fragancias",
     "gender": "unisex",
     "price": "$2,580",
     "providerPrice": "$1,550",
-    "regularPrice": "$5,800",
+    "regularPrice": "$8,900",
     "salePrice": "$2,580",
     "profit": "$1,030",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16811_2-69e9360c9e3c6726f817914585553041-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/17028_2-33707869320ed0473617932355138261-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MAN 100ML EDT",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT MAN 100ML EDT",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,550",
+    "providerPrice": "$1,550",
+    "regularPrice": "$1,550",
+    "salePrice": "$1,550",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/shakira-dance-midnight-muse-80ml-edt-set.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16802_2-43570d5a1f53b6ddee17914555241008-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT MAN 100ML EDP",
     "category": "fragancias",
     "gender": "women",
     "price": "$2,580",
@@ -269,55 +285,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/loewe-001-woman-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16601_2-9f8ae75ba58a8b459d17914422173353-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH 100% PASSION MAN 100ML EDT",
-    "url": "https://ufra.com.mx/lancome-storm-roses-absolue-les-parfums-100ml-edp-le827000.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$6,990",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16670_2-e3c34e2f2c1b6ddfe317919235498444-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT WOMAN 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$2,450",
-    "providerPrice": "$1,550",
-    "regularPrice": "$2,450",
-    "salePrice": "$2,450",
-    "profit": "$900",
-    "margin": "36.7%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/rabanne-xs-pour-homme-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16902_2-ea3f0a9a3078e4355817914552134775-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AWAY MAN 100ML EDT",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,845",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,845",
-    "salePrice": "$1,845",
-    "profit": "$295",
-    "margin": "16.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/elizabeth-taylor-white-diamonds-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16970_2-79b0acdfa0d4681edf17914585600604-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/51703_2-91604bc0d10babe3ca17932506327107-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH AUTHENTIC MAN 100ML EDT",
@@ -352,7 +320,7 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16601_2-9f8ae75ba58a8b459d17914422173353-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MAN 100ML EDT",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT MAN 100ML EDT",
     "url": "https://ufra.com.mx/nishane-hundred-silent-ways-100ml-extracto-de-perfume-1855.html",
     "description": "",
     "shape": "bottle",
@@ -365,26 +333,10 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,030",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16601_2-9f8ae75ba58a8b459d17914422173353-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16802_2-43570d5a1f53b6ddee17914555241008-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT MAN 100ML EDT",
-    "url": "https://ufra.com.mx/valentino-anatomy-of-dreams-notte-d-oro-100ml-parfum-le990000.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$8,600",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16802_2-43570d5a1f53b6ddee17914555241008-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MAN 100ML EDT",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT WOMAN 100ML EDP",
     "category": "fragancias",
     "gender": "women",
     "price": "$1,550",
@@ -397,170 +349,10 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/set-antonio-banderas-her-secret-temptation-2pzs-2.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16601_2-9f8ae75ba58a8b459d17914422173353-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT WOMAN 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$3,800",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/loewe-esencia-150ml-edt-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/17028_2-33707869320ed0473617932355138261-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT MAN 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$3,800",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/loewe-esencia-150ml-edt-4.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/51703_2-91604bc0d10babe3ca17932506327107-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT WOMAN 100ML EDP",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$1,550",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,550",
-    "salePrice": "$1,550",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/banderas-her-golden-secret-80ml-edt-set.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16962_2-a60ff45dafc2f7cc5017914555206826-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16962_2-a60ff45dafc2f7cc5017914555206826-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT WOMAN 100ML EDP",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$1,550",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,550",
-    "salePrice": "$1,550",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/sabrina-carpenter-cherry-baby-75ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16902_2-ea3f0a9a3078e4355817914552134775-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT MAN 100ML EDP",
-    "url": "https://ufra.com.mx/yves-saint-laurent-caban-125ml-edp-l8231102.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$7,500",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/51703_2-91604bc0d10babe3ca17932506327107-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT WOMAN 100ML EDP",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$1,550",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,550",
-    "salePrice": "$1,550",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/paris-hilton-pink-rush-100ml-edp-set.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16902_2-ea3f0a9a3078e4355817914552134775-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT WOMAN 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,550",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,550",
-    "salePrice": "$1,550",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/liz-claiborne-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/17028_2-33707869320ed0473617932355138261-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT WOMAN 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,550",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,550",
-    "salePrice": "$1,550",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/banderas-king-of-seduction-absolute-200ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16962_2-a60ff45dafc2f7cc5017914555206826-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT WOMAN 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,550",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,550",
-    "salePrice": "$1,550",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/adidas-ice-dive-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16962_2-a60ff45dafc2f7cc5017914555206826-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AWAY MAN 100ML EDT",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$3,640",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/mon-guerlain-sparkling-bouquet-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16970_2-79b0acdfa0d4681edf17914585600604-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MAN 100ML EDT",
     "url": "https://ufra.com.mx/giorgio-armani-oud-royal-intense-100ml-edp-lf038300.html",
     "description": "",
     "shape": "bottle",
@@ -573,55 +365,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,030",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16601_2-9f8ae75ba58a8b459d17914422173353-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT MAN 100ML EDT",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,750",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,750",
-    "salePrice": "$1,750",
-    "profit": "$200",
-    "margin": "11.4%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/carlo-corinto-fare-follie-100ml-edt-set.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16952_2-f5ed6f750eb3ebb0ed17914555182626-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SELF MAN 100ML EDT",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,550",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,550",
-    "salePrice": "$1,550",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/elizabeth-taylor-passion-men-120ml-edc.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16811_2-69e9360c9e3c6726f817914585553041-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT MAN 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,550",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,550",
-    "salePrice": "$1,550",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/agatha-ruiz-de-la-prada-agatha-look-fun-80ml-edt-set.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/51703_2-91604bc0d10babe3ca17932506327107-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16902_2-ea3f0a9a3078e4355817914552134775-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH AUTHENTIC MAN 100ML EDT",
@@ -640,20 +384,228 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16601_2-9f8ae75ba58a8b459d17914422173353-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT WOMAN 100ML EDP",
-    "url": "https://ufra.com.mx/yves-saint-laurent-blouse-125ml-edp-l8249102.html",
+    "name": "ABERCROMBIE & FITCH 100% PASSION WOMAN 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,620",
+    "providerPrice": "$1,550",
+    "regularPrice": "$1,620",
+    "salePrice": "$1,620",
+    "profit": "$70",
+    "margin": "4.3%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/halloween-man-rock-on-125ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT MAN 100ML EDT",
+    "url": "https://ufra.com.mx/giorgio-armani-figuier-eden-50ml-edt-lb545401.html",
     "description": "",
     "shape": "bottle",
     "category": "fragancias",
     "gender": "unisex",
     "price": "$2,580",
     "providerPrice": "$1,550",
-    "regularPrice": "$7,500",
+    "regularPrice": "$4,400",
     "salePrice": "$2,580",
     "profit": "$1,030",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/17028_2-33707869320ed0473617932355138261-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16802_2-43570d5a1f53b6ddee17914555241008-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT MAN 100ML EDT",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,750",
+    "providerPrice": "$1,550",
+    "regularPrice": "$1,750",
+    "salePrice": "$1,750",
+    "profit": "$200",
+    "margin": "11.4%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/carlo-corinto-fare-follie-100ml-edt-set.html",
+    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16952_2-f5ed6f750eb3ebb0ed17914555182626-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH 100% PASSION WOMAN 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$2,450",
+    "providerPrice": "$1,550",
+    "regularPrice": "$2,450",
+    "salePrice": "$2,450",
+    "profit": "$900",
+    "margin": "36.7%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/ralph-lauren-safari-for-men-125ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AWAY MAN 100ML EDT",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,770",
+    "providerPrice": "$1,550",
+    "regularPrice": "$1,770",
+    "salePrice": "$1,770",
+    "profit": "$220",
+    "margin": "12.4%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/tommy-hilfiger-tommy-forever-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16970_2-79b0acdfa0d4681edf17914585600604-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT MAN 100ML EDT",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,550",
+    "providerPrice": "$1,550",
+    "regularPrice": "$1,550",
+    "salePrice": "$1,550",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/banderas-king-of-seduction-100ml-edt-set.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16952_2-f5ed6f750eb3ebb0ed17914555182626-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT MAN 100ML EDT",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,550",
+    "providerPrice": "$1,550",
+    "regularPrice": "$1,550",
+    "salePrice": "$1,550",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/liz-claiborne-curve-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16952_2-f5ed6f750eb3ebb0ed17914555182626-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT MAN 100ML EDT",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$8,150",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/tom-ford-neroli-portofino-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16952_2-f5ed6f750eb3ebb0ed17914555182626-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT MAN 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,550",
+    "providerPrice": "$1,550",
+    "regularPrice": "$1,550",
+    "salePrice": "$1,550",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/guess-seductive-noir-women-250ml-body-mist.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/51703_2-91604bc0d10babe3ca17932506327107-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT WOMAN 100ML EDP",
+    "url": "https://ufra.com.mx/yves-saint-laurent-cuir-75ml-edp-le149900.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$5,100",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/17028_2-33707869320ed0473617932355138261-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC SELF MAN 100ML EDT",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$1,750",
+    "providerPrice": "$1,550",
+    "regularPrice": "$1,750",
+    "salePrice": "$1,750",
+    "profit": "$200",
+    "margin": "11.4%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/bharara-rohit-noir-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16811_2-69e9360c9e3c6726f817914585553041-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AWAY MAN 100ML EDT",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$1,550",
+    "providerPrice": "$1,550",
+    "regularPrice": "$1,550",
+    "salePrice": "$1,550",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/banderas-her-golden-secret-80ml-edt-set.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16970_2-79b0acdfa0d4681edf17914585600604-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH 100% PASSION MAN 100ML EDT",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,550",
+    "providerPrice": "$1,550",
+    "regularPrice": "$1,550",
+    "salePrice": "$1,550",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/banderas-king-of-seduction-absolute-200ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16670_2-e3c34e2f2c1b6ddfe317919235498444-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH 100% PASSION WOMAN 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,550",
+    "providerPrice": "$1,550",
+    "regularPrice": "$1,550",
+    "salePrice": "$1,550",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/adidas-ice-dive-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT WOMAN 100ML EDP",
@@ -672,38 +624,6 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16962_2-a60ff45dafc2f7cc5017914555206826-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH 100% PASSION WOMAN 100ML EDP",
-    "url": "https://ufra.com.mx/perry-ellis-red-sky-100ml-edt-101101277.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$1,550",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,550",
-    "salePrice": "$1,550",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT MAN 100ML EDT",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$3,200",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/loewe-solo-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16802_2-43570d5a1f53b6ddee17914555241008-480-0.webp"
-  },
-  {
     "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT WOMAN 100ML EDP",
     "category": "fragancias",
     "gender": "women",
@@ -717,26 +637,26 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lattafa-ramz-gold-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16962_2-a60ff45dafc2f7cc5017914555206826-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16962_2-a60ff45dafc2f7cc5017914555206826-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT WOMAN 100ML EDP",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT WOMAN 100ML EDP",
     "category": "fragancias",
-    "gender": "men",
+    "gender": "women",
     "price": "$2,580",
     "providerPrice": "$1,550",
-    "regularPrice": "$2,850",
+    "regularPrice": "$4,455",
     "salePrice": "$2,580",
     "profit": "$1,030",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
-    "url": "https://ufra.com.mx/giorgio-armani-emporio-armani-stronger-with-you-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16902_2-ea3f0a9a3078e4355817914552134775-480-0.webp"
+    "url": "https://ufra.com.mx/rabanne-one-million-200ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/17028_2-33707869320ed0473617932355138261-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT MAN 100ML EDP",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT WOMAN 100ML EDP",
     "category": "fragancias",
     "gender": "men",
     "price": "$1,550",
@@ -748,43 +668,59 @@ window.UFRA_PRODUCTS = [
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
-    "url": "https://ufra.com.mx/set-antonio-banderas-the-secret-temptation-2pzs-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/51703_2-91604bc0d10babe3ca17932506327107-480-0.webp"
+    "url": "https://ufra.com.mx/agatha-ruiz-de-la-prada-look-80mledt-set.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16902_2-ea3f0a9a3078e4355817914552134775-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SELF MAN 100ML EDT",
+    "name": "ABERCROMBIE & FITCH 100% PASSION WOMAN 100ML EDP",
+    "url": "https://ufra.com.mx/lancome-6-am-rose-absolue-les-parfums-100ml-edp-le827300.html",
+    "description": "",
+    "shape": "bottle",
     "category": "fragancias",
-    "gender": "women",
+    "gender": "unisex",
     "price": "$2,580",
     "providerPrice": "$1,550",
-    "regularPrice": "$3,250",
+    "regularPrice": "$6,990",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH 100% PASSION MAN 100ML EDT",
+    "url": "https://ufra.com.mx/valentino-anatomy-of-dreams-notte-d-oro-100ml-parfum-le990000.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$8,600",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16670_2-e3c34e2f2c1b6ddfe317919235498444-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC MAN 100ML EDT",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$3,200",
     "salePrice": "$2,580",
     "profit": "$1,030",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
-    "url": "https://ufra.com.mx/guerlain-lhomme-ideal-extreme-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16811_2-69e9360c9e3c6726f817914585553041-480-0.webp"
+    "url": "https://ufra.com.mx/loewe-solo-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16601_2-9f8ae75ba58a8b459d17914422173353-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT WOMAN 100ML EDP",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$2,625",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/orientica-melodie-90ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/17028_2-33707869320ed0473617932355138261-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT MAN 100ML EDT",
+    "name": "ABERCROMBIE & FITCH 100% PASSION WOMAN 100ML EDP",
     "category": "fragancias",
     "gender": "men",
     "price": "$2,580",
@@ -797,60 +733,12 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/loewe-agua-ella-100ml-edt-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16802_2-43570d5a1f53b6ddee17914555241008-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH 100% PASSION WOMAN 100ML EDP",
-    "url": "https://ufra.com.mx/jean-paul-gaultier-le-male-elixir-absolu-200ml-parfum-intense-65214879.html",
-    "description": "",
-    "shape": "bottle",
     "category": "fragancias",
-    "gender": "unisex",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$5,060",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC WOMAN 100ML EDP",
-    "url": "https://ufra.com.mx/lancome-hot-as-rose-absolue-les-parfums-100ml-edp-le826900.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$6,990",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16651_2-34649b9a4965801eab17914523082286-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH 100% PASSION WOMAN 100ML EDP",
-    "url": "https://ufra.com.mx/yves-saint-laurent-supreme-bouquet-125ml-edp-l8249702.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$7,300",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SELF MAN 100ML EDT",
-    "category": "fragancias",
-    "gender": "men",
+    "gender": "women",
     "price": "$1,550",
     "providerPrice": "$1,550",
     "regularPrice": "$1,550",
@@ -860,27 +748,43 @@ window.UFRA_PRODUCTS = [
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
-    "url": "https://ufra.com.mx/rachelle-fijador-de-perfume-con-feromonas-15ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16811_2-69e9360c9e3c6726f817914585553041-480-0.webp"
+    "url": "https://ufra.com.mx/sabrina-carpenter-caramel-dream-75ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SELF MAN 100ML EDT",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT WOMAN 100ML EDP",
     "category": "fragancias",
-    "gender": "women",
-    "price": "$2,245",
+    "gender": "men",
+    "price": "$2,580",
     "providerPrice": "$1,550",
-    "regularPrice": "$2,245",
-    "salePrice": "$2,245",
-    "profit": "$695",
-    "margin": "31.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "regularPrice": "$3,490",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
-    "url": "https://ufra.com.mx/mugler-angel-standing-star-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16811_2-69e9360c9e3c6726f817914585553041-480-0.webp"
+    "url": "https://ufra.com.mx/giorgio-armani-emporio-armani-stronger-with-you-150ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16902_2-ea3f0a9a3078e4355817914552134775-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT MAN 100ML EDT",
+    "name": "ABERCROMBIE & FITCH 100% PASSION WOMAN 100ML EDP",
+    "url": "https://ufra.com.mx/rabanne-million-gold-for-her-pure-diamonds-90ml-edp-65228861.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$3,700",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AWAY MAN 100ML EDT",
     "category": "fragancias",
     "gender": "men",
     "price": "$2,450",
@@ -892,24 +796,56 @@ window.UFRA_PRODUCTS = [
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
-    "url": "https://ufra.com.mx/ralph-lauren-safari-for-men-125ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16952_2-f5ed6f750eb3ebb0ed17914555182626-480-0.webp"
+    "url": "https://ufra.com.mx/rabanne-xs-pour-homme-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16970_2-79b0acdfa0d4681edf17914585600604-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SELF MAN 100ML EDT",
+    "name": "ABERCROMBIE & FITCH 100% PASSION WOMAN 100ML EDP",
     "category": "fragancias",
     "gender": "women",
-    "price": "$1,645",
+    "price": "$1,550",
     "providerPrice": "$1,550",
-    "regularPrice": "$1,645",
-    "salePrice": "$1,645",
-    "profit": "$95",
-    "margin": "5.8%",
+    "regularPrice": "$1,550",
+    "salePrice": "$1,550",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
-    "url": "https://ufra.com.mx/mugler-alien-60ml-edp-refilable.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16811_2-69e9360c9e3c6726f817914585553041-480-0.webp"
+    "url": "https://ufra.com.mx/sabrina-carpenter-cherry-baby-75ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT WOMAN 100ML EDP",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$1,550",
+    "providerPrice": "$1,550",
+    "regularPrice": "$1,550",
+    "salePrice": "$1,550",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/paris-hilton-pink-rush-100ml-edp-set.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16902_2-ea3f0a9a3078e4355817914552134775-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT WOMAN 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$2,850",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/giorgio-armani-emporio-armani-stronger-with-you-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/17028_2-33707869320ed0473617932355138261-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT WOMAN 100ML EDP",
@@ -925,87 +861,167 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/vera-wang-rock-princess-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16902_2-ea3f0a9a3078e4355817914552134775-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16902_2-ea3f0a9a3078e4355817914552134775-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH 100% PASSION MAN 100ML EDT",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC WOMAN 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$2,950",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/loewe-agua-100ml-edt-4.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16651_2-34649b9a4965801eab17914523082286-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC SELF MAN 100ML EDT",
+    "url": "https://ufra.com.mx/nasomatto-pardon-30ml-extracto-de-perfume-1861.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$4,700",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16811_2-69e9360c9e3c6726f817914585553041-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT MAN 100ML EDT",
+    "url": "https://ufra.com.mx/carolina-herrera-swing-100ml-edp-65228055.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$3,570",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16952_2-f5ed6f750eb3ebb0ed17914555182626-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT WOMAN 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$3,800",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/loewe-7-150ml-edt-1.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16962_2-a60ff45dafc2f7cc5017914555206826-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AWAY MAN 100ML EDT",
+    "url": "https://ufra.com.mx/giorgio-armani-the-yulong-100ml-set-lf242000.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$5,800",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16970_2-79b0acdfa0d4681edf17914585600604-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT WOMAN 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,550",
+    "providerPrice": "$1,550",
+    "regularPrice": "$1,550",
+    "salePrice": "$1,550",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/elizabeth-taylor-passion-men-120ml-edc.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/17028_2-33707869320ed0473617932355138261-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH 100% PASSION WOMAN 100ML EDP",
     "category": "fragancias",
     "gender": "women",
     "price": "$2,580",
     "providerPrice": "$1,550",
-    "regularPrice": "$3,780",
+    "regularPrice": "$3,250",
     "salePrice": "$2,580",
     "profit": "$1,030",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
-    "url": "https://ufra.com.mx/mon-guerlain-intense-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16670_2-e3c34e2f2c1b6ddfe317919235498444-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT MAN 100ML EDT",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,770",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,770",
-    "salePrice": "$1,770",
-    "profit": "$220",
-    "margin": "12.4%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/tommy-hilfiger-tommy-forever-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16952_2-f5ed6f750eb3ebb0ed17914555182626-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH 100% PASSION MAN 100ML EDT",
-    "url": "https://ufra.com.mx/lancome-rose-on-the-moon-absolue-les-parfums-100ml-edp-le826800.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$6,990",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16670_2-e3c34e2f2c1b6ddfe317919235498444-480-0.webp"
+    "url": "https://ufra.com.mx/guerlain-lhomme-ideal-extreme-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT MAN 100ML EDP",
-    "url": "https://ufra.com.mx/carolina-herrera-bad-boy-cobalt-absolute-150ml-edp-65227861.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$4,485",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/51703_2-91604bc0d10babe3ca17932506327107-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AWAY MAN 100ML EDT",
     "category": "fragancias",
     "gender": "men",
-    "price": "$1,800",
+    "price": "$1,550",
     "providerPrice": "$1,550",
-    "regularPrice": "$1,800",
-    "salePrice": "$1,800",
-    "profit": "$250",
-    "margin": "13.9%",
+    "regularPrice": "$1,550",
+    "salePrice": "$1,550",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
-    "url": "https://ufra.com.mx/tous-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16970_2-79b0acdfa0d4681edf17914585600604-480-0.webp"
+    "url": "https://ufra.com.mx/rachelle-fijador-de-perfume-con-feromonas-15ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/51703_2-91604bc0d10babe3ca17932506327107-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT WOMAN 100ML EDP",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$2,360",
+    "providerPrice": "$1,550",
+    "regularPrice": "$2,360",
+    "salePrice": "$2,360",
+    "profit": "$810",
+    "margin": "34.3%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/mugler-angel-standing-star-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/17028_2-33707869320ed0473617932355138261-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT WOMAN 100ML EDP",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$1,730",
+    "providerPrice": "$1,550",
+    "regularPrice": "$1,730",
+    "salePrice": "$1,730",
+    "profit": "$180",
+    "margin": "10.4%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/mugler-alien-60ml-edp-refilable.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16962_2-a60ff45dafc2f7cc5017914555206826-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH AUTHENTIC SELF MAN 100ML EDT",
@@ -1027,22 +1043,6 @@ window.UFRA_PRODUCTS = [
     "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT MAN 100ML EDT",
     "category": "fragancias",
     "gender": "men",
-    "price": "$1,550",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,550",
-    "salePrice": "$1,550",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/banderas-king-of-seduction-100ml-edt-set.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16952_2-f5ed6f750eb3ebb0ed17914555182626-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SELF MAN 100ML EDT",
-    "category": "fragancias",
-    "gender": "men",
     "price": "$1,650",
     "providerPrice": "$1,550",
     "regularPrice": "$1,650",
@@ -1053,10 +1053,74 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-we-are-tribe-cool-90ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16811_2-69e9360c9e3c6726f817914585553041-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16952_2-f5ed6f750eb3ebb0ed17914555182626-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AWAY MAN 100ML EDT",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC WOMAN 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$3,200",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/loewe-pour-homme-100ml-edt-1.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16651_2-34649b9a4965801eab17914523082286-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH 100% PASSION WOMAN 100ML EDP",
+    "url": "https://ufra.com.mx/giorgio-armani-pivoine-suzhou-50ml-edt-la604602.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$4,400",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT WOMAN 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$3,600",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/loewe-001-man-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16962_2-a60ff45dafc2f7cc5017914555206826-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC MAN 100ML EDT",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$1,550",
+    "providerPrice": "$1,550",
+    "regularPrice": "$1,550",
+    "salePrice": "$1,550",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/perry-ellis-360-coral-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16601_2-9f8ae75ba58a8b459d17914422173353-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT MAN 100ML EDT",
     "category": "fragancias",
     "gender": "men",
     "price": "$1,550",
@@ -1068,8 +1132,8 @@ window.UFRA_PRODUCTS = [
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
-    "url": "https://ufra.com.mx/banderas-the-secret-200ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16970_2-79b0acdfa0d4681edf17914585600604-480-0.webp"
+    "url": "https://ufra.com.mx/ferrioni-electric-vibes-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16952_2-f5ed6f750eb3ebb0ed17914555182626-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH AUTHENTIC SELF WOMAN 100ML EDP",
@@ -1120,20 +1184,84 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16840_2-e4084154e74161978717914585580333-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SELF MAN 100ML EDT",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT MAN 100ML EDT",
     "category": "fragancias",
     "gender": "men",
     "price": "$2,580",
     "providerPrice": "$1,550",
-    "regularPrice": "$3,200",
+    "regularPrice": "$3,800",
     "salePrice": "$2,580",
     "profit": "$1,030",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
-    "url": "https://ufra.com.mx/loewe-pour-homme-100ml-edt-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16811_2-69e9360c9e3c6726f817914585553041-480-0.webp"
+    "url": "https://ufra.com.mx/loewe-esencia-150ml-edt-4.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16802_2-43570d5a1f53b6ddee17914555241008-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT WOMAN 100ML EDP",
+    "url": "https://ufra.com.mx/yves-saint-laurent-caban-125ml-edp-l8231102.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$7,500",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16902_2-ea3f0a9a3078e4355817914552134775-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC WOMAN 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,550",
+    "providerPrice": "$1,550",
+    "regularPrice": "$1,550",
+    "salePrice": "$1,550",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/agatha-ruiz-de-la-prada-agatha-look-fun-80ml-edt-set.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16651_2-34649b9a4965801eab17914523082286-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT MAN 100ML EDT",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,550",
+    "providerPrice": "$1,550",
+    "regularPrice": "$1,550",
+    "salePrice": "$1,550",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/set-antonio-banderas-the-secret-temptation-2pzs-1.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16802_2-43570d5a1f53b6ddee17914555241008-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT MAN 100ML EDT",
+    "url": "https://ufra.com.mx/carolina-herrera-bad-boy-cobalt-absolute-150ml-edp-65227861.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$4,485",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16802_2-43570d5a1f53b6ddee17914555241008-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT MAN 100ML EDP",
@@ -1168,7 +1296,7 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/51703_2-91604bc0d10babe3ca17932506327107-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT MAN 100ML EDP",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT MAN 100ML EDT",
     "url": "https://ufra.com.mx/ralph-lauren-polo-blue-parfum-200ml-edp-s4886100.html",
     "description": "",
     "shape": "bottle",
@@ -1181,23 +1309,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,030",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/51703_2-91604bc0d10babe3ca17932506327107-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT MAN 100ML EDT",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,550",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,550",
-    "salePrice": "$1,550",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/liz-claiborne-curve-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16952_2-f5ed6f750eb3ebb0ed17914555182626-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16802_2-43570d5a1f53b6ddee17914555241008-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT MAN 100ML EDP",
@@ -1232,7 +1344,7 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/51703_2-91604bc0d10babe3ca17932506327107-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT MAN 100ML EDP",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT WOMAN 100ML EDP",
     "url": "https://ufra.com.mx/giorgio-armani-mini-armani-prive-pivoine-suzhou-7-5ml-santal-dan-sha-7-5ml-jasmin-kusamono-7-5ml-the-yulong-7-5ml-vetivier-d-hiver-7-5ml-set-lf242100.html",
     "description": "",
     "shape": "bottle",
@@ -1245,87 +1357,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,030",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/51703_2-91604bc0d10babe3ca17932506327107-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC WOMAN 100ML EDP",
-    "url": "https://ufra.com.mx/yves-saint-laurent-rouge-velours-125ml-edp-lc595100.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$7,500",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16651_2-34649b9a4965801eab17914523082286-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH 100% PASSION WOMAN 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,550",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,550",
-    "salePrice": "$1,550",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/liz-claiborne-curve-125ml-colonia.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC WOMAN 100ML EDP",
-    "url": "https://ufra.com.mx/jean-paul-gaultier-le-beau-narcisse-125ml-edp-65228042.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$3,355",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16651_2-34649b9a4965801eab17914523082286-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT WOMAN 100ML EDP",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$4,455",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/rabanne-one-million-200ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16962_2-a60ff45dafc2f7cc5017914555206826-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT MAN 100ML EDT",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$8,150",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/tom-ford-neroli-portofino-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16952_2-f5ed6f750eb3ebb0ed17914555182626-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/17028_2-33707869320ed0473617932355138261-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT MAN 100ML EDP",
@@ -1344,23 +1376,39 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/51703_2-91604bc0d10babe3ca17932506327107-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AWAY MAN 100ML EDT",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC WOMAN 100ML EDP",
     "category": "fragancias",
     "gender": "men",
-    "price": "$2,180",
+    "price": "$2,580",
     "providerPrice": "$1,550",
-    "regularPrice": "$2,180",
-    "salePrice": "$2,180",
-    "profit": "$630",
-    "margin": "28.9%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "regularPrice": "$2,750",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
-    "url": "https://ufra.com.mx/giorgio-armani-code-refillable-50ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16970_2-79b0acdfa0d4681edf17914585600604-480-0.webp"
+    "url": "https://ufra.com.mx/montblanc-legend-spirit-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16651_2-34649b9a4965801eab17914523082286-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT WOMAN 100ML EDP",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT WOMAN 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$3,800",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/loewe-esencia-150ml-edt-1.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/17028_2-33707869320ed0473617932355138261-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT WOMAN 100ML EDP",
     "category": "fragancias",
     "gender": "men",
     "price": "$1,550",
@@ -1372,40 +1420,40 @@ window.UFRA_PRODUCTS = [
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
-    "url": "https://ufra.com.mx/agatha-ruiz-de-la-prada-look-80mledt-set.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16962_2-a60ff45dafc2f7cc5017914555206826-480-0.webp"
+    "url": "https://ufra.com.mx/liz-claiborne-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16902_2-ea3f0a9a3078e4355817914552134775-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SELF MAN 100ML EDT",
-    "url": "https://ufra.com.mx/giorgio-armani-pivoine-suzhou-50ml-edt-la604602.html",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT MAN 100ML EDP",
+    "url": "https://ufra.com.mx/yves-saint-laurent-blouse-125ml-edp-l8249102.html",
     "description": "",
     "shape": "bottle",
     "category": "fragancias",
     "gender": "unisex",
     "price": "$2,580",
     "providerPrice": "$1,550",
-    "regularPrice": "$4,400",
+    "regularPrice": "$7,500",
     "salePrice": "$2,580",
     "profit": "$1,030",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16811_2-69e9360c9e3c6726f817914585553041-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/51703_2-91604bc0d10babe3ca17932506327107-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT WOMAN 100ML EDP",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC WOMAN 100ML EDP",
     "category": "fragancias",
-    "gender": "men",
+    "gender": "women",
     "price": "$2,580",
     "providerPrice": "$1,550",
-    "regularPrice": "$2,950",
+    "regularPrice": "$2,750",
     "salePrice": "$2,580",
     "profit": "$1,030",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
-    "url": "https://ufra.com.mx/loewe-agua-100ml-edt-4.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16902_2-ea3f0a9a3078e4355817914552134775-480-0.webp"
+    "url": "https://ufra.com.mx/orientica-melodie-90ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16651_2-34649b9a4965801eab17914523082286-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT WOMAN 100ML EDP",
@@ -1424,116 +1472,84 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/17028_2-33707869320ed0473617932355138261-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT MAN 100ML EDT",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,550",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,550",
-    "salePrice": "$1,550",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/guess-seductive-noir-women-250ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16952_2-f5ed6f750eb3ebb0ed17914555182626-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT MAN 100ML EDT",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$1,550",
-    "providerPrice": "$1,550",
-    "regularPrice": "$1,550",
-    "salePrice": "$1,550",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/sabrina-carpenter-caramel-dream-75ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16802_2-43570d5a1f53b6ddee17914555241008-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AWAY MAN 100ML EDT",
-    "url": "https://ufra.com.mx/nishane-kredo-50ml-extracto-de-perfume-70518.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$6,000",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16970_2-79b0acdfa0d4681edf17914585600604-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH 100% PASSION WOMAN 100ML EDP",
-    "url": "https://ufra.com.mx/carolina-herrera-bad-boy-cobalt-absolute-100ml-edp-65227863.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$3,590",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH 100% PASSION WOMAN 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$2,950",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/loewe-agua-mar-de-coral-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16649_2-eaa51088b6f9bcc52217914617348221-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT WOMAN 100ML EDP",
-    "url": "https://ufra.com.mx/nasomatto-pardon-30ml-extracto-de-perfume-1861.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$4,700",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16902_2-ea3f0a9a3078e4355817914552134775-480-0.webp"
-  },
-  {
     "name": "ABERCROMBIE & FITCH AUTHENTIC SELF MAN 100ML EDT",
     "category": "fragancias",
     "gender": "men",
+    "price": "$1,550",
+    "providerPrice": "$1,550",
+    "regularPrice": "$1,550",
+    "salePrice": "$1,550",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/shakira-dance-80ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16811_2-69e9360c9e3c6726f817914585553041-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT WOMAN 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,550",
+    "providerPrice": "$1,550",
+    "regularPrice": "$1,550",
+    "salePrice": "$1,550",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/ferrioni-red-terrier-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16962_2-a60ff45dafc2f7cc5017914555206826-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC MAN 100ML EDT",
+    "url": "https://ufra.com.mx/lancome-hot-as-rose-absolue-les-parfums-100ml-edp-le826900.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
     "price": "$2,580",
     "providerPrice": "$1,550",
-    "regularPrice": "$3,600",
+    "regularPrice": "$6,990",
     "salePrice": "$2,580",
     "profit": "$1,030",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16601_2-9f8ae75ba58a8b459d17914422173353-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT WOMAN 100ML EDP",
+    "url": "https://ufra.com.mx/yves-saint-laurent-rouge-velours-125ml-edp-lc595100.html",
     "description": "",
     "shape": "bottle",
-    "url": "https://ufra.com.mx/loewe-001-man-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16811_2-69e9360c9e3c6726f817914585553041-480-0.webp"
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$7,500",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/17028_2-33707869320ed0473617932355138261-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC WOMAN 100ML EDP",
+    "url": "https://ufra.com.mx/jean-paul-gaultier-le-beau-narcisse-125ml-edp-65228042.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$3,355",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16651_2-34649b9a4965801eab17914523082286-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH AUTHENTIC WOMAN 100ML EDP",
@@ -1552,103 +1568,55 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16651_2-34649b9a4965801eab17914523082286-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SELF MAN 100ML EDT",
+    "name": "ABERCROMBIE & FITCH AWAY MAN 100ML EDT",
     "category": "fragancias",
-    "gender": "women",
-    "price": "$1,550",
+    "gender": "men",
+    "price": "$1,845",
     "providerPrice": "$1,550",
-    "regularPrice": "$1,550",
-    "salePrice": "$1,550",
-    "profit": "$0",
-    "margin": "0.0%",
+    "regularPrice": "$1,845",
+    "salePrice": "$1,845",
+    "profit": "$295",
+    "margin": "16.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
-    "url": "https://ufra.com.mx/perry-ellis-360-coral-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16811_2-69e9360c9e3c6726f817914585553041-480-0.webp"
+    "url": "https://ufra.com.mx/elizabeth-taylor-white-diamonds-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16970_2-79b0acdfa0d4681edf17914585600604-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT WOMAN 100ML EDP",
-    "url": "https://ufra.com.mx/carolina-herrera-swing-100ml-edp-65228055.html",
-    "description": "",
-    "shape": "bottle",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC MAN 100ML EDT",
     "category": "fragancias",
-    "gender": "unisex",
+    "gender": "women",
     "price": "$2,580",
     "providerPrice": "$1,550",
-    "regularPrice": "$3,570",
+    "regularPrice": "$3,640",
     "salePrice": "$2,580",
     "profit": "$1,030",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16902_2-ea3f0a9a3078e4355817914552134775-480-0.webp"
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/mon-guerlain-sparkling-bouquet-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16601_2-9f8ae75ba58a8b459d17914422173353-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT WOMAN 100ML EDP",
-    "url": "https://ufra.com.mx/lancome-6-am-rose-absolue-les-parfums-100ml-edp-le827300.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$6,990",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16962_2-a60ff45dafc2f7cc5017914555206826-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT MAN 100ML EDT",
-    "url": "https://ufra.com.mx/yves-saint-laurent-cuir-75ml-edp-le149900.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$5,100",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16952_2-f5ed6f750eb3ebb0ed17914555182626-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT MAN 100ML EDT",
     "category": "fragancias",
     "gender": "men",
-    "price": "$2,580",
+    "price": "$1,800",
     "providerPrice": "$1,550",
-    "regularPrice": "$3,490",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
+    "regularPrice": "$1,800",
+    "salePrice": "$1,800",
+    "profit": "$250",
+    "margin": "13.9%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
-    "url": "https://ufra.com.mx/giorgio-armani-emporio-armani-stronger-with-you-150ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16802_2-43570d5a1f53b6ddee17914555241008-480-0.webp"
+    "url": "https://ufra.com.mx/tous-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16962_2-a60ff45dafc2f7cc5017914555206826-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH 100% PASSION MAN 100ML EDT",
-    "url": "https://ufra.com.mx/yves-saint-laurent-wild-leather-125ml-edp-lc518300.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$2,580",
-    "providerPrice": "$1,550",
-    "regularPrice": "$7,300",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16670_2-e3c34e2f2c1b6ddfe317919235498444-480-0.webp"
-  },
-  {
-    "name": "ABERCROMBIE & FITCH AUTHENTIC SELF MAN 100ML EDT",
     "category": "fragancias",
     "gender": "men",
     "price": "$1,550",
@@ -1660,8 +1628,40 @@ window.UFRA_PRODUCTS = [
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
-    "url": "https://ufra.com.mx/ferrioni-electric-vibes-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16811_2-69e9360c9e3c6726f817914585553041-480-0.webp"
+    "url": "https://ufra.com.mx/banderas-the-secret-200ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16670_2-e3c34e2f2c1b6ddfe317919235498444-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AWAY MAN 100ML EDT",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$2,180",
+    "providerPrice": "$1,550",
+    "regularPrice": "$2,180",
+    "salePrice": "$2,180",
+    "profit": "$630",
+    "margin": "28.9%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/giorgio-armani-code-refillable-50ml-edt.html",
+    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16970_2-79b0acdfa0d4681edf17914585600604-480-0.webp"
+  },
+  {
+    "name": "ABERCROMBIE & FITCH AUTHENTIC MOMENT MAN 100ML EDT",
+    "url": "https://ufra.com.mx/nishane-kredo-50ml-extracto-de-perfume-70518.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$2,580",
+    "providerPrice": "$1,550",
+    "regularPrice": "$6,000",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16952_2-f5ed6f750eb3ebb0ed17914555182626-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH AWAY MAN 100ML EDT",
@@ -1725,7 +1725,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-and-fitch-first-instinct-together-men-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16940_2-e6b2dfabaf28d0648717914585701998-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16940_2-e6b2dfabaf28d0648717914585701998-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH AWAY WEEKEND MAN 100ML EDT",
@@ -1741,7 +1741,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/jean-paul-gaultier-scandal-le-parfum-refillable-150ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16940_2-e6b2dfabaf28d0648717914585701998-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16940_2-e6b2dfabaf28d0648717914585701998-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH AWAY WEEKEND MAN 100ML EDT",
@@ -1757,7 +1757,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/montblanc-montblanc-legend-blue-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16940_2-e6b2dfabaf28d0648717914585701998-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16940_2-e6b2dfabaf28d0648717914585701998-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH FIERCE COLOGNE 100ML EDC",
@@ -1776,7 +1776,7 @@ window.UFRA_PRODUCTS = [
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/1/6/16958_2.jpg"
   },
   {
-    "name": "ABERCROMBIE & FITCH FIERCE COLOGNE 100ML EDC",
+    "name": "ABERCROMBIE & FITCH 100% PASSION MAN 100ML EDT",
     "category": "fragancias",
     "gender": "women",
     "price": "$2,580",
@@ -1789,10 +1789,10 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/bharara-onyx-100ml-edp-refillable.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16958_2-1364ed3ce5f5dcba7317914578300752-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16670_2-e3c34e2f2c1b6ddfe317919235498444-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH FIERCE COLOGNE 100ML EDC",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC SPIRIT WOMAN 100ML EDP",
     "category": "fragancias",
     "gender": "men",
     "price": "$1,550",
@@ -1805,7 +1805,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ferrioni-green-for-him-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16958_2-1364ed3ce5f5dcba7317914578300752-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/17028_2-33707869320ed0473617932355138261-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH FIERCE COLOGNE 100ML EDC",
@@ -1824,7 +1824,7 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16958_2-1364ed3ce5f5dcba7317914578300752-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH FIERCE COLOGNE 100ML EDC",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT WOMAN 100ML EDP",
     "category": "fragancias",
     "gender": "women",
     "price": "$2,580",
@@ -1837,10 +1837,10 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/paco-rabanne-phantom-200ml-edp-refill.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16958_2-1364ed3ce5f5dcba7317914578300752-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16902_2-ea3f0a9a3078e4355817914552134775-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH FIERCE COLOGNE 100ML EDC",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC NIGHT WOMAN 100ML EDP",
     "category": "fragancias",
     "gender": "women",
     "price": "$2,580",
@@ -1853,10 +1853,10 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-ralphs-club-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16958_2-1364ed3ce5f5dcba7317914578300752-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16902_2-ea3f0a9a3078e4355817914552134775-480-0.webp"
   },
   {
-    "name": "ABERCROMBIE & FITCH FIERCE COLOGNE 100ML EDC",
+    "name": "ABERCROMBIE & FITCH AUTHENTIC WOMAN 100ML EDP",
     "category": "fragancias",
     "gender": "women",
     "price": "$2,580",
@@ -1869,7 +1869,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-ralphs-club-le-parfum-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16958_2-1364ed3ce5f5dcba7317914578300752-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16651_2-34649b9a4965801eab17914523082286-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH FIRST INSTINCT SHEER WOMAN 100ML EDP",
@@ -1885,7 +1885,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-lady-million-gold-90ml-edp-refillable.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16761_2-f1102201d293359d2417914586140654-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16761_2-f1102201d293359d2417914586140654-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH FIRST INSTINCT SHEER WOMAN 100ML EDP",
@@ -1901,19 +1901,19 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-romance-intense-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/16761_2-f1102201d293359d2417914586140654-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/16761_2-f1102201d293359d2417914586140654-480-0.webp"
   },
   {
     "name": "ABERCROMBIE & FITCH FIRST INSTINCT SHEER WOMAN 100ML EDP",
     "category": "fragancias",
     "gender": "women",
-    "price": "$2,580",
+    "price": "$1,990",
     "providerPrice": "$1,550",
-    "regularPrice": "$4,290",
-    "salePrice": "$2,580",
-    "profit": "$1,030",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
+    "regularPrice": "$1,990",
+    "salePrice": "$1,990",
+    "profit": "$440",
+    "margin": "22.1%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/paris-hilton-rose-rush-1000ml-edp-set.html",
@@ -1949,7 +1949,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$0",
     "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/13400_3-552dd6768f7fb0aa5c17914260693474-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/13400_3-552dd6768f7fb0aa5c17914260693474-480-0.webp"
   },
   {
     "name": "ACQUA DI PARMA PEONIA 100ML EDP",
@@ -1965,7 +1965,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$0",
     "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/13400_3-552dd6768f7fb0aa5c17914260693474-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/13400_3-552dd6768f7fb0aa5c17914260693474-480-0.webp"
   },
   {
     "name": "ACQUA DI PARMA PEONIA 100ML EDP",
@@ -1997,7 +1997,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-zafferano-100ml-edp-adp081337.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/13400_3-552dd6768f7fb0aa5c17914260693474-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/13400_3-552dd6768f7fb0aa5c17914260693474-480-0.webp"
   },
   {
     "name": "ADOLFO DOMINGUEZ AGUA FRESCA 1993 120ML EDT",
@@ -2029,7 +2029,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/adolfo-dominguez-agua-fresca-de-rosas-250ml-edt-refill-65187321.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65070085_2_1-cfe49e0a88f3fb77d617914274877310-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65070085_2_1-cfe49e0a88f3fb77d617914274877310-480-0.webp"
   },
   {
     "name": "ADOLFO DOMINGUEZ AGUA FRESCA DE ROSAS 120ML EDT",
@@ -2045,7 +2045,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/adolfo-dominguez-verbena-120ml-edt-65177266.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65070085_2_1-cfe49e0a88f3fb77d617914274877310-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65070085_2_1-cfe49e0a88f3fb77d617914274877310-480-0.webp"
   },
   {
     "name": "ADOLFO DOMINGUEZ AGUA FRESCA DE ROSAS BLANCAS 120ML EDT",
@@ -2061,7 +2061,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$990",
     "margin": "33.1%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
   },
   {
     "name": "ADOLFO DOMINGUEZ AGUA FRESCA DE ROSAS BLANCAS 120ML EDT",
@@ -2077,19 +2077,19 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/adolfo-dominguez-agua-de-bambu-120ml-edt-65198827.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
   },
   {
     "name": "ADOLFO DOMINGUEZ AGUA FRESCA DE ROSAS BLANCAS 120ML EDT",
     "category": "fragancias",
     "gender": "men",
-    "price": "$3,330",
+    "price": "$2,000",
     "providerPrice": "$2,000",
-    "regularPrice": "$3,760",
-    "salePrice": "$3,330",
-    "profit": "$1,330",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
+    "regularPrice": "$2,000",
+    "salePrice": "$2,000",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/adolfo-dominguez-agua-fresca-de-mimosa-coriandro-120ml-edt-65153511.html",
@@ -2109,7 +2109,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/adolfo-dominguez-agua-fresca-de-rosas-120ml-edt-65070085.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
   },
   {
     "name": "ADOLFO DOMINGUEZ AGUA FRESCA DE ROSAS BLANCAS 120ML EDT",
@@ -2125,7 +2125,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/adolfo-dominguez-agua-fresca-de-gardenia-musk-120ml-edt-65145674.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
   },
   {
     "name": "ADOLFO DOMINGUEZ AGUA FRESCA DE ROSAS BLANCAS 120ML EDT",
@@ -2141,7 +2141,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/adolfo-dominguez-bambu-secret-mist-120ml-edt-65160170.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
   },
   {
     "name": "ADOLFO DOMINGUEZ AGUA FRESCA DE ROSAS BLANCAS 120ML EDT",
@@ -2157,7 +2157,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/adolfo-dominguez-bambu-secret-mist-100ml-edt-65160171.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
   },
   {
     "name": "ADOLFO DOMINGUEZ AGUA FRESCA DE ROSAS BLANCAS 120ML EDT",
@@ -2173,7 +2173,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/adolfo-dominguez-fresia-solar-120ml-edp-65198808.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
   },
   {
     "name": "ADOLFO DOMINGUEZ AGUA FRESCA DE ROSAS BLANCAS 120ML EDT",
@@ -2189,19 +2189,19 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/adolfo-dominguez-iris-vainilla-120ml-edp-65181600.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
   },
   {
     "name": "ADOLFO DOMINGUEZ AGUA FRESCA DE ROSAS BLANCAS 120ML EDT",
     "category": "fragancias",
     "gender": "men",
-    "price": "$3,330",
+    "price": "$1,900",
     "providerPrice": "$2,000",
-    "regularPrice": "$3,760",
-    "salePrice": "$3,330",
-    "profit": "$1,330",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
+    "regularPrice": "$1,900",
+    "salePrice": "$1,900",
+    "profit": "$-100",
+    "margin": "-5.3%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/adolfo-dominguez-neroli-120ml-edt-65200667.html",
@@ -2221,7 +2221,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/adolfo-dominguez-nude-musk-120ml-edp-65167044.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
   },
   {
     "name": "ADOLFO DOMINGUEZ AGUA FRESCA DE ROSAS BLANCAS 120ML EDT",
@@ -2269,7 +2269,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-we-are-tribe-play-90ml-edt-set-65228523.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
   },
   {
     "name": "ADOLFO DOMINGUEZ AGUA FRESCA DE ROSAS BLANCAS 120ML EDT",
@@ -2301,7 +2301,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/delroba-cashmere-bouquet-100ml-edp-59204.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
   },
   {
     "name": "ADOLFO DOMINGUEZ AGUA FRESCA DE ROSAS BLANCAS 120ML EDT",
@@ -2317,7 +2317,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lanvin-mon-eclat-d-arpege-100ml-edp-60119023.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65117657_6-efcd8eb5d17b4c3c6d17914274891860-480-0.webp"
   },
   {
     "name": "ADOLFO DOMINGUEZ AGUA FRESCA LIMA TONKA 120ML EDT",
@@ -2685,7 +2685,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-1981-for-women-250ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65158220_2-f0eddf963df008925817914441263868-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65158220_2-f0eddf963df008925817914441263868-480-0.webp"
   },
   {
     "name": "AGATHA RUIZ DE LA PRADA AGATHA LOOK 80ML EDT",
@@ -2701,7 +2701,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-for-women-250ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65158220_2-f0eddf963df008925817914441263868-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65158220_2-f0eddf963df008925817914441263868-480-0.webp"
   },
   {
     "name": "AGATHA RUIZ DE LA PRADA AGATHA LOOK 80ML EDT",
@@ -2717,7 +2717,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/paris-hilton-ruby-rush-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65158220_2-f0eddf963df008925817914441263868-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65158220_2-f0eddf963df008925817914441263868-480-0.webp"
   },
   {
     "name": "AGATHA RUIZ DE LA PRADA AGATHA LOOK KOOL 80ML EDT",
@@ -2733,7 +2733,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/nina-ricci-illusion-80ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65187721_2-3c7fddea4abea62be817914566180498-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65187721_2-3c7fddea4abea62be817914566180498-480-0.webp"
   },
   {
     "name": "AGATHA RUIZ DE LA PRADA AGATHA LOOK KOOL 80ML EDT",
@@ -2749,7 +2749,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-olympea-parfum-80ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65187721_2-3c7fddea4abea62be817914566180498-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65187721_2-3c7fddea4abea62be817914566180498-480-0.webp"
   },
   {
     "name": "AGATHA RUIZ DE LA PRADA AGATHA LOOK KOOL 80ML EDT",
@@ -2765,7 +2765,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/shakira-fucsia-80ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65187721_2-3c7fddea4abea62be817914566180498-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65187721_2-3c7fddea4abea62be817914566180498-480-0.webp"
   },
   {
     "name": "AGATHA RUIZ DE LA PRADA DE BESO EN BESO 100ML EDT",
@@ -2909,7 +2909,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lattafa-al-areeq-silver-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ahp1015_2-47d1cedc38060c8c2e17914568308117-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ahp1015_2-47d1cedc38060c8c2e17914568308117-480-0.webp"
   },
   {
     "name": "AL HARAMAIN AMBER OUD BLEU 100ML EDP",
@@ -2925,7 +2925,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lattafa-safwaan-lautre-musk-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ahp1015_2-47d1cedc38060c8c2e17914568308117-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ahp1015_2-47d1cedc38060c8c2e17914568308117-480-0.webp"
   },
   {
     "name": "AL HARAMAIN AMBER OUD BLEU 100ML EDP",
@@ -2941,66 +2941,66 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lattafa-safwaan-lautre-oud-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ahp1015_2-47d1cedc38060c8c2e17914568308117-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ahp1015_2-47d1cedc38060c8c2e17914568308117-480-0.webp"
   },
   {
     "name": "AL HARAMAIN AMBER OUD BLEU 100ML EDP",
     "category": "fragancias",
     "gender": "men",
-    "price": "$4,175",
+    "price": "$4,320",
     "providerPrice": "$2,590",
-    "regularPrice": "$4,175",
-    "salePrice": "$4,175",
-    "profit": "$1,585",
-    "margin": "38.0%",
+    "regularPrice": "$4,365",
+    "salePrice": "$4,320",
+    "profit": "$1,730",
+    "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/orientica-crazy-florever-beach-bungalow-80ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ahp1015_2-47d1cedc38060c8c2e17914568308117-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ahp1015_2-47d1cedc38060c8c2e17914568308117-480-0.webp"
   },
   {
     "name": "AL HARAMAIN AMBER OUD BLEU 100ML EDP",
     "category": "fragancias",
     "gender": "women",
-    "price": "$4,250",
+    "price": "$4,320",
     "providerPrice": "$2,590",
-    "regularPrice": "$4,250",
-    "salePrice": "$4,250",
-    "profit": "$1,660",
-    "margin": "39.1%",
+    "regularPrice": "$4,440",
+    "salePrice": "$4,320",
+    "profit": "$1,730",
+    "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/orientica-luxury-collection-royal-bleu-150ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ahp1015_2-47d1cedc38060c8c2e17914568308117-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ahp1015_2-47d1cedc38060c8c2e17914568308117-480-0.webp"
   },
   {
     "name": "AL HARAMAIN AMBER OUD BLEU 100ML EDP",
     "category": "fragancias",
     "gender": "women",
-    "price": "$4,265",
+    "price": "$4,320",
     "providerPrice": "$2,590",
-    "regularPrice": "$4,265",
-    "salePrice": "$4,265",
-    "profit": "$1,675",
-    "margin": "39.3%",
+    "regularPrice": "$4,525",
+    "salePrice": "$4,320",
+    "profit": "$1,730",
+    "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/orientica-luxury-collection-velvet-gold-150ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ahp1015_2-47d1cedc38060c8c2e17914568308117-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ahp1015_2-47d1cedc38060c8c2e17914568308117-480-0.webp"
   },
   {
     "name": "AL HARAMAIN AMBER OUD BLEU 100ML EDP",
     "category": "fragancias",
     "gender": "women",
-    "price": "$2,775",
+    "price": "$2,915",
     "providerPrice": "$2,590",
-    "regularPrice": "$2,775",
-    "salePrice": "$2,775",
-    "profit": "$185",
-    "margin": "6.7%",
+    "regularPrice": "$2,915",
+    "salePrice": "$2,915",
+    "profit": "$325",
+    "margin": "11.1%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
@@ -3021,23 +3021,23 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/salvatore-ferragamo-calimala-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ahp1015_2-47d1cedc38060c8c2e17914568308117-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ahp1015_2-47d1cedc38060c8c2e17914568308117-480-0.webp"
   },
   {
     "name": "AL HARAMAIN AMBER OUD BLEU 100ML EDP",
     "category": "fragancias",
     "gender": "men",
-    "price": "$4,250",
+    "price": "$4,320",
     "providerPrice": "$2,590",
-    "regularPrice": "$4,250",
-    "salePrice": "$4,250",
-    "profit": "$1,660",
-    "margin": "39.1%",
+    "regularPrice": "$4,440",
+    "salePrice": "$4,320",
+    "profit": "$1,730",
+    "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/set-orientica-luxury-collection-oud-saffron-4pzs.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ahp1015_2-47d1cedc38060c8c2e17914568308117-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ahp1015_2-47d1cedc38060c8c2e17914568308117-480-0.webp"
   },
   {
     "name": "AL HARAMAIN AMBER OUD CARBON 100ML EDP",
@@ -3341,7 +3341,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/coach-man-blue-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglb152bm_4-1f51177feae02f62a017914396734725-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglb152bm_4-1f51177feae02f62a017914396734725-480-0.webp"
   },
   {
     "name": "ARI BY ARIANA GRANDE 236ML BODY MIST",
@@ -3357,7 +3357,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/gloria-vanderbilt-vanderbilt-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglb152bm_4-1f51177feae02f62a017914396734725-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglb152bm_4-1f51177feae02f62a017914396734725-480-0.webp"
   },
   {
     "name": "ARI BY ARIANA GRANDE 236ML BODY MIST",
@@ -3373,7 +3373,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$205",
     "margin": "39.4%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglb152bm_4-1f51177feae02f62a017914396734725-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglb152bm_4-1f51177feae02f62a017914396734725-480-0.webp"
   },
   {
     "name": "ARI BY ARIANA GRANDE 236ML BODY MIST",
@@ -3389,7 +3389,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/paris-hilton-can-can-burlesque-236ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglb152bm_4-1f51177feae02f62a017914396734725-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglb152bm_4-1f51177feae02f62a017914396734725-480-0.webp"
   },
   {
     "name": "ARI BY ARIANA GRANDE 236ML BODY MIST",
@@ -3405,7 +3405,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/paris-hilton-gold-rush-236ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglb152bm_4-1f51177feae02f62a017914396734725-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglb152bm_4-1f51177feae02f62a017914396734725-480-0.webp"
   },
   {
     "name": "ARI BY ARIANA GRANDE 236ML BODY MIST",
@@ -3421,7 +3421,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/paris-hilton-platinum-rush-236ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglb152bm_4-1f51177feae02f62a017914396734725-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglb152bm_4-1f51177feae02f62a017914396734725-480-0.webp"
   },
   {
     "name": "ARI BY ARIANA GRANDE 236ML BODY MIST",
@@ -3437,7 +3437,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/paris-hilton-rose-rush-236ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglb152bm_4-1f51177feae02f62a017914396734725-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglb152bm_4-1f51177feae02f62a017914396734725-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3453,7 +3453,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-luce-di-rosa-100ml-edp-adp081920.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3485,7 +3485,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ariana-grande-god-is-a-woman-100ml-edp-arg7lr21134.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3501,7 +3501,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ariana-grande-mod-vanilla-100ml-edp-arg8wlr22134.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3533,7 +3533,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ariana-grande-r-e-m-100ml-edp-argg6lr20134.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3549,7 +3549,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ariana-grande-sweet-like-candy-100ml-edp-arg2lr16134.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3565,7 +3565,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/armaf-club-de-nuit-white-imperiale-105ml-edp-16416.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3597,7 +3597,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-blush-cherry-80ml-edp-65213657.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3613,7 +3613,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-colors-woman-rose-80ml-edt-65212121.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3629,7 +3629,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/calvin-klein-ck-everyone-200ml-edp-2022010025.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3645,7 +3645,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carlo-corinto-400ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3677,7 +3677,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/donna-karan-dkny-24-7-100ml-edp-95044.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3725,7 +3725,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/givenchy-very-irresistible-80ml-edp-p000348.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3741,7 +3741,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$990",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3757,7 +3757,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/jo-milano-game-of-spades-rouge-100ml-edp-jm24861.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3773,7 +3773,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/kenzo-l-eau-pour-homme-100ml-edt-k015102.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3805,7 +3805,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lattafa-yara-tous-100ml-edp-59455.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3821,7 +3821,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/mugler-angel-star-50ml-edp-refillable-80078171.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3837,7 +3837,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/prada-paradoxe-virtual-flower-90ml-edp-le469700.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3853,7 +3853,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$990",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3869,7 +3869,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$990",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "ARIANA GRANDE 100ML EDP",
@@ -3936,38 +3936,6 @@ window.UFRA_PRODUCTS = [
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/a/r/arg7lb232bm_1.jpg"
   },
   {
-    "name": "ARIANA GRANDE SWEET LIKE CANDY 100ML EDP",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$2,480",
-    "providerPrice": "$1,490",
-    "regularPrice": "$2,850",
-    "salePrice": "$2,480",
-    "profit": "$990",
-    "margin": "39.9%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/ariana-grande-100ml-edp-arglr15134.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/arg2lr16134_2-4039b124fa2b4b11c117914276367814-480-0.webp"
-  },
-  {
-    "name": "MON GUERLAIN 100ML EDP",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$3,640",
-    "providerPrice": "$3,640",
-    "regularPrice": "$3,640",
-    "salePrice": "$3,640",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/bvlgari-splendida-patchouli-tentation-100ml-edp-i0041116.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/g013140_2_1-f1b88bcebdef2e7c5d17914313632765-480-0.webp"
-  },
-  {
     "name": "ARIANA GRANDE MOONLIGHT 100ML EDP SET ARG3534GSW",
     "url": "https://ufra.com.mx/ariana-grande-moonlight-100ml-edp-set-arg3534gsw.html",
     "description": "",
@@ -3982,6 +3950,22 @@ window.UFRA_PRODUCTS = [
     "margin": "",
     "pricingStatus": "SIN PRECIO PROVEEDOR",
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/a/r/arg3534gsw_1.jpg"
+  },
+  {
+    "name": "ARIANA GRANDE SWEET LIKE CANDY 100ML EDP",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$2,480",
+    "providerPrice": "$1,490",
+    "regularPrice": "$2,850",
+    "salePrice": "$2,480",
+    "profit": "$990",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/ariana-grande-100ml-edp-arglr15134.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arg2lr16134_2-4039b124fa2b4b11c117914276367814-480-0.webp"
   },
   {
     "name": "ARMAF CLUB DE NUIT INTENSE 105ML EDP",
@@ -4285,7 +4269,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-tratamiento-para-labios-moisture-surge-lip-hydro-plump-treatment-10ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6704300_2-a8edf587d71bb3c2cd17914276394124-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6704300_2-a8edf587d71bb3c2cd17914276394124-480-0.webp"
   },
   {
     "name": "ATELIER DES ORS KAWA KARDA EXTRAIT 100ML EXTRACTO DE PERFUME EDXA100027",
@@ -4381,7 +4365,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/animale-100ml-edp-set-72201490.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/920037_2-26aa123e5c6cd352e317914276639399-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/920037_2-26aa123e5c6cd352e317914276639399-480-0.webp"
   },
   {
     "name": "AZZARO CHROME 100ML EDT",
@@ -4413,7 +4397,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/azzaro-the-most-wanted-intense-100ml-edt-le755901.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/920037_2-26aa123e5c6cd352e317914276639399-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/920037_2-26aa123e5c6cd352e317914276639399-480-0.webp"
   },
   {
     "name": "AZZARO CHROME 100ML EDT",
@@ -4445,7 +4429,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,050",
     "margin": "38.2%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/920037_2-26aa123e5c6cd352e317914276639399-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/920037_2-26aa123e5c6cd352e317914276639399-480-0.webp"
   },
   {
     "name": "AZZARO CHROME 200ML EDT",
@@ -4461,7 +4445,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/al-haramain-amber-oud-bleu-100ml-edp-ahp1015.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/920068_2-e60ed770755ffafd0f17914276744525-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/920068_2-e60ed770755ffafd0f17914276744525-480-0.webp"
   },
   {
     "name": "AZZARO CHROME 200ML EDT",
@@ -4493,7 +4477,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/azzaro-pour-homme-100ml-edt-980406.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/920068_2-e60ed770755ffafd0f17914276744525-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/920068_2-e60ed770755ffafd0f17914276744525-480-0.webp"
   },
   {
     "name": "AZZARO CHROME 200ML EDT",
@@ -4509,7 +4493,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/azzaro-wanted-100ml-edt-80012833.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/920068_2-e60ed770755ffafd0f17914276744525-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/920068_2-e60ed770755ffafd0f17914276744525-480-0.webp"
   },
   {
     "name": "AZZARO CHROME 200ML EDT",
@@ -4525,7 +4509,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/billie-eilish-your-turn-100ml-edp-1g71099618.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/920068_2-e60ed770755ffafd0f17914276744525-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/920068_2-e60ed770755ffafd0f17914276744525-480-0.webp"
   },
   {
     "name": "AZZARO CHROME 200ML EDT",
@@ -4541,7 +4525,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guerlain-insolence-75ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/920068_2-e60ed770755ffafd0f17914276744525-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/920068_2-e60ed770755ffafd0f17914276744525-480-0.webp"
   },
   {
     "name": "AZZARO CHROME 200ML EDT",
@@ -4573,7 +4557,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/kate-spade-cherie-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/920068_2-e60ed770755ffafd0f17914276744525-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/920068_2-e60ed770755ffafd0f17914276744525-480-0.webp"
   },
   {
     "name": "AZZARO CHROME 200ML EDT",
@@ -4589,7 +4573,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/michael-malul-citizen-jack-absolute-100ml-edp-71037.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/920068_2-e60ed770755ffafd0f17914276744525-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/920068_2-e60ed770755ffafd0f17914276744525-480-0.webp"
   },
   {
     "name": "AZZARO CHROME 200ML EDT",
@@ -4605,7 +4589,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$700",
     "margin": "22.6%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/920068_2-e60ed770755ffafd0f17914276744525-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/920068_2-e60ed770755ffafd0f17914276744525-480-0.webp"
   },
   {
     "name": "AZZARO CHROME 200ML EDT",
@@ -4637,7 +4621,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$700",
     "margin": "22.6%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/920068_2-e60ed770755ffafd0f17914276744525-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/920068_2-e60ed770755ffafd0f17914276744525-480-0.webp"
   },
   {
     "name": "AZZARO CHROME PARFUM 100ML EDP",
@@ -4654,6 +4638,22 @@ window.UFRA_PRODUCTS = [
     "shape": "bottle",
     "url": "https://ufra.com.mx/azzaro-chrome-parfum-100ml-edp-le109000.html",
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/l/e/le109000_2.jpg"
+  },
+  {
+    "name": "AZZARO CHROME PARFUM 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$2,400",
+    "providerPrice": "$2,400",
+    "regularPrice": "$2,400",
+    "salePrice": "$2,400",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/antonio-banderas-king-of-seduction-200ml-edt-1.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/le109000_2-a59a1bf2482ecd582617914564773216-480-0.webp"
   },
   {
     "name": "AZZARO COLOGNE INTENSE 100ML EDC",
@@ -4685,7 +4685,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/hugo-boss-orange-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/66741_2_1-0fab94a958e197826917914441145994-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/66741_2_1-0fab94a958e197826917914441145994-480-0.webp"
   },
   {
     "name": "AZZARO SPORT 100ML EDT",
@@ -4701,7 +4701,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/mont-blanc-legend-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/66741_2_1-0fab94a958e197826917914441145994-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/66741_2_1-0fab94a958e197826917914441145994-480-0.webp"
   },
   {
     "name": "AZZARO SPORT 100ML EDT",
@@ -4717,7 +4717,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-polo-deep-blue-200ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/66741_2_1-0fab94a958e197826917914441145994-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/66741_2_1-0fab94a958e197826917914441145994-480-0.webp"
   },
   {
     "name": "AZZARO SPORT 100ML EDT",
@@ -4725,7 +4725,7 @@ window.UFRA_PRODUCTS = [
     "gender": "men",
     "price": "$1,670",
     "providerPrice": "$1,000",
-    "regularPrice": "$1,900",
+    "regularPrice": "$4,490",
     "salePrice": "$1,670",
     "profit": "$670",
     "margin": "40.1%",
@@ -4733,7 +4733,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/salvatore-ferragamo-ferragamo-free-time-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/66741_2_1-0fab94a958e197826917914441145994-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/66741_2_1-0fab94a958e197826917914441145994-480-0.webp"
   },
   {
     "name": "AZZARO SPORT 100ML EDT",
@@ -4749,7 +4749,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/salvatore-ferragamo-subtil-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/66741_2_1-0fab94a958e197826917914441145994-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/66741_2_1-0fab94a958e197826917914441145994-480-0.webp"
   },
   {
     "name": "AZZARO WANTED 100ML EDT",
@@ -4765,7 +4765,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/al-haramain-amber-oud-gold-60ml-edp-ahp1171.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
   },
   {
     "name": "AZZARO WANTED 100ML EDT",
@@ -4781,7 +4781,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,140",
     "margin": "31.8%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
   },
   {
     "name": "AZZARO WANTED 100ML EDT",
@@ -4797,7 +4797,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/armaf-club-de-nuit-sillage-105ml-edp-13647.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
   },
   {
     "name": "AZZARO WANTED 100ML EDT",
@@ -4813,7 +4813,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/banderas-power-of-seduction-200ml-edt-65197002.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
   },
   {
     "name": "AZZARO WANTED 100ML EDT",
@@ -4829,7 +4829,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/banderas-the-icon-supreme-parfum-intense-100ml-edp-65213508.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
   },
   {
     "name": "AZZARO WANTED 100ML EDT",
@@ -4845,7 +4845,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/banderas-the-icon-supreme-parfum-intense-100ml-edp-65217536.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
   },
   {
     "name": "AZZARO WANTED 100ML EDT",
@@ -4861,7 +4861,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/calvin-klein-obsession-200ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
   },
   {
     "name": "AZZARO WANTED 100ML EDT",
@@ -4877,7 +4877,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-hidratante-hydra-essentiel-bi-serum-bifasico-con-acido-hialuronico-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
   },
   {
     "name": "AZZARO WANTED 100ML EDT",
@@ -4893,7 +4893,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/elizabeth-taylor-white-diamonds-100ml-edt-set-ao288378.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
   },
   {
     "name": "AZZARO WANTED 100ML EDT",
@@ -4925,7 +4925,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/paris-hilton-platinum-rush-100ml-edp-set-40012062.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
   },
   {
     "name": "AZZARO WANTED 100ML EDT",
@@ -4941,7 +4941,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/tommy-hilfiger-girl-forever-100ml-edt-1g6l241910.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
   },
   {
     "name": "AZZARO WANTED BY NIGHT 100ML EDP",
@@ -4989,7 +4989,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/bvlgari-man-wood-neroli-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65131430_1_1-d594084f7158d7bb0d17914373645075-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65131430_1_1-d594084f7158d7bb0d17914373645075-480-0.webp"
   },
   {
     "name": "BANDERAS BLACK SEDUCTION 100ML EDT SET",
@@ -5005,7 +5005,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/coach-man-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65131430_1_1-d594084f7158d7bb0d17914373645075-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65131430_1_1-d594084f7158d7bb0d17914373645075-480-0.webp"
   },
   {
     "name": "BANDERAS BLACK SEDUCTION 100ML EDT SET",
@@ -5037,7 +5037,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/hugo-boss-bottled-infinite-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65131430_1_1-d594084f7158d7bb0d17914373645075-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65131430_1_1-d594084f7158d7bb0d17914373645075-480-0.webp"
   },
   {
     "name": "BANDERAS BLACK SEDUCTION 100ML EDT SET",
@@ -5053,7 +5053,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/moschino-toy-boy-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65131430_1_1-d594084f7158d7bb0d17914373645075-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65131430_1_1-d594084f7158d7bb0d17914373645075-480-0.webp"
   },
   {
     "name": "BANDERAS BLACK SEDUCTION 100ML EDT SET",
@@ -5069,19 +5069,19 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-one-million-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65131430_1_1-d594084f7158d7bb0d17914373645075-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65131430_1_1-d594084f7158d7bb0d17914373645075-480-0.webp"
   },
   {
     "name": "BANDERAS BLACK SEDUCTION 100ML EDT SET",
     "category": "fragancias",
     "gender": "men",
-    "price": "$1,920",
+    "price": "$1,500",
     "providerPrice": "$1,150",
-    "regularPrice": "$3,050",
-    "salePrice": "$1,920",
-    "profit": "$770",
-    "margin": "40.1%",
-    "pricingStatus": "OK 35-45%",
+    "regularPrice": "$1,500",
+    "salePrice": "$1,500",
+    "profit": "$350",
+    "margin": "23.3%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/salvatore-ferragamo-100ml-edt.html",
@@ -5245,7 +5245,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-and-fitch-first-instinct-sheer-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65200378_1-bc18e4a14e40f3cc4817914586466785-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65200378_1-bc18e4a14e40f3cc4817914586466785-480-0.webp"
   },
   {
     "name": "BANDERAS HER SECRET DESIRE 80ML EDT",
@@ -5328,6 +5328,38 @@ window.UFRA_PRODUCTS = [
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/6/5/65197622_1.jpg"
   },
   {
+    "name": "BANDERAS KING OF SEDUCTION 200ML EDT",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$2,400",
+    "providerPrice": "$1,550",
+    "regularPrice": "$2,400",
+    "salePrice": "$2,400",
+    "profit": "$850",
+    "margin": "35.4%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/antonio-banderas-the-icon-attitude-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65196999_2-17d0435b1c8a7c396317914564754578-480-0.webp"
+  },
+  {
+    "name": "BANDERAS KING OF SEDUCTION 200ML EDT",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$2,400",
+    "providerPrice": "$1,550",
+    "regularPrice": "$2,400",
+    "salePrice": "$2,400",
+    "profit": "$850",
+    "margin": "35.4%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/lattafa-ramz-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65196999_2-17d0435b1c8a7c396317914564754578-480-0.webp"
+  },
+  {
     "name": "BANDERAS KING OF SEDUCTION ABSOLUTE 100ML EDT",
     "category": "fragancias",
     "gender": "men",
@@ -5373,7 +5405,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/azzaro-200ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65130759_2-a1df5eb197e5a8f99617914275318632-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65130759_2-a1df5eb197e5a8f99617914275318632-480-0.webp"
   },
   {
     "name": "BANDERAS POWER OF SEDUCTION 100ML EDT",
@@ -5405,7 +5437,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/antonio-banderas-the-secret-temptation-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65130759_2-a1df5eb197e5a8f99617914275318632-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65130759_2-a1df5eb197e5a8f99617914275318632-480-0.webp"
   },
   {
     "name": "BANDERAS POWER OF SEDUCTION 100ML EDT",
@@ -5421,7 +5453,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-united-dreams-aim-high-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65130759_2-a1df5eb197e5a8f99617914275318632-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65130759_2-a1df5eb197e5a8f99617914275318632-480-0.webp"
   },
   {
     "name": "BANDERAS POWER OF SEDUCTION 100ML EDT",
@@ -5437,7 +5469,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/calvin-klein-euphoria-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65130759_2-a1df5eb197e5a8f99617914275318632-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65130759_2-a1df5eb197e5a8f99617914275318632-480-0.webp"
   },
   {
     "name": "BANDERAS POWER OF SEDUCTION 100ML EDT",
@@ -5453,7 +5485,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/calvin-klein-obsession-125ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65130759_2-a1df5eb197e5a8f99617914275318632-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65130759_2-a1df5eb197e5a8f99617914275318632-480-0.webp"
   },
   {
     "name": "BANDERAS POWER OF SEDUCTION 100ML EDT",
@@ -5469,7 +5501,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carolina-herrera-212-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65130759_2-a1df5eb197e5a8f99617914275318632-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65130759_2-a1df5eb197e5a8f99617914275318632-480-0.webp"
   },
   {
     "name": "BANDERAS POWER OF SEDUCTION 100ML EDT",
@@ -5485,7 +5517,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carolina-herrera-212-100ml-edt-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65130759_2-a1df5eb197e5a8f99617914275318632-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65130759_2-a1df5eb197e5a8f99617914275318632-480-0.webp"
   },
   {
     "name": "BANDERAS POWER OF SEDUCTION 100ML EDT",
@@ -5501,7 +5533,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/davidoff-cool-water-125ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65130759_2-a1df5eb197e5a8f99617914275318632-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65130759_2-a1df5eb197e5a8f99617914275318632-480-0.webp"
   },
   {
     "name": "BANDERAS POWER OF SEDUCTION 100ML EDT SET",
@@ -5629,7 +5661,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/antonio-puig-quorum-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65090293_2-759399e5ab01e7424c17914261151442-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65090293_2-759399e5ab01e7424c17914261151442-480-0.webp"
   },
   {
     "name": "BANDERAS THE GOLDEN SECRET 200ML EDT",
@@ -5677,7 +5709,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/banderas-the-icon-supreme-100ml-edp-set-65217528.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65090293_2-759399e5ab01e7424c17914261151442-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65090293_2-759399e5ab01e7424c17914261151442-480-0.webp"
   },
   {
     "name": "BANDERAS THE GOLDEN SECRET 200ML EDT",
@@ -5693,7 +5725,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/cuba-gold-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65090293_2-759399e5ab01e7424c17914261151442-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65090293_2-759399e5ab01e7424c17914261151442-480-0.webp"
   },
   {
     "name": "BANDERAS THE GOLDEN SECRET 200ML EDT",
@@ -5709,7 +5741,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/geoffrey-beene-grey-flannel-240ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65090293_2-759399e5ab01e7424c17914261151442-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65090293_2-759399e5ab01e7424c17914261151442-480-0.webp"
   },
   {
     "name": "BANDERAS THE GOLDEN SECRET 200ML EDT",
@@ -5725,7 +5757,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/givenchy-insense-ultramarine-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65090293_2-759399e5ab01e7424c17914261151442-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65090293_2-759399e5ab01e7424c17914261151442-480-0.webp"
   },
   {
     "name": "BANDERAS THE ICON 100ML EDP",
@@ -5997,7 +6029,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-we-are-tribe-man-90ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65187620_2_1-59e0183d65d313019e17914445957649-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65187620_2_1-59e0183d65d313019e17914445957649-480-0.webp"
   },
   {
     "name": "BENETTON TRIBE INTENSE 90ML EDP",
@@ -6013,7 +6045,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/calvin-klein-eternity-aqua-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65187620_2_1-59e0183d65d313019e17914445957649-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65187620_2_1-59e0183d65d313019e17914445957649-480-0.webp"
   },
   {
     "name": "BENETTON TRIBE INTENSE 90ML EDP",
@@ -6029,7 +6061,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/loewe-solo-150ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65187620_2_1-59e0183d65d313019e17914445957649-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65187620_2_1-59e0183d65d313019e17914445957649-480-0.webp"
   },
   {
     "name": "BENETTON TRIBE INTENSE 90ML EDP",
@@ -6045,7 +6077,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/loewe-solo-atlas-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65187620_2_1-59e0183d65d313019e17914445957649-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65187620_2_1-59e0183d65d313019e17914445957649-480-0.webp"
   },
   {
     "name": "BENETTON TRIBE INTENSE 90ML EDP",
@@ -6061,7 +6093,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-one-million-elixir-intense-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65187620_2_1-59e0183d65d313019e17914445957649-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65187620_2_1-59e0183d65d313019e17914445957649-480-0.webp"
   },
   {
     "name": "BENETTON TRIBE INTENSE 90ML EDP",
@@ -6077,7 +6109,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/set-benetton-united-dreams-together-for-him-2pzs.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65187620_2_1-59e0183d65d313019e17914445957649-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65187620_2_1-59e0183d65d313019e17914445957649-480-0.webp"
   },
   {
     "name": "BENETTON UNITED DREAMS AIM HIGH 100ML EDT",
@@ -6109,7 +6141,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-sisterland-pink-raspberry-80ml-edt-65164938.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65102232_2-53e0e7bfbc9377a88b17914303107293-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65102232_2-53e0e7bfbc9377a88b17914303107293-480-0.webp"
   },
   {
     "name": "BENETTON UNITED DREAMS AIM HIGH 100ML EDT",
@@ -6125,7 +6157,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-sisterland-red-rose-80ml-edt-65164937.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65102232_2-53e0e7bfbc9377a88b17914303107293-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65102232_2-53e0e7bfbc9377a88b17914303107293-480-0.webp"
   },
   {
     "name": "BENETTON UNITED DREAMS AIM HIGH 100ML EDT",
@@ -6141,7 +6173,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-aim-high-100ml-edt-set-65214017.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65102232_2-53e0e7bfbc9377a88b17914303107293-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65102232_2-53e0e7bfbc9377a88b17914303107293-480-0.webp"
   },
   {
     "name": "BENETTON UNITED DREAMS AIM HIGH 100ML EDT",
@@ -6157,19 +6189,19 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-we-are-tribe-cool-90ml-edt-set-65214021.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65102232_2-53e0e7bfbc9377a88b17914303107293-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65102232_2-53e0e7bfbc9377a88b17914303107293-480-0.webp"
   },
   {
     "name": "BENETTON UNITED DREAMS AIM HIGH 100ML EDT",
     "category": "fragancias",
     "gender": "women",
-    "price": "$2,420",
+    "price": "$1,700",
     "providerPrice": "$1,450",
-    "regularPrice": "$3,500",
-    "salePrice": "$2,420",
-    "profit": "$970",
-    "margin": "40.1%",
-    "pricingStatus": "OK 35-45%",
+    "regularPrice": "$1,700",
+    "salePrice": "$1,700",
+    "profit": "$250",
+    "margin": "14.7%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-we-are-tribe-intense-90ml-edpset-65214022.html",
@@ -6189,7 +6221,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-sisterland-blue-neroli-80ml-edt-set-65200786.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65102232_2-53e0e7bfbc9377a88b17914303107293-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65102232_2-53e0e7bfbc9377a88b17914303107293-480-0.webp"
   },
   {
     "name": "BENETTON UNITED DREAMS LOVE YOURSELF 80ML EDT",
@@ -6205,7 +6237,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-colors-black-100ml-edt-65143199.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65092895_2-1f0059b4d9165147ca17914303232681-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65092895_2-1f0059b4d9165147ca17914303232681-480-0.webp"
   },
   {
     "name": "BENETTON UNITED DREAMS LOVE YOURSELF 80ML EDT",
@@ -6221,7 +6253,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-colors-black-200ml-edt-65200539.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65092895_2-1f0059b4d9165147ca17914303232681-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65092895_2-1f0059b4d9165147ca17914303232681-480-0.webp"
   },
   {
     "name": "BENETTON UNITED DREAMS LOVE YOURSELF 80ML EDT",
@@ -6237,7 +6269,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-colors-black-intenso-100ml-edp-65170534.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65092895_2-1f0059b4d9165147ca17914303232681-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65092895_2-1f0059b4d9165147ca17914303232681-480-0.webp"
   },
   {
     "name": "BENETTON UNITED DREAMS LOVE YOURSELF 80ML EDT",
@@ -6253,7 +6285,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-united-dreams-green-pop-for-her-80ml-edt-65214024.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65092895_2-1f0059b4d9165147ca17914303232681-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65092895_2-1f0059b4d9165147ca17914303232681-480-0.webp"
   },
   {
     "name": "BENETTON UNITED DREAMS LOVE YOURSELF 80ML EDT",
@@ -6269,7 +6301,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-united-dreams-green-pop-for-him-100ml-edt-65214025.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65092895_2-1f0059b4d9165147ca17914303232681-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65092895_2-1f0059b4d9165147ca17914303232681-480-0.webp"
   },
   {
     "name": "BENETTON UNITED DREAMS LOVE YOURSELF 80ML EDT",
@@ -6285,7 +6317,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-united-dreams-live-free-80ml-edt-set-65214014.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65092895_2-1f0059b4d9165147ca17914303232681-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65092895_2-1f0059b4d9165147ca17914303232681-480-0.webp"
   },
   {
     "name": "BENETTON UNITED DREAMS LOVE YOURSELF 80ML EDT",
@@ -6301,7 +6333,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-maquillaje-casi-en-polvo-almost-powder-medium.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65092895_2-1f0059b4d9165147ca17914303232681-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65092895_2-1f0059b4d9165147ca17914303232681-480-0.webp"
   },
   {
     "name": "BENETTON UNITED DREAMS LOVE YOURSELF 80ML EDT SET",
@@ -6397,7 +6429,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/bharara-scarlet-100ml-edp-refillable.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/r240613_2-86b9d8b65b792dea2417914582184669-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/r240613_2-86b9d8b65b792dea2417914582184669-480-0.webp"
   },
   {
     "name": "BHARARA ROME EXTRADOSE POUR HOMME 100ML EDP R062837",
@@ -6461,7 +6493,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/bharara-chocolate-100ml-edp-refillable.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/r240117_2-e52a93486ba4819a3a17914581075256-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/r240117_2-e52a93486ba4819a3a17914581075256-480-0.webp"
   },
   {
     "name": "BHARARA SCARLET 100ML EDP REFILLABLE",
@@ -6477,7 +6509,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/bharara-elegance-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/r240117_2-e52a93486ba4819a3a17914581075256-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/r240117_2-e52a93486ba4819a3a17914581075256-480-0.webp"
   },
   {
     "name": "BHARARA SCARLET 100ML EDP REFILLABLE",
@@ -6493,7 +6525,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/bharara-enigma-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/r240117_2-e52a93486ba4819a3a17914581075256-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/r240117_2-e52a93486ba4819a3a17914581075256-480-0.webp"
   },
   {
     "name": "BHARARA SCARLET 100ML EDP REFILLABLE",
@@ -6509,7 +6541,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/bharara-essence-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/r240117_2-e52a93486ba4819a3a17914581075256-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/r240117_2-e52a93486ba4819a3a17914581075256-480-0.webp"
   },
   {
     "name": "BHARARA SCARLET 100ML EDP REFILLABLE",
@@ -6525,7 +6557,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/bharara-rohit-x-perfu-adictos-azure-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/r240117_2-e52a93486ba4819a3a17914581075256-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/r240117_2-e52a93486ba4819a3a17914581075256-480-0.webp"
   },
   {
     "name": "BHARARA SCARLET 100ML EDP REFILLABLE",
@@ -6589,7 +6621,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-amore-venezia-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/r240117_2-e52a93486ba4819a3a17914581075256-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/r240117_2-e52a93486ba4819a3a17914581075256-480-0.webp"
   },
   {
     "name": "BHARARA SCARLET 100ML EDP REFILLABLE",
@@ -6605,7 +6637,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lattafa-royal-sapphire-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/r240117_2-e52a93486ba4819a3a17914581075256-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/r240117_2-e52a93486ba4819a3a17914581075256-480-0.webp"
   },
   {
     "name": "BHARARA SCARLET 100ML EDP REFILLABLE",
@@ -6621,7 +6653,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/moschino-toy-2-pearl-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/r240117_2-e52a93486ba4819a3a17914581075256-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/r240117_2-e52a93486ba4819a3a17914581075256-480-0.webp"
   },
   {
     "name": "BHARARA VIKING BEIRUT PARFUM 100ML EDP REFILLABLE",
@@ -6653,7 +6685,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/set-carlo-corinto-find-your-way-free-3pzs.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/r231103_2-73160c0375f5f154b417914581052694-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/r231103_2-73160c0375f5f154b417914581052694-480-0.webp"
   },
   {
     "name": "BHARARA VIKING BEIRUT PARFUM 100ML EDP REFILLABLE",
@@ -6669,7 +6701,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/set-carlo-corinto-find-your-way-wild-3pzs.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/r231103_2-73160c0375f5f154b417914581052694-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/r231103_2-73160c0375f5f154b417914581052694-480-0.webp"
   },
   {
     "name": "BHARARA VIKING BEIRUT PARFUM 100ML EDP REFILLABLE",
@@ -6822,13 +6854,13 @@ window.UFRA_PRODUCTS = [
     "shape": "bottle",
     "category": "fragancias",
     "gender": "women",
-    "price": "$2,490",
+    "price": "$1,500",
     "providerPrice": "$1,495",
-    "regularPrice": "$3,900",
-    "salePrice": "$2,490",
-    "profit": "$995",
-    "margin": "40.0%",
-    "pricingStatus": "OK 35-45%",
+    "regularPrice": "$1,500",
+    "salePrice": "$1,500",
+    "profit": "$5",
+    "margin": "0.3%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
@@ -6845,7 +6877,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-ambra-180ml-edp-81072.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -6861,7 +6893,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-luce-di-rosa-100ml-edp-adp081921.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -6877,7 +6909,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-oud-spice-180ml-edp-adp081322.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -6893,7 +6925,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-quercia-180ml-edp-81082.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -6909,7 +6941,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-sandalo-180ml-edp-81092.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -6925,7 +6957,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-zafferano-180ml-edp-adp081338.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -6941,7 +6973,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/agatha-ruiz-de-la-prada-de-beso-en-beso-100ml-edt-set-65217523.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -6957,7 +6989,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$995",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -6973,7 +7005,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$995",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7005,7 +7037,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$995",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7021,7 +7053,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/banderas-power-of-seduction-100ml-edt-65197003.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7037,7 +7069,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/banderas-the-icon-100ml-edp-set-65214510.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7053,7 +7085,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/banderas-the-icon-100ml-edp-set-65214552.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7069,7 +7101,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$995",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7085,7 +7117,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/banderas-the-icon-100ml-edt-set-65214511.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7101,7 +7133,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$995",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7117,7 +7149,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$995",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7133,7 +7165,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-colors-free-her-80ml-edt-65198943.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7165,7 +7197,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-colors-man-blue-100ml-edt-65131032.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7181,7 +7213,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-colors-man-green-100ml-edt-65131031.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7197,7 +7229,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-united-dreams-forever-green-her-80ml-edt-65201916.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7213,7 +7245,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-united-dreams-forever-green-him-100ml-edt-sin-celofan-65201914.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7229,7 +7261,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-united-dreams-green-amazonia-her-80ml-edt-65198976.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7245,7 +7277,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-united-dreams-green-amazonia-him-100ml-edt-65198978.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7261,7 +7293,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-united-dreams-one-summer-for-him-100ml-edt-65143398.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7277,7 +7309,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-sisterland-blue-neroli-80ml-edt-65164933.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7293,7 +7325,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-sisterland-golden-vanilla-80ml-edp-65198947.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7309,7 +7341,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-sisterland-yellow-peony-80ml-edt-65187579.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7325,7 +7357,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$995",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7341,7 +7373,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-aceite-limpiador-total-cleansing-oil-150ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7357,7 +7389,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-leche-desmaquillante-200ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7373,7 +7405,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-primer-fix-make-up-fijador-de-maquillaje-50ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7389,7 +7421,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-primer-sos-primer-matifying-difumina-los-poros-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7405,7 +7437,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-primer-sos-primer-pink-reduce-los-signos-de-fatiga-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7421,7 +7453,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-protector-solar-en-barra-invisible-sun-care-stick-17g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7437,7 +7469,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/cristiano-ronaldo-cr7-100ml-edt-cr770003.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7469,7 +7501,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/davidoff-cool-water-sea-rose-100ml-edt-535029.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7485,7 +7517,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$995",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7501,7 +7533,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/giorgio-armani-acqua-di-gio-profondo-parfum-200ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7517,7 +7549,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/grandeur-tubbees-matcha-made-in-heaven-50ml-edp-p5694.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7613,7 +7645,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lattafa-maahir-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7629,7 +7661,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lattafa-maahir-black-edition-100ml-edp-73036.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7645,7 +7677,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$995",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7654,14 +7686,14 @@ window.UFRA_PRODUCTS = [
     "shape": "bottle",
     "category": "fragancias",
     "gender": "unisex",
-    "price": "$1,250",
+    "price": "$2,490",
     "providerPrice": "$1,495",
-    "regularPrice": "$1,250",
-    "salePrice": "$1,250",
-    "profit": "$-245",
-    "margin": "-19.6%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "regularPrice": "$2,750",
+    "salePrice": "$2,490",
+    "profit": "$995",
+    "margin": "40.0%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7677,7 +7709,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/loewe-001-man-100ml-edt-lw53976.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7693,7 +7725,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/loewe-agua-drop-100ml-edp-lw80682.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7709,7 +7741,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/loewe-agua-mar-de-coral-100ml-edt-agua-drop-10ml-edp-setlw86110.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7725,7 +7757,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/loewe-agua-mar-de-coral-100ml-10ml-edt-agua-drop-10ml-edp-set-lw82914.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7757,7 +7789,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/loewe-esencia-150ml-edp-lw75732.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7773,7 +7805,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/loewe-esencia-150ml-edp-7-cobalt-10ml-edp-setlw82891.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7821,7 +7853,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-phantom-elixir-100ml-edp-65215598.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7837,7 +7869,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-phantom-elixir-150ml-edp-refillable-65215596.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7853,7 +7885,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$995",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7869,7 +7901,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/shakira-amarillo-80ml-edp-65213688.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7878,13 +7910,13 @@ window.UFRA_PRODUCTS = [
     "shape": "bottle",
     "category": "fragancias",
     "gender": "unisex",
-    "price": "$2,490",
+    "price": "$1,000",
     "providerPrice": "$1,495",
-    "regularPrice": "$2,750",
-    "salePrice": "$2,490",
-    "profit": "$995",
-    "margin": "40.0%",
-    "pricingStatus": "OK 35-45%",
+    "regularPrice": "$1,000",
+    "salePrice": "$1,000",
+    "profit": "$-495",
+    "margin": "-49.5%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
@@ -7901,7 +7933,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$995",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7917,7 +7949,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$995",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7933,7 +7965,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$995",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7949,7 +7981,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$995",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7965,7 +7997,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$995",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7981,7 +8013,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/versace-bright-crystal-parfum-90ml-edp1300512032.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY 100ML EDP",
@@ -7997,7 +8029,23 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/viktor-rolf-flowerbomb-ruby-orchid-150ml-edp-le303300.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
+  },
+  {
+    "name": "BRITNEY SPEARS FANTASY 100ML EDP",
+    "url": "https://ufra.com.mx/lattafa-khamrah-100ml-edp-73719.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$2,490",
+    "providerPrice": "$1,495",
+    "regularPrice": "$3,390",
+    "salePrice": "$2,490",
+    "profit": "$995",
+    "margin": "40.0%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS FANTASY HIDDEN 100ML EDP",
@@ -8035,33 +8083,33 @@ window.UFRA_PRODUCTS = [
     "name": "BRITNEY SPEARS MIDNIGHT FANTASY 100ML EDP",
     "category": "fragancias",
     "gender": "women",
-    "price": "$2,220",
-    "providerPrice": "$1,330",
+    "price": "$2,500",
+    "providerPrice": "$1,500",
     "regularPrice": "$4,020",
-    "salePrice": "$2,220",
-    "profit": "$890",
-    "margin": "40.1%",
+    "salePrice": "$2,500",
+    "profit": "$1,000",
+    "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/britney-spears-fantasy-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40026_2-1f901d66e977070fbf17914303436087-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40026_2-1f901d66e977070fbf17914303436087-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS MIDNIGHT FANTASY 100ML EDP",
     "category": "fragancias",
     "gender": "women",
-    "price": "$2,220",
-    "providerPrice": "$1,330",
+    "price": "$2,500",
+    "providerPrice": "$1,500",
     "regularPrice": "$4,020",
-    "salePrice": "$2,220",
-    "profit": "$890",
-    "margin": "40.1%",
+    "salePrice": "$2,500",
+    "profit": "$1,000",
+    "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/coach-90ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40026_2-1f901d66e977070fbf17914303436087-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40026_2-1f901d66e977070fbf17914303436087-480-0.webp"
   },
   {
     "name": "BRITNEY SPEARS MIDNIGHT FANTASY 100ML EDP",
@@ -8083,17 +8131,17 @@ window.UFRA_PRODUCTS = [
     "name": "BRITNEY SPEARS MIDNIGHT FANTASY 100ML EDP",
     "category": "fragancias",
     "gender": "women",
-    "price": "$2,220",
-    "providerPrice": "$1,330",
+    "price": "$2,500",
+    "providerPrice": "$1,500",
     "regularPrice": "$3,500",
-    "salePrice": "$2,220",
-    "profit": "$890",
-    "margin": "40.1%",
+    "salePrice": "$2,500",
+    "profit": "$1,000",
+    "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/shakira-rojo-80ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40026_2-1f901d66e977070fbf17914303436087-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/bstf40026_2-1f901d66e977070fbf17914303436087-480-0.webp"
   },
   {
     "name": "BURBERRY BRIT 100ML EDP",
@@ -8109,7 +8157,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/britney-spears-midnight-fantasy-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/sbh29004_2-8a74002cf13a47582a17914303583922-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/sbh29004_2-8a74002cf13a47582a17914303583922-480-0.webp"
   },
   {
     "name": "BURBERRY BRIT 100ML EDT",
@@ -8301,7 +8349,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-dare-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/i0093827_2-187adb87dac0d727b517914590738712-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/i0093827_2-187adb87dac0d727b517914590738712-480-0.webp"
   },
   {
     "name": "BVLGARI OMNIA CORAL 100ML EDT",
@@ -8317,7 +8365,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-seductive-charm-75ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/i0093827_2-187adb87dac0d727b517914590738712-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/i0093827_2-187adb87dac0d727b517914590738712-480-0.webp"
   },
   {
     "name": "BVLGARI OMNIA CORAL 100ML EDT",
@@ -8333,7 +8381,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-seductive-dream-75ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/i0093827_2-187adb87dac0d727b517914590738712-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/i0093827_2-187adb87dac0d727b517914590738712-480-0.webp"
   },
   {
     "name": "BVLGARI OMNIA CORAL 100ML EDT",
@@ -8349,7 +8397,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-seductive-flirt-75ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/i0093827_2-187adb87dac0d727b517914590738712-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/i0093827_2-187adb87dac0d727b517914590738712-480-0.webp"
   },
   {
     "name": "BVLGARI OMNIA CORAL 100ML EDT",
@@ -8365,18 +8413,18 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-seductive-im-yours-75ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/i0093827_2-187adb87dac0d727b517914590738712-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/i0093827_2-187adb87dac0d727b517914590738712-480-0.webp"
   },
   {
     "name": "BVLGARI OMNIA CORAL 100ML EDT",
     "category": "fragancias",
     "gender": "men",
-    "price": "$3,200",
+    "price": "$1,038",
     "providerPrice": "$3,200",
-    "regularPrice": "$3,200",
-    "salePrice": "$3,200",
-    "profit": "$0",
-    "margin": "0.0%",
+    "regularPrice": "$1,038",
+    "salePrice": "$1,038",
+    "profit": "$-2,162",
+    "margin": "-208.3%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
@@ -8445,7 +8493,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/adolfo-dominguez-agua-fresca-de-rosas-blancas-120ml-edt-65117657.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8461,7 +8509,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,150",
     "margin": "40.1%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8477,7 +8525,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/afnan-9pm-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8493,7 +8541,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/armaf-odyssey-homme-100ml-edp-10931.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8525,7 +8573,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/banderas-her-secret-pink-absolu-80ml-edp-65213558.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8541,7 +8589,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/banderas-the-icon-100ml-edp-set-65205288.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8557,7 +8605,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/banderas-the-icon-splendid-100ml-edp-set-65214515.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8573,7 +8621,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-colors-man-blue-200ml-edt-65202826.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8589,7 +8637,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,030",
     "margin": "37.5%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8605,7 +8653,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,030",
     "margin": "37.5%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8621,7 +8669,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-united-dreams-forever-green-him-100ml-edt-set-65247781.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8637,7 +8685,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-we-are-tribe-90ml-edt-set-65247786.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8653,7 +8701,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,030",
     "margin": "37.5%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8685,7 +8733,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,150",
     "margin": "40.1%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8701,7 +8749,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,150",
     "margin": "40.1%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8733,7 +8781,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,030",
     "margin": "37.5%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8765,7 +8813,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lattafa-bade-e-al-oud-amethyst-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8781,7 +8829,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lattafa-bade-e-al-oud-for-glory-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8797,7 +8845,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,030",
     "margin": "37.5%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8813,7 +8861,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/orientica-amber-noir-80ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8829,7 +8877,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/orientica-royal-amber-80ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8845,7 +8893,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/orientica-xo-xclusif-oud-classic-60ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8877,7 +8925,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-big-pony-pink-2-100ml-edts61804.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/306368_2-07aee49318369fac4317914304615702-480-0.webp"
   },
   {
     "name": "CACHAREL AMOR AMOR 100ML EDT",
@@ -8899,13 +8947,13 @@ window.UFRA_PRODUCTS = [
     "name": "CACHAREL AMOR AMOR 100ML EDT",
     "category": "fragancias",
     "gender": "men",
-    "price": "$2,870",
+    "price": "$1,655",
     "providerPrice": "$1,720",
-    "regularPrice": "$3,000",
-    "salePrice": "$2,870",
-    "profit": "$1,150",
-    "margin": "40.1%",
-    "pricingStatus": "OK 35-45%",
+    "regularPrice": "$1,655",
+    "salePrice": "$1,655",
+    "profit": "$-65",
+    "margin": "-3.9%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/perry-ellis-pure-blue-100ml-edt-set-79302090.html",
@@ -8957,7 +9005,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-blu-mediterraneo-arancia-di-capri-100ml-edt-adp081660.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/10440_2-f52ac29fb52bd3608f17914304931365-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/10440_2-f52ac29fb52bd3608f17914304931365-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN BE 100ML EDT",
@@ -8989,7 +9037,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/calvin-klein-one-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/10440_2-f52ac29fb52bd3608f17914304931365-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/10440_2-f52ac29fb52bd3608f17914304931365-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN BE 100ML EDT",
@@ -9005,7 +9053,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/calvin-klein-one-200ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/10440_2-f52ac29fb52bd3608f17914304931365-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/10440_2-f52ac29fb52bd3608f17914304931365-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN BE 100ML EDT",
@@ -9021,7 +9069,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/cuba-prestige-black-90ml-edt-set-736158.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/10440_2-f52ac29fb52bd3608f17914304931365-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/10440_2-f52ac29fb52bd3608f17914304931365-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN BE 100ML EDT",
@@ -9037,7 +9085,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/cuba-prestige-classic-90ml-edt-set-736141.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/10440_2-f52ac29fb52bd3608f17914304931365-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/10440_2-f52ac29fb52bd3608f17914304931365-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN BE 100ML EDT",
@@ -9053,7 +9101,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/shakira-dream-80ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/10440_2-f52ac29fb52bd3608f17914304931365-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/10440_2-f52ac29fb52bd3608f17914304931365-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN BE 100ML EDT",
@@ -9069,7 +9117,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/calvin-klein-one-shock-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/10440_2-f52ac29fb52bd3608f17914304931365-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/10440_2-f52ac29fb52bd3608f17914304931365-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN BE 200ML EDT",
@@ -9085,7 +9133,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/adolfo-dominguez-agua-fresca-1993-120ml-edt-set-65217480.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/10443_2-f100c76438a989c48b17914304959332-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/10443_2-f100c76438a989c48b17914304959332-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN BE 200ML EDT",
@@ -9117,7 +9165,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/sabrina-carpenter-sweet-tooth-75ml-edp-67291.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/10443_2-f100c76438a989c48b17914304959332-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/10443_2-f100c76438a989c48b17914304959332-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN CK ONE ESSENCE 100ML EDP",
@@ -9229,7 +9277,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/halloween-my-wish-100ml-edp-128893.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/10551_2-9bda4cc93a0ece760d17914305282169-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/10551_2-9bda4cc93a0ece760d17914305282169-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN ETERNITY 100ML EDT SET",
@@ -9261,7 +9309,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/azzaro-chrome-100ml-edp-65031.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/100522_5-fb08a8fd7f8c8f9ca317914261834916-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/100522_5-fb08a8fd7f8c8f9ca317914261834916-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN ETERNITY 200ML EDT",
@@ -9294,22 +9342,6 @@ window.UFRA_PRODUCTS = [
     "margin": "8.1%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/1023040_2_1-49f204c30ec2dcbb5e17914305410074-480-0.webp"
-  },
-  {
-    "name": "JUICY VIVA LA JUICY 100ML EDP",
-    "url": "https://ufra.com.mx/kenzo-flower-100ml-edp-85180000.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$3,150",
-    "providerPrice": "$2,055",
-    "regularPrice": "$3,150",
-    "salePrice": "$3,150",
-    "profit": "$1,095",
-    "margin": "34.8%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN EUPHORIA 100ML EDT",
@@ -9421,7 +9453,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,530",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/10740_2-24ee9f9666396fab0e17914304982880-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/10740_2-24ee9f9666396fab0e17914304982880-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN ONE 100ML EDT",
@@ -9437,7 +9469,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/loewe-esencia-100ml-edp-lw70701.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/10740_2-24ee9f9666396fab0e17914304982880-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/10740_2-24ee9f9666396fab0e17914304982880-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN ONE 100ML EDT",
@@ -9453,7 +9485,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/loewe-esencia-100ml-10ml-edp-7-cobalt-10ml-edp-set-lw78979.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/10740_2-24ee9f9666396fab0e17914304982880-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/10740_2-24ee9f9666396fab0e17914304982880-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN ONE 100ML EDT",
@@ -9469,7 +9501,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$450",
     "margin": "16.4%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/10740_2-24ee9f9666396fab0e17914304982880-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/10740_2-24ee9f9666396fab0e17914304982880-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN ONE 200ML EDT",
@@ -9485,7 +9517,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-we-are-tribe-90ml-edt-set-65214023.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/10743_2_4-2c04c2f4cbb121f3ad17914305035454-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/10743_2_4-2c04c2f4cbb121f3ad17914305035454-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN ONE 200ML EDT",
@@ -9533,7 +9565,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/jimmy-choo-man-extreme-100ml-edp-ch023a01.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/10743_2_4-2c04c2f4cbb121f3ad17914305035454-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/10743_2_4-2c04c2f4cbb121f3ad17914305035454-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN ONE 200ML EDT",
@@ -9565,7 +9597,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-fitch-100-passion-man-100ml-edt-16670.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN ONE SHOCK 200ML EDT",
@@ -9581,7 +9613,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-fitch-100-passion-woman-100ml-edp-16649.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN ONE SHOCK 200ML EDT",
@@ -9597,7 +9629,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-fitch-fierce-reserve-cologne-100ml-edc-17018.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN ONE SHOCK 200ML EDT",
@@ -9629,7 +9661,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carlo-corinto-315-100ml-edt-set-105m003414.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN ONE SHOCK 200ML EDT",
@@ -9645,7 +9677,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carlo-corinto-rouge-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN ONE SHOCK 200ML EDT",
@@ -9661,7 +9693,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carolina-herrera-200ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN ONE SHOCK 200ML EDT",
@@ -9677,7 +9709,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carolina-herrera-212-vip-200ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN ONE SHOCK 200ML EDT",
@@ -9693,7 +9725,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/cuba-black-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN ONE SHOCK 200ML EDT",
@@ -9709,7 +9741,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/cuba-blue-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN ONE SHOCK 200ML EDT",
@@ -9725,7 +9757,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/davidoff-cool-water-200ml-edt-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN ONE SHOCK 200ML EDT",
@@ -9741,7 +9773,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ferrioni-deep-blue-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/8q8124100_2_1-33c585e7430c6b0cfb17914305159225-480-0.webp"
   },
   {
     "name": "CALVIN KLEIN ONE SHOCK 200ML EDT",
@@ -9757,7 +9789,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/oscar-de-la-renta-bella-soleil-100ml-edp-56851.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/8q8123100_2-aed01fa24078a020ae17914305185470-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/8q8123100_2-aed01fa24078a020ae17914305185470-480-0.webp"
   },
   {
     "name": "CARLO CORINTO 100ML EDT",
@@ -9821,7 +9853,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carlo-corinto-classic-100ml-edt-set-2009574.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/26034_2_1-7b84036f03bab9e80517914305822796-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/26034_2_1-7b84036f03bab9e80517914305822796-480-0.webp"
   },
   {
     "name": "CARLO CORINTO BLACK CHROME 100ML EDT",
@@ -9837,7 +9869,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/calvin-klein-one-shock-200ml-edt-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/37034_2-467b155d5e006a011517914305871398-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/37034_2-467b155d5e006a011517914305871398-480-0.webp"
   },
   {
     "name": "CARLO CORINTO BLACK CHROME 100ML EDT",
@@ -10077,7 +10109,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$0",
     "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65086823_2-7919ea0f02dddb19d317914306801750-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65086823_2-7919ea0f02dddb19d317914306801750-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 200ML EDT",
@@ -10093,18 +10125,18 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/giorgio-armani-my-way-nectar-90ml-edp-le292300.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65086823_2-7919ea0f02dddb19d317914306801750-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65086823_2-7919ea0f02dddb19d317914306801750-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 200ML EDT",
     "category": "fragancias",
     "gender": "women",
-    "price": "$4,020",
+    "price": "$3,735",
     "providerPrice": "$3,960",
-    "regularPrice": "$4,020",
-    "salePrice": "$4,020",
-    "profit": "$60",
-    "margin": "1.5%",
+    "regularPrice": "$3,735",
+    "salePrice": "$3,735",
+    "profit": "$-225",
+    "margin": "-6.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
@@ -10125,7 +10157,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/viktor-rolf-good-fortune-90ml-edp-ld470700.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65086823_2-7919ea0f02dddb19d317914306801750-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65086823_2-7919ea0f02dddb19d317914306801750-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 200ML EDT",
@@ -10141,7 +10173,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/viktor-rolf-good-fortune-elixir-intense-90ml-edp-le212200.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65086823_2-7919ea0f02dddb19d317914306801750-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65086823_2-7919ea0f02dddb19d317914306801750-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 200ML EDT",
@@ -10157,7 +10189,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/yves-saint-laurent-libre-90ml-edp-64842.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65086823_2-7919ea0f02dddb19d317914306801750-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65086823_2-7919ea0f02dddb19d317914306801750-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10189,7 +10221,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-blu-mediterraneo-mirto-di-panarea-180ml-edt-adp081667.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10205,7 +10237,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-c-l-u-b-180ml-edc-adpo82822.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10221,7 +10253,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-colonia-100ml-edc-adp082806.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10237,18 +10269,18 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-colonia-180ml-edc-adp082807.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
     "category": "fragancias",
     "gender": "men",
-    "price": "$3,500",
+    "price": "$1,000",
     "providerPrice": "$2,750",
-    "regularPrice": "$3,500",
-    "salePrice": "$3,500",
-    "profit": "$750",
-    "margin": "21.4%",
+    "regularPrice": "$1,000",
+    "salePrice": "$1,000",
+    "profit": "$-1,750",
+    "margin": "-175.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
@@ -10301,7 +10333,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carolina-herrera-212-vip-black-elixir-100ml-edp-65213586.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10333,7 +10365,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carolina-herrera-212-vip-black-men-200ml-edp-65224438.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10349,7 +10381,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carolina-herrera-bad-boy-elixir-100ml-edp-65214258.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10365,7 +10397,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carolina-herrera-bad-boy-elixir-150ml-edp-65214260.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10397,7 +10429,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carolina-herrera-ch-men-wild-love-100ml-edp-65214267.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10413,7 +10445,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carolina-herrera-very-good-girl-elixir-80ml-edp-65214251.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10429,7 +10461,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/dolce-gabbana-light-blue-capri-in-love-homme-100ml-edp-1g91lb1c04.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10461,7 +10493,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/jean-paul-gaultier-scandal-pour-homme-intense-100ml-edp-65214935.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10477,7 +10509,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/jo-milano-game-of-spades-boston-100ml-edp-jm43026.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/024160_2-f7832b69ab30fb04f617914306304428-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/024160_2-f7832b69ab30fb04f617914306304428-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10493,7 +10525,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/jo-milano-game-of-spades-jackpot-100ml-edp-jm24869.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/024160_2-f7832b69ab30fb04f617914306304428-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/024160_2-f7832b69ab30fb04f617914306304428-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10509,7 +10541,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/jo-milano-game-of-spades-royale-100ml-edp-jm24867.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/024160_2-f7832b69ab30fb04f617914306304428-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/024160_2-f7832b69ab30fb04f617914306304428-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10541,7 +10573,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/nina-ricci-nina-le-parfum-80ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/024160_2-f7832b69ab30fb04f617914306304428-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/024160_2-f7832b69ab30fb04f617914306304428-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10557,7 +10589,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/prada-luna-rossa-ocean-100ml-edt-ld170600.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10573,7 +10605,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-polo-deep-blue-parfum-125ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10589,7 +10621,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ferragamo-pour-homme-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/024160_2-f7832b69ab30fb04f617914306304428-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/024160_2-f7832b69ab30fb04f617914306304428-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10605,7 +10637,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/viktor-rolf-spicebomb-night-vision-90ml-edt-19155.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10621,7 +10653,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/yves-saint-laurent-black-opium-illicit-green-75ml-edp-ld435600.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/023160_2_2-93adf5a5c6c71c9f8a17914306277439-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 100ML EDT",
@@ -10637,7 +10669,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/bharara-viking-kashmir-parfum-100ml-edp-refillable-r231102.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/024160_2-f7832b69ab30fb04f617914306304428-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/024160_2-f7832b69ab30fb04f617914306304428-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 HEROES 150ML EDT",
@@ -10733,7 +10765,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-united-dreams-green-live-free-80ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65117795_2-5741830c356c9681fc17914261959585-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65117795_2-5741830c356c9681fc17914261959585-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 VIP 125ML EDP",
@@ -10749,7 +10781,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-united-dreams-love-yourself-80ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65117795_2-5741830c356c9681fc17914261959585-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65117795_2-5741830c356c9681fc17914261959585-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 VIP 125ML EDP",
@@ -10781,7 +10813,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carolina-herrera-men-pasion-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65117795_2-5741830c356c9681fc17914261959585-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65117795_2-5741830c356c9681fc17914261959585-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 VIP 125ML EDP",
@@ -10797,7 +10829,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/dolce-and-gabbana-dolce-75ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65117795_2-5741830c356c9681fc17914261959585-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65117795_2-5741830c356c9681fc17914261959585-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 VIP 125ML EDP",
@@ -10813,7 +10845,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-seductive-75ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65117795_2-5741830c356c9681fc17914261959585-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65117795_2-5741830c356c9681fc17914261959585-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 VIP 125ML EDP",
@@ -10829,7 +10861,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/paris-hilton-body-mist-236ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65117795_2-5741830c356c9681fc17914261959585-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65117795_2-5741830c356c9681fc17914261959585-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 VIP 125ML EDP",
@@ -10845,7 +10877,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/paris-hilton-can-can-body-mist-236ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65117795_2-5741830c356c9681fc17914261959585-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65117795_2-5741830c356c9681fc17914261959585-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 VIP 80ML EDP",
@@ -10861,7 +10893,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-blu-mediterraneo-mandorlo-di-sicilia-180ml-edt-adp081669.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65038585_2-2a2ef4379cf86c08be17914306467652-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65038585_2-2a2ef4379cf86c08be17914306467652-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 VIP BLACK MEN 100ML EDP",
@@ -10893,7 +10925,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/giorgio-armani-armani-code-75ml-edp-refillable-ld422500.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65116796_6-83aadef5b431f77d7017914306523942-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65116796_6-83aadef5b431f77d7017914306523942-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 VIP BLACK MEN 100ML EDP",
@@ -10909,7 +10941,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/mugler-angel-fantasm-100ml-edp-le611400.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65116796_6-83aadef5b431f77d7017914306523942-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65116796_6-83aadef5b431f77d7017914306523942-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 VIP ROSE 80ML EDP",
@@ -10941,7 +10973,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$60",
     "margin": "1.8%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65081672_6-89f9a07018caa8202c17914306589193-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65081672_6-89f9a07018caa8202c17914306589193-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 VIP ROSE 80ML EDP",
@@ -10957,7 +10989,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/cuba-winner-100ml-edt-set-22271.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65081672_6-89f9a07018caa8202c17914306589193-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65081672_6-89f9a07018caa8202c17914306589193-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 VIP ROSE ELIXIR 80ML EDP",
@@ -10989,7 +11021,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-blu-mediterraneo-mandarino-di-sicilia-180ml-edt-adp081631.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65111260_6-71c04be6028873bfd617914306576145-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65111260_6-71c04be6028873bfd617914306576145-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 VIP ROSÉ 125ML EDP",
@@ -11021,7 +11053,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/giorgio-armani-my-way-ylang-90ml-edp-le961600.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65111260_6-71c04be6028873bfd617914306576145-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65111260_6-71c04be6028873bfd617914306576145-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 VIP ROSÉ 125ML EDP",
@@ -11037,7 +11069,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/jean-paul-gaultier-la-belle-flower-100ml-edp-65214911.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65111260_6-71c04be6028873bfd617914306576145-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65111260_6-71c04be6028873bfd617914306576145-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 VIP ROSÉ 125ML EDP",
@@ -11053,7 +11085,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/jean-paul-gaultier-scandal-pour-homme-intense-150ml-edp-65214936.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65111260_6-71c04be6028873bfd617914306576145-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65111260_6-71c04be6028873bfd617914306576145-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA 212 VIP ROSÉ NY RODEO 80ML EDP",
@@ -11213,7 +11245,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/yves-saint-laurent-libre-150ml-edp-lb543602.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65147976_2-852731f9f5c435b46517914376860839-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65147976_2-852731f9f5c435b46517914376860839-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA GOOD GIRL 80ML EDP",
@@ -11229,7 +11261,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-osmanthus-100ml-edp-81001.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65104398_2_1-96ad8f06c4333358e617914306806239-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65104398_2_1-96ad8f06c4333358e617914306806239-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA GOOD GIRL 80ML EDP",
@@ -11245,7 +11277,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lancome-idole-power-intense-100ml-edp-lf194000.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65104398_2_1-96ad8f06c4333358e617914306806239-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65104398_2_1-96ad8f06c4333358e617914306806239-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA GOOD GIRL 80ML EDP",
@@ -11261,7 +11293,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-invictus-victory-absolu-100ml-edp-65215210.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65104398_2_1-96ad8f06c4333358e617914306806239-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65104398_2_1-96ad8f06c4333358e617914306806239-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA GOOD GIRL 80ML EDP",
@@ -11277,7 +11309,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-one-million-gold-elixir-100ml-edp-65215777.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65104398_2_1-96ad8f06c4333358e617914306806239-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65104398_2_1-96ad8f06c4333358e617914306806239-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA GOOD GIRL 80ML EDP",
@@ -11293,7 +11325,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-phantom-200ml-edt-refill.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65104398_2_1-96ad8f06c4333358e617914306806239-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65104398_2_1-96ad8f06c4333358e617914306806239-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA GOOD GIRL 80ML EDP",
@@ -11309,7 +11341,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-phantom-parfum-100ml-edp-set-65223481.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65104398_2_1-96ad8f06c4333358e617914306806239-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65104398_2_1-96ad8f06c4333358e617914306806239-480-0.webp"
   },
   {
     "name": "CAROLINA HERRERA GOOD GIRL BLUSH 150ML EDP",
@@ -11456,84 +11488,20 @@ window.UFRA_PRODUCTS = [
     "image": ""
   },
   {
-    "name": "CLARINS ACEITE DE TRATAMIENTO CORPORAL CONTOUR TREATMENT OIL",
+    "name": "CLARINS BALSAMO MOISTURE-RICH BODY LOTION",
     "category": "belleza",
     "gender": "women",
-    "price": "$2,070",
-    "providerPrice": "$1,240",
+    "price": "$1,500",
+    "providerPrice": "$900",
     "regularPrice": "$2,490",
-    "salePrice": "$2,070",
-    "profit": "$830",
-    "margin": "40.1%",
+    "salePrice": "$1,500",
+    "profit": "$600",
+    "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-locion-antiedad-nutri-lumiere-day-emulsion.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80083877_2-0d8352695c99a7ca6617914536117686-480-0.webp"
-  },
-  {
-    "name": "CLARINS ACEITE LIMPIADOR TOTAL CLEANSING OIL - 150ML",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$1,300",
-    "providerPrice": "$780",
-    "regularPrice": "$3,010",
-    "salePrice": "$1,300",
-    "profit": "$520",
-    "margin": "40.0%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-protector-solar-sun-body-cream-spf50-150ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80105703_2-74c92120570985541717914613776370-480-0.webp"
-  },
-  {
-    "name": "CLARINS AGUA MICELAR LIMPIADORA",
-    "url": "https://ufra.com.mx/clarins-locion-tonica-calmante-80104514.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$1,250",
-    "providerPrice": "$750",
-    "regularPrice": "$3,010",
-    "salePrice": "$1,250",
-    "profit": "$500",
-    "margin": "40.0%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80104530_1-8b76c88a34a75f97d217914627545456-480-0.webp"
-  },
-  {
-    "name": "CLARINS CREMA DE NOCHE NUTRI-LUMIERE NIGHT CREAM 50ML",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$3,010",
-    "providerPrice": "$3,010",
-    "regularPrice": "$3,010",
-    "salePrice": "$3,010",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-hidratante-anti-pollution-multi-protection-moisturizing.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80058249_2-a6209f696cfdcdbe7217914535412508-480-0.webp"
-  },
-  {
-    "name": "CLARINS CREMA DE DIA SUPER RESTORATIVE DAY CREAM VERY DRY SKIN",
-    "url": "https://ufra.com.mx/clarins-roll-on-deodorant-desodorante-en-roll-on-80104646.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$3,010",
-    "providerPrice": "$2,480",
-    "regularPrice": "$3,010",
-    "salePrice": "$3,010",
-    "profit": "$530",
-    "margin": "17.6%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80088222_2-0e5824c5b28a2de7df17914549760637-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80076239_2_1-1e31bff226094ec47917914499170334-480-0.webp"
   },
   {
     "name": "CLARINS ACEITE FACIAL CALM-ESSENTIEL RESTORING TREATMENT OIL",
@@ -11568,6 +11536,38 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80083854_2_1-311d912bd573216f2e17914500250933-480-0.webp"
   },
   {
+    "name": "CLARINS BRUMA HIDRATANTE HYDRA-ESSENTIEL HYDRATING MULTI-PROTECTION MIST",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$1,130",
+    "providerPrice": "$680",
+    "regularPrice": "$1,400",
+    "salePrice": "$1,130",
+    "profit": "$450",
+    "margin": "39.8%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/estee-lauder-crema-limpiadora-perfectly-clean-multi-action-creme-cleanser-moisture-mask-150ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80092754_2-96d8bc7093e54c3abc17914550543175-480-0.webp"
+  },
+  {
+    "name": "CLARINS CREMA CORPORAL ADVANCED BODY SHAPING CREAM - 200G",
+    "url": "https://ufra.com.mx/clarins-multi-active-crema-de-noche-para-todo-tipo-de-pieles-80100572.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "belleza",
+    "gender": "unisex",
+    "price": "$2,330",
+    "providerPrice": "$1,400",
+    "regularPrice": "$2,480",
+    "salePrice": "$2,330",
+    "profit": "$930",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80093314_2-4468382b84ad5fd0c417914572252039-480-0.webp"
+  },
+  {
     "name": "CLARINS ACEITE FACIAL SANTAL TREATMENT OIL 30ML",
     "url": "https://ufra.com.mx/calrins-my-clarins-hidratation-hydration-set-80115631.html",
     "description": "",
@@ -11600,36 +11600,20 @@ window.UFRA_PRODUCTS = [
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/8/0/80062048_1.jpg"
   },
   {
-    "name": "CLARINS CREMA DE NOCHE SUPER RESTORATIVE NIGHT CREAM",
-    "url": "https://ufra.com.mx/clarins-multi-active-crema-de-dia-spf15-80100569.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "belleza",
-    "gender": "unisex",
-    "price": "$3,010",
-    "providerPrice": "$2,590",
-    "regularPrice": "$3,010",
-    "salePrice": "$3,010",
-    "profit": "$420",
-    "margin": "14.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80088226_2-eca8b95dd569b8ef1117914550011804-480-0.webp"
-  },
-  {
-    "name": "CLARINS CREMA CORPORAL ADVANCED BODY SHAPING CREAM - 200G",
+    "name": "CLARINS AGUA MICELAR LIMPIADORA",
     "category": "belleza",
     "gender": "women",
-    "price": "$2,330",
-    "providerPrice": "$1,400",
+    "price": "$1,250",
+    "providerPrice": "$750",
     "regularPrice": "$2,480",
-    "salePrice": "$2,330",
-    "profit": "$930",
-    "margin": "39.9%",
+    "salePrice": "$1,250",
+    "profit": "$500",
+    "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "compact",
-    "url": "https://ufra.com.mx/clinique-desmaquillante-all-in-one-cleansing-micellar-milk-makeup-remover-200ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80093314_2-4468382b84ad5fd0c417914572252039-480-0.webp"
+    "url": "https://ufra.com.mx/clarins-protector-solar-sun-body-cream-spf50-150ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80104530_1-8b76c88a34a75f97d217914627545456-480-0.webp"
   },
   {
     "name": "CLARINS AGUA MICELAR CLEANSING MICELLAR WATER 200ML",
@@ -11648,68 +11632,68 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80062047_1_1-a0798e275717ceb59917914535563673-480-0.webp"
   },
   {
-    "name": "CLARINS ACEITE FACIAL LOTUS FACE TREATMENT OIL",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$1,720",
-    "providerPrice": "$1,030",
-    "regularPrice": "$3,010",
-    "salePrice": "$1,720",
-    "profit": "$690",
-    "margin": "40.1%",
-    "pricingStatus": "OK 35-45%",
+    "name": "CLARINS CREMA DE DIA SUPER RESTORATIVE DAY CREAM",
+    "url": "https://ufra.com.mx/clarins-locion-tonica-calmante-80104514.html",
     "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/estee-lauder-crema-limpiadora-perfectly-clean-multi-action-creme-cleanser-moisture-mask-150ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80083854_2_1-311d912bd573216f2e17914500250933-480-0.webp"
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$2,480",
+    "providerPrice": "$2,480",
+    "regularPrice": "$2,480",
+    "salePrice": "$2,480",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80088221_2-8dd0762806ca21d2da17914550262001-480-0.webp"
   },
   {
-    "name": "CLARINS BLOQUEADOR SOLAR SUNCARE FACE CREAM SPF30 - 50ML",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$1,370",
-    "providerPrice": "$820",
-    "regularPrice": "$3,010",
-    "salePrice": "$1,370",
-    "profit": "$550",
-    "margin": "40.1%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/estee-lauder-desmaquillante-take-it-away-makeup-remover-lotion-200ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80104575_2-49e0cb9531e11fac7717914613765888-480-0.webp"
-  },
-  {
-    "name": "CLARINS AGUA MICELAR LIMPIADORA",
+    "name": "CLARINS CREMA DE DIA SUPER RESTORATIVE DAY CREAM",
     "url": "https://ufra.com.mx/clarins-double-serum-tratamiento-intensivo-antiedad-80103084.html",
     "description": "",
     "shape": "bottle",
     "category": "belleza",
     "gender": "unisex",
-    "price": "$1,250",
-    "providerPrice": "$750",
-    "regularPrice": "$3,010",
-    "salePrice": "$1,250",
-    "profit": "$500",
-    "margin": "40.0%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80104530_1-8b76c88a34a75f97d217914627545456-480-0.webp"
+    "price": "$2,790",
+    "providerPrice": "$2,480",
+    "regularPrice": "$2,790",
+    "salePrice": "$2,790",
+    "profit": "$310",
+    "margin": "11.1%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80088221_2-8dd0762806ca21d2da17914550262001-480-0.webp"
   },
   {
-    "name": "CLARINS BLOQUEADOR SOLAR SUNCARE FACE CREAM SPF30 - 50ML",
+    "name": "CLARINS ACEITE FACIAL LOTUS FACE TREATMENT OIL",
+    "url": "https://ufra.com.mx/clarins-espuma-limpiadora-suave-calmante-80104490.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$1,400",
+    "providerPrice": "$1,030",
+    "regularPrice": "$1,400",
+    "salePrice": "$1,400",
+    "profit": "$370",
+    "margin": "26.4%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80083854_2_1-311d912bd573216f2e17914500250933-480-0.webp"
+  },
+  {
+    "name": "CLARINS ACEITE FACIAL SANTAL TREATMENT OIL 30ML",
+    "url": "https://ufra.com.mx/clarins-super-restorative-crema-de-dia-spf15-80109432.html",
+    "description": "",
+    "shape": "bottle",
     "category": "belleza",
-    "gender": "women",
-    "price": "$1,370",
-    "providerPrice": "$820",
-    "regularPrice": "$3,010",
-    "salePrice": "$1,370",
-    "profit": "$550",
+    "gender": "unisex",
+    "price": "$1,720",
+    "providerPrice": "$1,030",
+    "regularPrice": "$2,480",
+    "salePrice": "$1,720",
+    "profit": "$690",
     "margin": "40.1%",
     "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-hidratante-hydra-essentiel-ha-de-noche-50ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80104575_2-49e0cb9531e11fac7717914613765888-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80083858_2-2567a3718b935a070217914536099673-480-0.webp"
   },
   {
     "name": "CLARINS BALSAMO FACIAL BEAUTY FLASH BALM - 50ML",
@@ -11824,7 +11808,55 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039698_2_1-a5aa18aa4cc832a0da17914535213163-480-0.webp"
   },
   {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SAND",
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 BEIGE",
+    "url": "https://ufra.com.mx/clarins-lip-comfort-oil-01-pale-pink-80106557.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "belleza",
+    "gender": "unisex",
+    "price": "$1,100",
+    "providerPrice": "$1,100",
+    "regularPrice": "$1,100",
+    "salePrice": "$1,100",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039693_2_1-9f466994cf3863a33917914535138738-480-0.webp"
+  },
+  {
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION VELVET NATURAL 106N",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$1,100",
+    "providerPrice": "$1,100",
+    "regularPrice": "$1,100",
+    "salePrice": "$1,100",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/guerlain-labial-liquido-kisskiss-bee-glow-oil-258-rose-glow-9-5ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80079897_2_1-23c40b10c5f1e4b55217914518486660-480-0.webp"
+  },
+  {
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION HONEY",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$1,100",
+    "providerPrice": "$1,100",
+    "regularPrice": "$1,100",
+    "salePrice": "$1,100",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-velvet-natural-107c.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039698_2_1-a5aa18aa4cc832a0da17914535213163-480-0.webp"
+  },
+  {
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 AMBER",
     "category": "belleza",
     "gender": "women",
     "price": "$1,100",
@@ -11837,71 +11869,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-base-liquida-even-better-clinical-serum-foundation-spf-20-cn-90-sand-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039694_2_1-b5021e6ac60efd9c6f17914535191982-480-0.webp"
-  },
-  {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 BEIGE",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$1,100",
-    "providerPrice": "$1,100",
-    "regularPrice": "$1,100",
-    "salePrice": "$1,100",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-primer-sos-primer-peach-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039693_2_1-9f466994cf3863a33917914535138738-480-0.webp"
-  },
-  {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 VAINILLA",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$1,100",
-    "providerPrice": "$1,100",
-    "regularPrice": "$1,100",
-    "salePrice": "$1,100",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/mac-paleta-de-correctores-conceal-and-correct-palette-medium-deep-6g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039692_2_1-bcc45b49bcd1e6123417914535110178-480-0.webp"
-  },
-  {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 CAPUCCINO",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$1,100",
-    "providerPrice": "$1,100",
-    "regularPrice": "$1,100",
-    "salePrice": "$1,100",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/mac-labial-m-a-cximal-silky-matte-lipstick-candy-yum-yum-3-5g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039703_2_1-f6d384e613c4e7a09d17914517933011-480-0.webp"
-  },
-  {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION VELVET NATURAL 107C",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$1,100",
-    "providerPrice": "$1,100",
-    "regularPrice": "$1,100",
-    "salePrice": "$1,100",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/guerlain-labial-liquido-kisskiss-bee-glow-oil-809-lavender-glow-9-5ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80079898_2_1-bea266791e1c87a0c617914518552395-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039700_2_1-544759a01a68edef0517914535266817-480-0.webp"
   },
   {
     "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SAND",
@@ -11918,6 +11886,22 @@ window.UFRA_PRODUCTS = [
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-delineador-para-ojos-liquidlast-24-hour-waterproof-liner-liquid-point-black-2-5ml.html",
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039694_2_1-b5021e6ac60efd9c6f17914535191982-480-0.webp"
+  },
+  {
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 AUBURN",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$1,100",
+    "providerPrice": "$1,100",
+    "regularPrice": "$1,100",
+    "salePrice": "$1,100",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/guerlain-labial-liquido-kisskiss-bee-glow-oil-319-peach-glow-9-5ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039699_2_1-9aae8e5524fa12328817914535234364-480-0.webp"
   },
   {
     "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF 15 - 108.3 ORGANZA",
@@ -11952,84 +11936,68 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039695_3_1-4cb53e231ae2ae26a917914549155214-480-0.webp"
   },
   {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 VAINILLA",
-    "url": "https://ufra.com.mx/clarins-skin-illusion-tinted-moisturizer-spf25-crema-hidratante-con-color-01-80112683.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "belleza",
-    "gender": "unisex",
-    "price": "$1,100",
-    "providerPrice": "$1,100",
-    "regularPrice": "$1,100",
-    "salePrice": "$1,100",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039692_2_1-bcc45b49bcd1e6123417914535110178-480-0.webp"
-  },
-  {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 SANDA WOOD",
+    "name": "CLARINS LABIAL LIP COMFORT OIL RASPBERRY",
     "category": "belleza",
     "gender": "women",
-    "price": "$1,100",
-    "providerPrice": "$1,100",
-    "regularPrice": "$1,100",
-    "salePrice": "$1,100",
+    "price": "$680",
+    "providerPrice": "$680",
+    "regularPrice": "$680",
+    "salePrice": "$680",
     "profit": "$0",
     "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-delineador-de-ojos-waterproof-eye-pencil.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039701_2_1-8ec8f5e677b1ab2ac117914535313101-480-0.webp"
+    "url": "https://ufra.com.mx/clarins-labial-lip-comfort-oil-apricot.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80087544_2-c33e3153a273a13f4617914514608704-480-0.webp"
   },
   {
     "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 AMBER",
     "category": "belleza",
     "gender": "women",
-    "price": "$680",
+    "price": "$1,100",
     "providerPrice": "$1,100",
-    "regularPrice": "$680",
-    "salePrice": "$680",
-    "profit": "$-420",
-    "margin": "-61.8%",
+    "regularPrice": "$1,100",
+    "salePrice": "$1,100",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/guerlain-labial-liquido-kisskiss-bee-glow-oil-309-honey-glow-9-5ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039700_2_1-544759a01a68edef0517914535266817-480-0.webp"
+  },
+  {
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SAND",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$1,100",
+    "providerPrice": "$1,100",
+    "regularPrice": "$1,100",
+    "salePrice": "$1,100",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-velvet-natural-108-3n.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039694_2_1-b5021e6ac60efd9c6f17914535191982-480-0.webp"
+  },
+  {
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF 15 - 108.3 ORGANZA",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$1,100",
+    "providerPrice": "$1,100",
+    "regularPrice": "$1,100",
+    "salePrice": "$1,100",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-mascara-de-pestanas-new-wonder-perfect.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039700_2_1-544759a01a68edef0517914535266817-480-0.webp"
-  },
-  {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION VELVET NATURAL 106N",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$1,100",
-    "providerPrice": "$1,100",
-    "regularPrice": "$1,100",
-    "salePrice": "$1,100",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-velvet-natural-112-3n.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80079897_2_1-23c40b10c5f1e4b55217914518486660-480-0.webp"
-  },
-  {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 BEIGE",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$1,100",
-    "providerPrice": "$1,100",
-    "regularPrice": "$1,100",
-    "salePrice": "$1,100",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/guerlain-labial-liquido-kisskiss-bee-glow-oil-775-poppy-glow-9-5ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039693_2_1-9f466994cf3863a33917914535138738-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039695_2_1-d9a4a3d64913fc345417914549184198-480-0.webp"
   },
   {
     "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 AUBURN",
@@ -12045,42 +12013,10 @@ window.UFRA_PRODUCTS = [
     "profit": "$0",
     "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039699_2_1-9aae8e5524fa12328817914535234364-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039699_2_1-9aae8e5524fa12328817914535234364-480-0.webp"
   },
   {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF 15 - 108.3 ORGANZA",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$1,100",
-    "providerPrice": "$1,100",
-    "regularPrice": "$1,100",
-    "salePrice": "$1,100",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-labial-lip-comfort-oil-apricot.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039695_2_1-d9a4a3d64913fc345417914549184198-480-0.webp"
-  },
-  {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION VELVET NATURAL 107C",
-    "url": "https://ufra.com.mx/mac-delineador-en-gel-m-a-c-colour-excess-gel-pencil-eye-liner-sick-tat-bro-macslj403.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$1,100",
-    "providerPrice": "$1,100",
-    "regularPrice": "$1,100",
-    "salePrice": "$1,100",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80079898_2_1-bea266791e1c87a0c617914518552395-480-0.webp"
-  },
-  {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 AUBURN",
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 SANDA WOOD",
     "url": "https://ufra.com.mx/clarins-desmaquillante-tonico-expres-para-todo-tipo-de-pieles-80082064.html",
     "description": "",
     "shape": "bottle",
@@ -12093,7 +12029,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$0",
     "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039699_2_1-9aae8e5524fa12328817914535234364-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039701_2_1-8ec8f5e677b1ab2ac117914535313101-480-0.webp"
   },
   {
     "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 AUBURN",
@@ -12112,7 +12048,7 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039699_3_1-7ddb97467aa586b8b917914535211237-480-0.webp"
   },
   {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SAND",
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 VAINILLA",
     "category": "belleza",
     "gender": "women",
     "price": "$1,100",
@@ -12124,11 +12060,11 @@ window.UFRA_PRODUCTS = [
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
-    "url": "https://ufra.com.mx/guerlain-labial-liquido-kisskiss-bee-glow-oil-319-peach-glow-9-5ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039694_2_1-b5021e6ac60efd9c6f17914535191982-480-0.webp"
+    "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-velvet-natural-106n.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039692_2_1-bcc45b49bcd1e6123417914535110178-480-0.webp"
   },
   {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION VELVET NATURAL 107C",
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 SANDA WOOD",
     "category": "belleza",
     "gender": "women",
     "price": "$1,100",
@@ -12140,8 +12076,40 @@ window.UFRA_PRODUCTS = [
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-spf15-capuccino.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80079898_2_1-bea266791e1c87a0c617914518552395-480-0.webp"
+    "url": "https://ufra.com.mx/guerlain-labial-liquido-kisskiss-bee-glow-oil-458-pop-rose-glow-9-5ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039701_2_1-8ec8f5e677b1ab2ac117914535313101-480-0.webp"
+  },
+  {
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION VELVET - 112C",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$1,100",
+    "providerPrice": "$1,100",
+    "regularPrice": "$1,100",
+    "salePrice": "$1,100",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/clarins-primer-sos-primer-peach-30ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80079905_2_1-d218003df17c825f2e17914499933182-480-0.webp"
+  },
+  {
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 AMBER",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$1,100",
+    "providerPrice": "$1,100",
+    "regularPrice": "$1,100",
+    "salePrice": "$1,100",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/guerlain-labial-liquido-kisskiss-bee-glow-oil-775-poppy-glow-9-5ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039700_2_1-544759a01a68edef0517914535266817-480-0.webp"
   },
   {
     "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 BEIGE",
@@ -12158,54 +12126,6 @@ window.UFRA_PRODUCTS = [
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-aceite-corporal-tonic-treatment-oil.html",
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039693_2_1-9f466994cf3863a33917914535138738-480-0.webp"
-  },
-  {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION HONEY",
-    "url": "https://ufra.com.mx/clarins-lip-comfort-oil-01-pale-pink-80106557.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "belleza",
-    "gender": "unisex",
-    "price": "$1,100",
-    "providerPrice": "$1,100",
-    "regularPrice": "$1,100",
-    "salePrice": "$1,100",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039698_2_1-a5aa18aa4cc832a0da17914535213163-480-0.webp"
-  },
-  {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 SANDA WOOD",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$1,100",
-    "providerPrice": "$1,100",
-    "regularPrice": "$1,100",
-    "salePrice": "$1,100",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/mac-paleta-de-correctores-conceal-and-correct-palette-dark-6g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039701_2_1-8ec8f5e677b1ab2ac117914535313101-480-0.webp"
-  },
-  {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 CAPUCCINO",
-    "url": "https://ufra.com.mx/mac-base-de-maquillaje-liquida-studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control-nc17-macsrmx55.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "belleza",
-    "gender": "unisex",
-    "price": "$1,100",
-    "providerPrice": "$1,100",
-    "regularPrice": "$1,100",
-    "salePrice": "$1,100",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039703_2_1-f6d384e613c4e7a09d17914517933011-480-0.webp"
   },
   {
     "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 BEIGE",
@@ -12240,9 +12160,12 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039693_2_1-9f466994cf3863a33917914535138738-480-0.webp"
   },
   {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF 15 - 108.3 ORGANZA",
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 AMBER",
+    "url": "https://ufra.com.mx/clarins-lip-comfort-oil-03-lychee-80106559.html",
+    "description": "",
+    "shape": "bottle",
     "category": "belleza",
-    "gender": "women",
+    "gender": "unisex",
     "price": "$1,100",
     "providerPrice": "$1,100",
     "regularPrice": "$1,100",
@@ -12250,13 +12173,10 @@ window.UFRA_PRODUCTS = [
     "profit": "$0",
     "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/guerlain-labial-liquido-kisskiss-bee-glow-oil-309-honey-glow-9-5ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039695_2_1-d9a4a3d64913fc345417914549184198-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039700_2_1-544759a01a68edef0517914535266817-480-0.webp"
   },
   {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 SANDA WOOD",
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 VAINILLA",
     "category": "belleza",
     "gender": "women",
     "price": "$1,100",
@@ -12268,8 +12188,24 @@ window.UFRA_PRODUCTS = [
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-velvet-natural-108w.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039701_2_1-8ec8f5e677b1ab2ac117914535313101-480-0.webp"
+    "url": "https://ufra.com.mx/mac-labial-m-a-cximal-silky-matte-lipstick-candy-yum-yum-3-5g.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039692_2_1-bcc45b49bcd1e6123417914535110178-480-0.webp"
+  },
+  {
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 AMBER",
+    "url": "https://ufra.com.mx/mac-base-de-maquillaje-liquida-studio-fix-fluid-spf-15-24hr-matte-foundation-oil-control-nc17-macsrmx55.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "belleza",
+    "gender": "unisex",
+    "price": "$1,100",
+    "providerPrice": "$1,100",
+    "regularPrice": "$1,100",
+    "salePrice": "$1,100",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039700_2_1-544759a01a68edef0517914535266817-480-0.webp"
   },
   {
     "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 CAPUCCINO",
@@ -12288,6 +12224,22 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039703_3_1-b4dcb2703e40e8589717914517905449-480-0.webp"
   },
   {
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION HONEY",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$1,100",
+    "providerPrice": "$1,100",
+    "regularPrice": "$1,100",
+    "salePrice": "$1,100",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/clarins-delineador-de-ojos-waterproof-eye-pencil.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039698_2_1-a5aa18aa4cc832a0da17914535213163-480-0.webp"
+  },
+  {
     "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 AUBURN",
     "category": "belleza",
     "gender": "women",
@@ -12300,8 +12252,24 @@ window.UFRA_PRODUCTS = [
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-velvet-natural-106n.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039699_2_1-9aae8e5524fa12328817914535234364-480-0.webp"
+    "url": "https://ufra.com.mx/mac-paleta-de-correctores-conceal-and-correct-palette-dark-6g.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039699_2_1-9aae8e5524fa12328817914535234364-480-0.webp"
+  },
+  {
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 SANDA WOOD",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$1,100",
+    "providerPrice": "$1,100",
+    "regularPrice": "$1,100",
+    "salePrice": "$1,100",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-velvet-natural-108w.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039701_2_1-8ec8f5e677b1ab2ac117914535313101-480-0.webp"
   },
   {
     "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 SANDA WOOD",
@@ -12320,71 +12288,7 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039701_2_1-8ec8f5e677b1ab2ac117914535313101-480-0.webp"
   },
   {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 AUBURN",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$1,100",
-    "providerPrice": "$1,100",
-    "regularPrice": "$1,100",
-    "salePrice": "$1,100",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/guerlain-labial-liquido-kisskiss-bee-glow-oil-458-pop-rose-glow-9-5ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039699_2_1-9aae8e5524fa12328817914535234364-480-0.webp"
-  },
-  {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION VELVET NATURAL 107C",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$1,100",
-    "providerPrice": "$1,100",
-    "regularPrice": "$1,100",
-    "salePrice": "$1,100",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/mac-base-liquida-studio-fix-fluid-spf15-24hr-matte-foundation-oil-control-nc42-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80079898_2_1-bea266791e1c87a0c617914518552395-480-0.webp"
-  },
-  {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION HONEY",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$1,100",
-    "providerPrice": "$1,100",
-    "regularPrice": "$1,100",
-    "salePrice": "$1,100",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/guerlain-labial-liquido-kisskiss-bee-glow-oil-258-rose-glow-9-5ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039698_2_1-a5aa18aa4cc832a0da17914535213163-480-0.webp"
-  },
-  {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION HONEY",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$1,100",
-    "providerPrice": "$1,100",
-    "regularPrice": "$1,100",
-    "salePrice": "$1,100",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-velvet-natural-107c.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039698_2_1-a5aa18aa4cc832a0da17914535213163-480-0.webp"
-  },
-  {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 SANDA WOOD",
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SAND",
     "category": "belleza",
     "gender": "women",
     "price": "$1,100",
@@ -12397,10 +12301,42 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-corrector-even-better-all-over-concealer-eraser-cn-28-ivory-6ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039701_2_1-8ec8f5e677b1ab2ac117914535313101-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039694_2_1-b5021e6ac60efd9c6f17914535191982-480-0.webp"
   },
   {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 VAINILLA",
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 AUBURN",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$1,100",
+    "providerPrice": "$1,100",
+    "regularPrice": "$1,100",
+    "salePrice": "$1,100",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/mac-paleta-de-correctores-conceal-and-correct-palette-medium-deep-6g.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039699_2_1-9aae8e5524fa12328817914535234364-480-0.webp"
+  },
+  {
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 SANDA WOOD",
+    "url": "https://ufra.com.mx/clarins-skin-illusion-tinted-moisturizer-spf25-crema-hidratante-con-color-01-80112683.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "belleza",
+    "gender": "unisex",
+    "price": "$1,100",
+    "providerPrice": "$1,100",
+    "regularPrice": "$1,100",
+    "salePrice": "$1,100",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039701_2_1-8ec8f5e677b1ab2ac117914535313101-480-0.webp"
+  },
+  {
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 AMBER",
     "category": "belleza",
     "gender": "women",
     "price": "$1,100",
@@ -12413,7 +12349,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-prebase-matificante-studio-fix-mattifine-12hr-shine-control-primer-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039692_2_1-bcc45b49bcd1e6123417914535110178-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039700_2_1-544759a01a68edef0517914535266817-480-0.webp"
   },
   {
     "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION VELVET - 112C",
@@ -12432,7 +12368,23 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80079905_2_1-d218003df17c825f2e17914499933182-480-0.webp"
   },
   {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION VELVET NATURAL 106N",
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 AMBER",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$1,100",
+    "providerPrice": "$1,100",
+    "regularPrice": "$1,100",
+    "salePrice": "$1,100",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-velvet-natural-112-3n.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039700_2_1-544759a01a68edef0517914535266817-480-0.webp"
+  },
+  {
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 CAPUCCINO",
     "category": "belleza",
     "gender": "women",
     "price": "$1,100",
@@ -12445,26 +12397,10 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-labial-lip-comfort-oil-honey.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80079897_2_1-23c40b10c5f1e4b55217914518486660-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039703_2_1-f6d384e613c4e7a09d17914517933011-480-0.webp"
   },
   {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 BEIGE",
-    "url": "https://ufra.com.mx/clarins-lip-comfort-oil-03-lychee-80106559.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "belleza",
-    "gender": "unisex",
-    "price": "$1,100",
-    "providerPrice": "$1,100",
-    "regularPrice": "$1,100",
-    "salePrice": "$1,100",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039693_2_1-9f466994cf3863a33917914535138738-480-0.webp"
-  },
-  {
-    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF 15 - 108.3 ORGANZA",
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 CAPUCCINO",
     "category": "belleza",
     "gender": "women",
     "price": "$1,100",
@@ -12476,8 +12412,56 @@ window.UFRA_PRODUCTS = [
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-velvet-natural-108-3n.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80039695_2_1-d9a4a3d64913fc345417914549184198-480-0.webp"
+    "url": "https://ufra.com.mx/guerlain-labial-liquido-kisskiss-bee-glow-oil-809-lavender-glow-9-5ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039703_2_1-f6d384e613c4e7a09d17914517933011-480-0.webp"
+  },
+  {
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF 15 - 108.3 ORGANZA",
+    "url": "https://ufra.com.mx/mac-delineador-en-gel-m-a-c-colour-excess-gel-pencil-eye-liner-sick-tat-bro-macslj403.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$1,100",
+    "providerPrice": "$1,100",
+    "regularPrice": "$1,100",
+    "salePrice": "$1,100",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039695_2_1-d9a4a3d64913fc345417914549184198-480-0.webp"
+  },
+  {
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION SPF15 AMBER",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$1,100",
+    "providerPrice": "$1,100",
+    "regularPrice": "$1,100",
+    "salePrice": "$1,100",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-spf15-capuccino.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80039700_2_1-544759a01a68edef0517914535266817-480-0.webp"
+  },
+  {
+    "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION VELVET NATURAL 106N",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$1,100",
+    "providerPrice": "$1,100",
+    "regularPrice": "$1,100",
+    "salePrice": "$1,100",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/mac-base-liquida-studio-fix-fluid-spf15-24hr-matte-foundation-oil-control-nc42-30ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80079897_2_1-23c40b10c5f1e4b55217914518486660-480-0.webp"
   },
   {
     "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION VELVET NATURAL 108W",
@@ -12493,7 +12477,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-fitch-authentic-self-man-100ml-edt-16811.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80079899_2_1-e5b042894e8fbd8f5c17914518841999-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80079899_2_1-e5b042894e8fbd8f5c17914518841999-480-0.webp"
   },
   {
     "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION VELVET NATURAL 108W",
@@ -12509,7 +12493,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-fitch-away-man-100ml-edt-16970.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80079899_2_1-e5b042894e8fbd8f5c17914518841999-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80079899_2_1-e5b042894e8fbd8f5c17914518841999-480-0.webp"
   },
   {
     "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION VELVET NATURAL 108W",
@@ -12525,7 +12509,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-fitch-away-tonight-man-100ml-edt-16930.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80079899_2_1-e5b042894e8fbd8f5c17914518841999-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80079899_2_1-e5b042894e8fbd8f5c17914518841999-480-0.webp"
   },
   {
     "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION VELVET NATURAL 108W",
@@ -12541,7 +12525,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-fitch-away-tonight-woman-100ml-edp-16990.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80079899_2_1-e5b042894e8fbd8f5c17914518841999-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80079899_2_1-e5b042894e8fbd8f5c17914518841999-480-0.webp"
   },
   {
     "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION VELVET NATURAL 108W",
@@ -12557,7 +12541,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-fitch-away-weekend-man-100ml-edt-16940.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80079899_2_1-e5b042894e8fbd8f5c17914518841999-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80079899_2_1-e5b042894e8fbd8f5c17914518841999-480-0.webp"
   },
   {
     "name": "CLARINS BASE DE MAQUILLAJE SKIN ILLUSION VELVET NATURAL 108W",
@@ -12573,7 +12557,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-fitch-away-weekend-woman-100ml-edp-16995.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80079899_2_1-e5b042894e8fbd8f5c17914518841999-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80079899_2_1-e5b042894e8fbd8f5c17914518841999-480-0.webp"
   },
   {
     "name": "CLARINS BASE LIQUIDA EVERLASTING FOUNDATION - 108.3N ORGANZA 30ML",
@@ -12701,7 +12685,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-mascara-para-pestanas-lash-and-brow-double-fix-mascara-8ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80079895_2-e7b81c77aff0bd6bfc17914571985090-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80079895_2-e7b81c77aff0bd6bfc17914571985090-480-0.webp"
   },
   {
     "name": "CLARINS BASE LÍQUIDA SKIN ILLUSION VELVET - 105N 30ML",
@@ -12717,7 +12701,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-polvo-bronceador-ever-bronze-compact-powder-medium-10g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80079895_2-e7b81c77aff0bd6bfc17914571985090-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80079895_2-e7b81c77aff0bd6bfc17914571985090-480-0.webp"
   },
   {
     "name": "CLARINS BASE LÍQUIDA SKIN ILLUSION VELVET - 105N 30ML",
@@ -12781,7 +12765,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-sombra-para-ojos-dazzleshadow-extreme-emerald-cut-1-5g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80079895_2-e7b81c77aff0bd6bfc17914571985090-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80079895_2-e7b81c77aff0bd6bfc17914571985090-480-0.webp"
   },
   {
     "name": "CLARINS BASE LÍQUIDA SKIN ILLUSION VELVET - 105N 30ML",
@@ -12797,7 +12781,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-sombra-para-ojos-dazzleshadow-extreme-joie-de-glitz-1-5g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80079895_2-e7b81c77aff0bd6bfc17914571985090-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80079895_2-e7b81c77aff0bd6bfc17914571985090-480-0.webp"
   },
   {
     "name": "CLARINS BASE LÍQUIDA SKIN ILLUSION VELVET - 105N 30ML",
@@ -12813,7 +12797,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-sombra-para-ojos-dazzleshadow-extreme-kiss-of-klimt-1-5g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80079895_2-e7b81c77aff0bd6bfc17914571985090-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80079895_2-e7b81c77aff0bd6bfc17914571985090-480-0.webp"
   },
   {
     "name": "CLARINS BASE LÍQUIDA SKIN ILLUSION VELVET - 105N 30ML",
@@ -12832,6 +12816,38 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80079895_2-e7b81c77aff0bd6bfc17914571985090-480-0.webp"
   },
   {
+    "name": "CLARINS CREMA DE DIA MULTI-ACTIVE JOUR - 50ML",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$2,250",
+    "providerPrice": "$1,350",
+    "regularPrice": "$2,480",
+    "salePrice": "$2,250",
+    "profit": "$900",
+    "margin": "40.0%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/estee-lauder-desmaquillante-take-it-away-makeup-remover-lotion-200ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80100567_2-4516f76757ad7fadfd17914613639439-480-0.webp"
+  },
+  {
+    "name": "CLARINS BÁLSAMO CORPORAL TONIC HYDRATING OIL BALM 200ML",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$1,400",
+    "providerPrice": "$960",
+    "regularPrice": "$1,400",
+    "salePrice": "$1,400",
+    "profit": "$440",
+    "margin": "31.4%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/clarins-hidratante-hydra-essentiel-ha-de-noche-50ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80100251_2-52ce84c9a762e8afb617914583732066-480-0.webp"
+  },
+  {
     "name": "CLARINS BLOQUEADOR SOLAR SUNCARE FACE CREAM SPF30 - 50ML",
     "category": "belleza",
     "gender": "women",
@@ -12848,20 +12864,20 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80104575_2-49e0cb9531e11fac7717914613765888-480-0.webp"
   },
   {
-    "name": "CLARINS CREMA DE NOCHE NUTRI-LUMIERE NIGHT CREAM 50ML",
-    "url": "https://ufra.com.mx/clarins-super-restorative-rose-radiance-crema-anti-edad-de-dia-80105569.html",
-    "description": "",
-    "shape": "bottle",
+    "name": "CLARINS ACEITE LIMPIADOR TOTAL CLEANSING OIL - 150ML",
     "category": "belleza",
-    "gender": "unisex",
-    "price": "$3,010",
-    "providerPrice": "$3,010",
-    "regularPrice": "$3,010",
-    "salePrice": "$3,010",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80058249_2-a6209f696cfdcdbe7217914535412508-480-0.webp"
+    "gender": "women",
+    "price": "$1,300",
+    "providerPrice": "$780",
+    "regularPrice": "$2,480",
+    "salePrice": "$1,300",
+    "profit": "$520",
+    "margin": "40.0%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/mac-brillo-labial-lipgloss-con-color-oyster-girl.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80105703_2-74c92120570985541717914613776370-480-0.webp"
   },
   {
     "name": "CLARINS BLOQUEADOR SOLAR SUNCARE FACE CREAM SPF30 - 50ML",
@@ -12869,31 +12885,95 @@ window.UFRA_PRODUCTS = [
     "gender": "women",
     "price": "$1,370",
     "providerPrice": "$820",
-    "regularPrice": "$2,590",
+    "regularPrice": "$2,480",
     "salePrice": "$1,370",
     "profit": "$550",
     "margin": "40.1%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "compact",
-    "url": "https://ufra.com.mx/mac-brillo-labial-lipgloss-con-color-oyster-girl.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80104575_2-49e0cb9531e11fac7717914613765888-480-0.webp"
+    "url": "https://ufra.com.mx/estee-lauder-crema-para-ojos-advanced-night-repair-eye-gel-cream.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80104575_2-49e0cb9531e11fac7717914613765888-480-0.webp"
   },
   {
-    "name": "CLARINS CREMA DE NOCHE EXTRA FIRMING & SMOOTHING NIGHT MOISTURIZER DRY SKIN 50ML",
+    "name": "CLARINS CREMA DE DIA SUPER RESTORATIVE DAY CREAM",
     "category": "belleza",
     "gender": "women",
-    "price": "$3,010",
-    "providerPrice": "$1,880",
-    "regularPrice": "$3,010",
-    "salePrice": "$3,010",
-    "profit": "$1,130",
-    "margin": "37.5%",
-    "pricingStatus": "OK 35-45%",
+    "price": "$2,590",
+    "providerPrice": "$2,480",
+    "regularPrice": "$2,590",
+    "salePrice": "$2,590",
+    "profit": "$110",
+    "margin": "4.2%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
-    "url": "https://ufra.com.mx/clinique-jabon-limpiador-all-about-clean-liquid-facial.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80073706_2-15f5df5518bf2af9d717914559978441-480-0.webp"
+    "url": "https://ufra.com.mx/clarins-crema-de-noche-super-restorative-night-cream-very-dry-skin.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80088221_2-8dd0762806ca21d2da17914550262001-480-0.webp"
+  },
+  {
+    "name": "CLARINS BRUMA HIDRATANTE HYDRA-ESSENTIEL HYDRATING MULTI-PROTECTION MIST",
+    "url": "https://ufra.com.mx/clarins-extra-firming-day-cream-crema-antiedad-de-dia-para-todo-tipo-de-pieles-80110134.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "belleza",
+    "gender": "unisex",
+    "price": "$1,130",
+    "providerPrice": "$680",
+    "regularPrice": "$2,480",
+    "salePrice": "$1,130",
+    "profit": "$450",
+    "margin": "39.8%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80092754_2-96d8bc7093e54c3abc17914550543175-480-0.webp"
+  },
+  {
+    "name": "CLARINS ACEITE DE TRATAMIENTO CORPORAL CONTOUR TREATMENT OIL",
+    "url": "https://ufra.com.mx/clarins-locion-tonica-purificante-80104513.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$2,070",
+    "providerPrice": "$1,240",
+    "regularPrice": "$2,480",
+    "salePrice": "$2,070",
+    "profit": "$830",
+    "margin": "40.1%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80083877_2-0d8352695c99a7ca6617914536117686-480-0.webp"
+  },
+  {
+    "name": "CLARINS BÁLSAMO CORPORAL TONIC HYDRATING OIL BALM 200ML",
+    "url": "https://ufra.com.mx/estee-lauder-advanced-night-repair-rescue-solution-concentrado-facial-gyyk010000.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$1,600",
+    "providerPrice": "$960",
+    "regularPrice": "$3,350",
+    "salePrice": "$1,600",
+    "profit": "$640",
+    "margin": "40.0%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80100251_2-52ce84c9a762e8afb617914583732066-480-0.webp"
+  },
+  {
+    "name": "CLARINS BÁLSAMO CORPORAL TONIC HYDRATING OIL BALM 200ML",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$1,400",
+    "providerPrice": "$960",
+    "regularPrice": "$1,400",
+    "salePrice": "$1,400",
+    "profit": "$440",
+    "margin": "31.4%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/clarins-gel-hidratante-energizing-gel-with-red-ginseng-extract-1.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80100251_2-52ce84c9a762e8afb617914583732066-480-0.webp"
   },
   {
     "name": "CLARINS BÁLSAMO CORPORAL TONIC HYDRATING OIL BALM 200ML",
@@ -12960,20 +13040,20 @@ window.UFRA_PRODUCTS = [
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/8/0/80050528_1.jpg"
   },
   {
-    "name": "CLARINS BLOQUEADOR SOLAR SUNCARE FACE CREAM SPF30 - 50ML",
+    "name": "CLARINS BALSAMO MOISTURE-RICH BODY LOTION",
     "category": "belleza",
     "gender": "women",
-    "price": "$1,370",
-    "providerPrice": "$820",
-    "regularPrice": "$3,010",
-    "salePrice": "$1,370",
-    "profit": "$550",
-    "margin": "40.1%",
+    "price": "$1,500",
+    "providerPrice": "$900",
+    "regularPrice": "$2,480",
+    "salePrice": "$1,500",
+    "profit": "$600",
+    "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "compact",
-    "url": "https://ufra.com.mx/estee-lauder-crema-para-ojos-advanced-night-repair-eye-gel-cream.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80104575_2-49e0cb9531e11fac7717914613765888-480-0.webp"
+    "url": "https://ufra.com.mx/clinique-desmaquillante-all-in-one-cleansing-micellar-milk-makeup-remover-200ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80076239_2_1-1e31bff226094ec47917914499170334-480-0.webp"
   },
   {
     "name": "CLARINS CREMA DE DIA MULTI-ACTIVE JOUR",
@@ -12992,84 +13072,52 @@ window.UFRA_PRODUCTS = [
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/8/0/80095109_2.jpg"
   },
   {
-    "name": "CLARINS CREMA DE NOCHE SUPER RESTORATIVE NIGHT CREAM",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$3,010",
-    "providerPrice": "$2,590",
-    "regularPrice": "$3,010",
-    "salePrice": "$3,010",
-    "profit": "$420",
-    "margin": "14.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-bloqueador-solar-suncare-face-cream-spf30-50ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80088226_2-eca8b95dd569b8ef1117914550011804-480-0.webp"
-  },
-  {
-    "name": "CLARINS BLOQUEADOR SOLAR SUNCARE FACE CREAM SPF30 - 50ML",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$1,370",
-    "providerPrice": "$820",
-    "regularPrice": "$2,590",
-    "salePrice": "$1,370",
-    "profit": "$550",
-    "margin": "40.1%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-crema-de-noche-super-restorative-night-cream-very-dry-skin.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80104575_2-49e0cb9531e11fac7717914613765888-480-0.webp"
-  },
-  {
     "name": "CLARINS BRUMA HIDRATANTE HYDRA-ESSENTIEL HYDRATING MULTI-PROTECTION MIST",
-    "url": "https://ufra.com.mx/clarins-locion-tonica-purificante-80104513.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
+    "category": "belleza",
+    "gender": "women",
     "price": "$1,130",
     "providerPrice": "$680",
-    "regularPrice": "$3,010",
+    "regularPrice": "$2,480",
     "salePrice": "$1,130",
     "profit": "$450",
     "margin": "39.8%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80092754_2-96d8bc7093e54c3abc17914550543175-480-0.webp"
-  },
-  {
-    "name": "CLARINS CREMA DE DIA SUPER RESTORATIVE DAY CREAM",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$1,270",
-    "providerPrice": "$2,480",
-    "regularPrice": "$1,270",
-    "salePrice": "$1,270",
-    "profit": "$-1,210",
-    "margin": "-95.3%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-gel-hidratante-perfectionist-pro-multi-defense-aqua-uv-gel-spf50-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80088221_2-8dd0762806ca21d2da17914550262001-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80092754_2-96d8bc7093e54c3abc17914550543175-480-0.webp"
+  },
+  {
+    "name": "CLARINS ACEITE FACIAL LOTUS FACE TREATMENT OIL",
+    "url": "https://ufra.com.mx/clarins-desmaquillante-bifasico-para-ojos-80082062.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$1,400",
+    "providerPrice": "$1,030",
+    "regularPrice": "$1,400",
+    "salePrice": "$1,400",
+    "profit": "$370",
+    "margin": "26.4%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80083854_2_1-311d912bd573216f2e17914500250933-480-0.webp"
   },
   {
     "name": "CLARINS AGUA MICELAR LIMPIADORA",
-    "url": "https://ufra.com.mx/clarins-espuma-limpiadora-suave-calmante-80104490.html",
+    "url": "https://ufra.com.mx/clarins-roll-on-deodorant-desodorante-en-roll-on-80104646.html",
     "description": "",
     "shape": "bottle",
     "category": "fragancias",
     "gender": "unisex",
     "price": "$1,250",
     "providerPrice": "$750",
-    "regularPrice": "$3,010",
+    "regularPrice": "$2,480",
     "salePrice": "$1,250",
     "profit": "$500",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80104530_1-8b76c88a34a75f97d217914627545456-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80104530_1-8b76c88a34a75f97d217914627545456-480-0.webp"
   },
   {
     "name": "CLARINS CREMA DE DIA SUPER RESTORATIVE DAY CREAM VERY DRY SKIN",
@@ -13085,71 +13133,71 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-suero-facial-perfectionist-pro-rapid-firm-plus-lift-treatment.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80088222_2-0e5824c5b28a2de7df17914549760637-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80088222_2-0e5824c5b28a2de7df17914549760637-480-0.webp"
   },
   {
-    "name": "CLARINS CREMA DE DIA SUPER RESTORATIVE DAY CREAM VERY DRY SKIN",
+    "name": "ESTEE LAUDER SUERO FACIAL PERFECTIONIST PRO RAPID FIRM PLUS LIFT TREATMENT",
     "category": "belleza",
     "gender": "women",
-    "price": "$2,590",
-    "providerPrice": "$2,480",
-    "regularPrice": "$2,590",
-    "salePrice": "$2,590",
-    "profit": "$110",
-    "margin": "4.2%",
+    "price": "$4,440",
+    "providerPrice": "$4,440",
+    "regularPrice": "$4,440",
+    "salePrice": "$4,440",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-bruma-hidratante-hydra-essentiel-hydrating-multi-protection-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80088222_2-0e5824c5b28a2de7df17914549760637-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/p25w010000_2-b75c8337a7b7536a0b17914549707164-480-0.webp"
   },
   {
-    "name": "CLARINS CREMA DE DIA SUPER RESTORATIVE DAY CREAM VERY DRY SKIN",
+    "name": "ESTEE LAUDER SUERO FACIAL PERFECTIONIST PRO RAPID FIRM PLUS LIFT TREATMENT",
     "category": "belleza",
     "gender": "women",
-    "price": "$2,590",
-    "providerPrice": "$2,480",
-    "regularPrice": "$2,590",
-    "salePrice": "$2,590",
-    "profit": "$110",
-    "margin": "4.2%",
+    "price": "$4,440",
+    "providerPrice": "$4,440",
+    "regularPrice": "$4,440",
+    "salePrice": "$4,440",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-crema-de-dia-super-restorative-day-cream.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80088222_2-0e5824c5b28a2de7df17914549760637-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/p25w010000_2-b75c8337a7b7536a0b17914549707164-480-0.webp"
   },
   {
-    "name": "CLARINS CREMA DE DIA SUPER RESTORATIVE DAY CREAM VERY DRY SKIN",
+    "name": "ESTEE LAUDER SUERO FACIAL PERFECTIONIST PRO RAPID FIRM PLUS LIFT TREATMENT",
     "category": "belleza",
     "gender": "women",
-    "price": "$2,590",
-    "providerPrice": "$2,480",
-    "regularPrice": "$2,590",
-    "salePrice": "$2,590",
-    "profit": "$110",
-    "margin": "4.2%",
+    "price": "$4,440",
+    "providerPrice": "$4,440",
+    "regularPrice": "$4,440",
+    "salePrice": "$4,440",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-crema-de-noche-super-restorative-night-cream.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80088222_2-0e5824c5b28a2de7df17914549760637-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/p25w010000_2-b75c8337a7b7536a0b17914549707164-480-0.webp"
   },
   {
-    "name": "CLARINS CREMA DE DIA SUPER RESTORATIVE DAY CREAM VERY DRY SKIN",
+    "name": "ESTEE LAUDER SUERO FACIAL PERFECTIONIST PRO RAPID FIRM PLUS LIFT TREATMENT",
     "category": "belleza",
     "gender": "women",
-    "price": "$2,590",
-    "providerPrice": "$2,480",
-    "regularPrice": "$2,590",
-    "salePrice": "$2,590",
-    "profit": "$110",
-    "margin": "4.2%",
+    "price": "$4,440",
+    "providerPrice": "$4,440",
+    "regularPrice": "$4,440",
+    "salePrice": "$4,440",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-crema-para-estrias-body-partner-stretch-mark-firming-cream-175ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80088222_2-0e5824c5b28a2de7df17914549760637-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/p25w010000_2-b75c8337a7b7536a0b17914549707164-480-0.webp"
   },
   {
     "name": "CLARINS CREMA DE DIA SUPER RESTORATIVE DAY CREAM VERY DRY SKIN",
@@ -13168,116 +13216,100 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80088222_2-0e5824c5b28a2de7df17914549760637-480-0.webp"
   },
   {
-    "name": "CLARINS CREMA DE DIA SUPER RESTORATIVE DAY CREAM VERY DRY SKIN",
+    "name": "ESTEE LAUDER SUERO FACIAL PERFECTIONIST PRO RAPID FIRM PLUS LIFT TREATMENT",
     "category": "belleza",
     "gender": "women",
-    "price": "$2,590",
-    "providerPrice": "$2,480",
-    "regularPrice": "$2,590",
-    "salePrice": "$2,590",
-    "profit": "$110",
-    "margin": "4.2%",
+    "price": "$4,440",
+    "providerPrice": "$4,440",
+    "regularPrice": "$4,440",
+    "salePrice": "$4,440",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-suero-reafirmante-extra-firming-serum.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80088222_2-0e5824c5b28a2de7df17914549760637-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/p25w010000_2-b75c8337a7b7536a0b17914549707164-480-0.webp"
   },
   {
-    "name": "CLARINS CREMA DE DIA SUPER RESTORATIVE DAY CREAM VERY DRY SKIN",
+    "name": "ESTEE LAUDER SUERO FACIAL PERFECTIONIST PRO RAPID FIRM PLUS LIFT TREATMENT",
     "category": "belleza",
     "gender": "women",
-    "price": "$2,590",
-    "providerPrice": "$2,480",
-    "regularPrice": "$2,590",
-    "salePrice": "$2,590",
-    "profit": "$110",
-    "margin": "4.2%",
+    "price": "$4,440",
+    "providerPrice": "$4,440",
+    "regularPrice": "$4,440",
+    "salePrice": "$4,440",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-tratamiento-para-cuello-y-escote-super-restorative-decollete-and-neck-concentrate.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80088222_2-0e5824c5b28a2de7df17914549760637-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/p25w010000_2-b75c8337a7b7536a0b17914549707164-480-0.webp"
   },
   {
-    "name": "CLARINS CREMA DE DIA SUPER RESTORATIVE DAY CREAM VERY DRY SKIN",
+    "name": "ESTEE LAUDER SUERO FACIAL PERFECTIONIST PRO RAPID FIRM PLUS LIFT TREATMENT",
     "category": "belleza",
     "gender": "women",
-    "price": "$2,590",
-    "providerPrice": "$2,480",
-    "regularPrice": "$2,590",
-    "salePrice": "$2,590",
-    "profit": "$110",
-    "margin": "4.2%",
+    "price": "$4,440",
+    "providerPrice": "$4,440",
+    "regularPrice": "$4,440",
+    "salePrice": "$4,440",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-tratamiento-para-labios-extra-firming-lip-and-contour-balm-15ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80088222_2-0e5824c5b28a2de7df17914549760637-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/p25w010000_2-b75c8337a7b7536a0b17914549707164-480-0.webp"
   },
   {
-    "name": "CLARINS CREMA DE DIA SUPER RESTORATIVE DAY CREAM VERY DRY SKIN",
+    "name": "ESTEE LAUDER SUERO FACIAL PERFECTIONIST PRO RAPID FIRM PLUS LIFT TREATMENT",
     "category": "belleza",
     "gender": "women",
-    "price": "$2,590",
-    "providerPrice": "$2,480",
-    "regularPrice": "$2,590",
-    "salePrice": "$2,590",
-    "profit": "$110",
-    "margin": "4.2%",
+    "price": "$4,440",
+    "providerPrice": "$4,440",
+    "regularPrice": "$4,440",
+    "salePrice": "$4,440",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-bloqueador-solar-spf-50-mineral-sunscreen-fluid-for-face.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80088222_2-0e5824c5b28a2de7df17914549760637-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/p25w010000_2-b75c8337a7b7536a0b17914549707164-480-0.webp"
   },
   {
-    "name": "CLARINS CREMA DE NOCHE EXTRA FIRMING & SMOOTHING NIGHT MOISTURIZER DRY SKIN 50ML",
+    "name": "CLARINS BALSAMO MOISTURE-RICH BODY LOTION",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$1,400",
+    "providerPrice": "$900",
+    "regularPrice": "$1,400",
+    "salePrice": "$1,400",
+    "profit": "$500",
+    "margin": "35.7%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/clinique-jabon-limpiador-all-about-clean-liquid-facial.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80076239_2_1-1e31bff226094ec47917914499170334-480-0.webp"
+  },
+  {
+    "name": "CLARINS CREMA DE DIA SUPER RESTORATIVE DAY CREAM",
     "url": "https://ufra.com.mx/clarins-sos-pure-rebalancing-clay-mask-80116491.html",
     "description": "",
     "shape": "bottle",
     "category": "fragancias",
     "gender": "unisex",
-    "price": "$3,010",
-    "providerPrice": "$1,880",
-    "regularPrice": "$3,010",
-    "salePrice": "$3,010",
-    "profit": "$1,130",
-    "margin": "37.5%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80073706_2-15f5df5518bf2af9d717914559978441-480-0.webp"
-  },
-  {
-    "name": "CLARINS CREMA DE NOCHE NUTRI-LUMIERE NIGHT CREAM 50ML",
-    "url": "https://ufra.com.mx/clarins-agua-micelar-limpiadora-80104530.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$3,010",
-    "providerPrice": "$3,010",
-    "regularPrice": "$3,010",
-    "salePrice": "$3,010",
+    "price": "$2,480",
+    "providerPrice": "$2,480",
+    "regularPrice": "$2,480",
+    "salePrice": "$2,480",
     "profit": "$0",
     "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80058249_2-a6209f696cfdcdbe7217914535412508-480-0.webp"
-  },
-  {
-    "name": "CLARINS ACEITE FACIAL LOTUS FACE TREATMENT OIL",
-    "url": "https://ufra.com.mx/clarins-multi-active-crema-de-noche-para-todo-tipo-de-pieles-80100572.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "belleza",
-    "gender": "unisex",
-    "price": "$1,720",
-    "providerPrice": "$1,030",
-    "regularPrice": "$3,010",
-    "salePrice": "$1,720",
-    "profit": "$690",
-    "margin": "40.1%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80083854_2_1-311d912bd573216f2e17914500250933-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80088221_2-8dd0762806ca21d2da17914550262001-480-0.webp"
   },
   {
     "name": "CLARINS CREMA DE NOCHE EXTRA FIRMING & SMOOTHING NIGHT MOISTURIZER DRY SKIN 50ML",
@@ -13293,7 +13325,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-crema-para-manos-hand-and-nail-nourishing-treatment-cream-100ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80073706_2-15f5df5518bf2af9d717914559978441-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80073706_2-15f5df5518bf2af9d717914559978441-480-0.webp"
   },
   {
     "name": "CLARINS CREMA DE NOCHE EXTRA FIRMING & SMOOTHING NIGHT MOISTURIZER DRY SKIN 50ML",
@@ -13325,7 +13357,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-crema-para-ojos-repairwear-anti-gravity-eye-cream-15ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80073706_2-15f5df5518bf2af9d717914559978441-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80073706_2-15f5df5518bf2af9d717914559978441-480-0.webp"
   },
   {
     "name": "CLARINS CREMA DE NOCHE EXTRA FIRMING & SMOOTHING NIGHT MOISTURIZER DRY SKIN 50ML",
@@ -13341,7 +13373,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-protector-solar-corporal-sun-spf50-sunscreen-body-cream-150ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80073706_2-15f5df5518bf2af9d717914559978441-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80073706_2-15f5df5518bf2af9d717914559978441-480-0.webp"
   },
   {
     "name": "CLARINS CREMA DE NOCHE MULTI-ACTIVE NIGHT CREAM",
@@ -13360,84 +13392,84 @@ window.UFRA_PRODUCTS = [
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/8/0/80091274_2.jpg"
   },
   {
-    "name": "CLARINS AGUA MICELAR LIMPIADORA",
-    "url": "https://ufra.com.mx/clarins-super-restorative-crema-de-dia-spf15-80109432.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "belleza",
-    "gender": "unisex",
-    "price": "$1,250",
-    "providerPrice": "$750",
-    "regularPrice": "$3,010",
-    "salePrice": "$1,250",
-    "profit": "$500",
-    "margin": "40.0%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80104530_1-8b76c88a34a75f97d217914627545456-480-0.webp"
-  },
-  {
-    "name": "CLARINS CREMA DE DIA SUPER RESTORATIVE DAY CREAM",
-    "url": "https://ufra.com.mx/clarins-desmaquillante-bifasico-para-ojos-80082062.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$3,010",
-    "providerPrice": "$2,480",
-    "regularPrice": "$3,010",
-    "salePrice": "$3,010",
-    "profit": "$530",
-    "margin": "17.6%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80088221_2-8dd0762806ca21d2da17914550262001-480-0.webp"
-  },
-  {
-    "name": "CLARINS BRUMA HIDRATANTE HYDRA-ESSENTIEL HYDRATING MULTI-PROTECTION MIST",
-    "url": "https://ufra.com.mx/estee-lauder-advanced-night-repair-rescue-solution-concentrado-facial-gyyk010000.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$1,130",
-    "providerPrice": "$680",
-    "regularPrice": "$3,350",
-    "salePrice": "$1,130",
-    "profit": "$450",
-    "margin": "39.8%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80092754_2-96d8bc7093e54c3abc17914550543175-480-0.webp"
-  },
-  {
-    "name": "CLARINS BLOQUEADOR SOLAR SUNCARE FACE CREAM SPF30 - 50ML",
-    "url": "https://ufra.com.mx/clarins-extra-firming-day-cream-crema-antiedad-de-dia-para-todo-tipo-de-pieles-80110134.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "belleza",
-    "gender": "unisex",
-    "price": "$1,370",
-    "providerPrice": "$820",
-    "regularPrice": "$2,590",
-    "salePrice": "$1,370",
-    "profit": "$550",
-    "margin": "40.1%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80104575_2-49e0cb9531e11fac7717914613765888-480-0.webp"
-  },
-  {
-    "name": "CLARINS BRUMA HIDRATANTE HYDRA-ESSENTIEL HYDRATING MULTI-PROTECTION MIST",
+    "name": "CLARINS CREMA CORPORAL ADVANCED BODY SHAPING CREAM - 200G",
     "category": "belleza",
     "gender": "women",
-    "price": "$1,130",
-    "providerPrice": "$680",
-    "regularPrice": "$3,010",
-    "salePrice": "$1,130",
-    "profit": "$450",
-    "margin": "39.8%",
+    "price": "$2,330",
+    "providerPrice": "$1,400",
+    "regularPrice": "$2,480",
+    "salePrice": "$2,330",
+    "profit": "$930",
+    "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-gel-hidratante-energizing-gel-with-red-ginseng-extract-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80092754_2-96d8bc7093e54c3abc17914550543175-480-0.webp"
+    "url": "https://ufra.com.mx/clarins-hidratante-anti-pollution-multi-protection-moisturizing.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80093314_2-4468382b84ad5fd0c417914572252039-480-0.webp"
+  },
+  {
+    "name": "CLARINS ACEITE FACIAL LOTUS FACE TREATMENT OIL",
+    "url": "https://ufra.com.mx/clarins-super-restorative-rose-radiance-crema-anti-edad-de-dia-80105569.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "belleza",
+    "gender": "unisex",
+    "price": "$1,720",
+    "providerPrice": "$1,030",
+    "regularPrice": "$2,480",
+    "salePrice": "$1,720",
+    "profit": "$690",
+    "margin": "40.1%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80083854_2_1-311d912bd573216f2e17914500250933-480-0.webp"
+  },
+  {
+    "name": "CLARINS BRUMA HIDRATANTE HYDRA-ESSENTIEL HYDRATING MULTI-PROTECTION MIST",
+    "url": "https://ufra.com.mx/clarins-agua-micelar-limpiadora-80104530.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$1,130",
+    "providerPrice": "$680",
+    "regularPrice": "$2,480",
+    "salePrice": "$1,130",
+    "profit": "$450",
+    "margin": "39.8%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80092754_2-96d8bc7093e54c3abc17914550543175-480-0.webp"
+  },
+  {
+    "name": "CLARINS CREMA DE DIA MULTI-ACTIVE JOUR - 50ML",
+    "url": "https://ufra.com.mx/clarins-multi-active-crema-de-dia-spf15-80100569.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "belleza",
+    "gender": "unisex",
+    "price": "$2,250",
+    "providerPrice": "$1,350",
+    "regularPrice": "$2,480",
+    "salePrice": "$2,250",
+    "profit": "$900",
+    "margin": "40.0%",
+    "pricingStatus": "OK 35-45%",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80100567_2-4516f76757ad7fadfd17914613639439-480-0.webp"
+  },
+  {
+    "name": "CLARINS ACEITE FACIAL LOTUS FACE TREATMENT OIL",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$1,720",
+    "providerPrice": "$1,030",
+    "regularPrice": "$2,480",
+    "salePrice": "$1,720",
+    "profit": "$690",
+    "margin": "40.1%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/clarins-bloqueador-solar-suncare-face-cream-spf30-50ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80083854_2_1-311d912bd573216f2e17914500250933-480-0.webp"
   },
   {
     "name": "CLARINS CREMA EXFOLIANTE GENTLE PEELING SMOOTH AWAY",
@@ -13485,7 +13517,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-crema-hidromatificante-my-clarins-re-boost-matte-hydra-matifying-cream-50ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80102018_2-46f405746b99470bfd17914593341515-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80102018_2-46f405746b99470bfd17914593341515-480-0.webp"
   },
   {
     "name": "CLARINS CREMA HIDRA-ENERGIZANTE MY CLARINS RE-BOOST HYDRA-ENERGIZING CREAM - 50ML",
@@ -13501,7 +13533,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-gel-dermolimpiador-my-clarins-re-move-purifying-clensing-gel-125ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80102018_2-46f405746b99470bfd17914593341515-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80102018_2-46f405746b99470bfd17914593341515-480-0.webp"
   },
   {
     "name": "CLARINS CREMA HIDRA-ENERGIZANTE MY CLARINS RE-BOOST HYDRA-ENERGIZING CREAM - 50ML",
@@ -13517,23 +13549,23 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-gel-para-imperfecciones-my-clarins-pure-reset-matifying-hydrating-blemish-gel-50ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80102018_2-46f405746b99470bfd17914593341515-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80102018_2-46f405746b99470bfd17914593341515-480-0.webp"
   },
   {
     "name": "CLARINS CREMA HIDRA-ENERGIZANTE MY CLARINS RE-BOOST HYDRA-ENERGIZING CREAM - 50ML",
     "category": "belleza",
     "gender": "women",
-    "price": "$490",
+    "price": "$600",
     "providerPrice": "$600",
-    "regularPrice": "$490",
-    "salePrice": "$490",
-    "profit": "$-110",
-    "margin": "-22.4%",
+    "regularPrice": "$600",
+    "salePrice": "$600",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-gel-para-ojos-my-clarins-re-fresh-fatigue-fighter-eye-care-15ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80102018_2-46f405746b99470bfd17914593341515-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80102018_2-46f405746b99470bfd17914593341515-480-0.webp"
   },
   {
     "name": "CLARINS CREMA HIDRA-ENERGIZANTE MY CLARINS RE-BOOST HYDRA-ENERGIZING CREAM - 50ML",
@@ -13581,7 +13613,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-limpieza-facial-my-cleansing-essentials-sensitive-skin-set.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80102018_2-46f405746b99470bfd17914593341515-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80102018_2-46f405746b99470bfd17914593341515-480-0.webp"
   },
   {
     "name": "CLARINS CREMA HIDRA-ENERGIZANTE MY CLARINS RE-BOOST HYDRA-ENERGIZING CREAM - 50ML",
@@ -13613,7 +13645,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-suero-facial-my-clarins-pure-reset-resurfacing-blemish-serum-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80102018_2-46f405746b99470bfd17914593341515-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80102018_2-46f405746b99470bfd17914593341515-480-0.webp"
   },
   {
     "name": "CLARINS CREMA HIDRA-ENERGIZANTE MY CLARINS RE-BOOST HYDRA-ENERGIZING CREAM - 50ML",
@@ -13629,7 +13661,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-tonico-corporal-tonic-bath-and-shower-concentrate-200ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80102018_2-46f405746b99470bfd17914593341515-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80102018_2-46f405746b99470bfd17914593341515-480-0.webp"
   },
   {
     "name": "CLARINS CREMA HIDROMATIFICANTE MY CLARINS RE-BOOST MATTE HYDRA-MATIFYING CREAM - 50ML",
@@ -13645,7 +13677,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-crema-hidra-energizante-my-clarins-re-boost-hydra-energizing-cream-50ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80102026_2-7fa3e263c5da29fb1117914593387869-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80102026_2-7fa3e263c5da29fb1117914593387869-480-0.webp"
   },
   {
     "name": "CLARINS CREMA PARA MANOS HAND & NAIL NOURISHING TREATMENT CREAM 100ML",
@@ -13661,23 +13693,23 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-crema-de-noche-extra-firming-and-smoothing-night-moisturizer-dry-skin-50ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80078438_2-8fb1e910626c6b127417914560128438-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80078438_2-8fb1e910626c6b127417914560128438-480-0.webp"
   },
   {
-    "name": "CLARINS CREMA REVITALIZANTE NUTRI-LUMIÈRE JOUR",
+    "name": "CLARINS BALSAMO MOISTURE-RICH BODY LOTION",
     "category": "belleza",
     "gender": "women",
-    "price": "$2,820",
-    "providerPrice": "$2,820",
+    "price": "$1,500",
+    "providerPrice": "$900",
     "regularPrice": "$2,820",
-    "salePrice": "$2,820",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "salePrice": "$1,500",
+    "profit": "$600",
+    "margin": "40.0%",
+    "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-suero-facial-shaping-facial-lift-serum.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80058247_2-ff00ee5a39e7536dd217914499962066-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80076239_2_1-1e31bff226094ec47917914499170334-480-0.webp"
   },
   {
     "name": "CLARINS DELINEADOR DE OJOS GRAPHIK INK LINER",
@@ -13805,39 +13837,39 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-aceite-de-tratamiento-corporal-contour-treatment-oil.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80071265_2-a6584b6da1093a3b8417914535791225-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80071265_2-a6584b6da1093a3b8417914535791225-480-0.webp"
   },
   {
     "name": "CLARINS HIDRATANTE ANTI-POLLUTION MULTI-PROTECTION MOISTURIZING",
     "category": "belleza",
     "gender": "women",
-    "price": "$1,030",
+    "price": "$1,040",
     "providerPrice": "$1,040",
-    "regularPrice": "$1,030",
-    "salePrice": "$1,030",
-    "profit": "$-10",
-    "margin": "-1.0%",
+    "regularPrice": "$1,040",
+    "salePrice": "$1,040",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-aceite-facial-santal-treatment-oil-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80071265_2-a6584b6da1093a3b8417914535791225-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80071265_2-a6584b6da1093a3b8417914535791225-480-0.webp"
   },
   {
     "name": "CLARINS HIDRATANTE ANTI-POLLUTION MULTI-PROTECTION MOISTURIZING",
     "category": "belleza",
     "gender": "women",
-    "price": "$960",
+    "price": "$1,040",
     "providerPrice": "$1,040",
-    "regularPrice": "$960",
-    "salePrice": "$960",
-    "profit": "$-80",
-    "margin": "-8.3%",
+    "regularPrice": "$1,040",
+    "salePrice": "$1,040",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-exfoliante-corporal-tonic-sugar-polisher.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80071265_2-a6584b6da1093a3b8417914535791225-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80071265_2-a6584b6da1093a3b8417914535791225-480-0.webp"
   },
   {
     "name": "CLARINS HIDRATANTE ANTI-POLLUTION MULTI-PROTECTION MOISTURIZING",
@@ -13853,7 +13885,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-hidratante-en-aceite-facial-blue-orchid-radiance.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80071265_2-a6584b6da1093a3b8417914535791225-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80071265_2-a6584b6da1093a3b8417914535791225-480-0.webp"
   },
   {
     "name": "CLARINS HIDRATANTE ANTI-POLLUTION MULTI-PROTECTION MOISTURIZING",
@@ -14013,7 +14045,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-labial-lip-comfort-oil-raspberry.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80084591_2-22156551a37ce6843217914514561790-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80084591_2-22156551a37ce6843217914514561790-480-0.webp"
   },
   {
     "name": "CLARINS LABIAL LIP COMFORT OIL APRICOT",
@@ -14045,23 +14077,23 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-lapiz-delineador-de-ceja-veluxe-brow-liner-brunette.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80084591_2-22156551a37ce6843217914514561790-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80084591_2-22156551a37ce6843217914514561790-480-0.webp"
   },
   {
     "name": "CLARINS LABIAL LIP COMFORT OIL APRICOT",
     "category": "belleza",
     "gender": "women",
-    "price": "$609",
+    "price": "$680",
     "providerPrice": "$680",
-    "regularPrice": "$609",
-    "salePrice": "$609",
-    "profit": "$-71",
-    "margin": "-11.7%",
+    "regularPrice": "$680",
+    "salePrice": "$680",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-mascara-de-pestanas-extended-play-gigablack-lash.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80084591_2-22156551a37ce6843217914514561790-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80084591_2-22156551a37ce6843217914514561790-480-0.webp"
   },
   {
     "name": "CLARINS LABIAL LIP COMFORT OIL APRICOT",
@@ -14077,7 +14109,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-rubor-en-polvo-coppertone.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80084591_2-22156551a37ce6843217914514561790-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80084591_2-22156551a37ce6843217914514561790-480-0.webp"
   },
   {
     "name": "CLARINS LABIAL LIP COMFORT OIL APRICOT",
@@ -14093,7 +14125,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-rubor-en-polvo-melba.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80084591_2-22156551a37ce6843217914514561790-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80084591_2-22156551a37ce6843217914514561790-480-0.webp"
   },
   {
     "name": "CLARINS LABIAL LIP COMFORT OIL APRICOT",
@@ -14109,7 +14141,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-rubor-en-polvo-raizin.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80084591_2-22156551a37ce6843217914514561790-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80084591_2-22156551a37ce6843217914514561790-480-0.webp"
   },
   {
     "name": "CLARINS LABIAL LIP COMFORT OIL APRICOT",
@@ -14141,7 +14173,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-sombra-de-ojos-extra-dimension-eye-shadow-havana.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80084591_2-22156551a37ce6843217914514561790-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80084591_2-22156551a37ce6843217914514561790-480-0.webp"
   },
   {
     "name": "CLARINS LABIAL LIP COMFORT OIL INTENSE - INTENSE RED 7ML",
@@ -14253,7 +14285,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-exfoliante-comfort-scrub-50ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80098509_2_1-67fcf48c681c9f79c917914498731380-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80098509_2_1-67fcf48c681c9f79c917914498731380-480-0.webp"
   },
   {
     "name": "CLARINS MASCARA DE PESTAÑAS - WONDER PERFECT 4D WATERPROOF",
@@ -14269,7 +14301,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-exfoliante-fresh-scrub-50ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80098509_2_1-67fcf48c681c9f79c917914498731380-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80098509_2_1-67fcf48c681c9f79c917914498731380-480-0.webp"
   },
   {
     "name": "CLARINS MASCARA DE PESTAÑAS - WONDER PERFECT 4D WATERPROOF",
@@ -14301,7 +14333,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/flash-suero-amplificador-de-pestanas-flash-2ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80098509_2_1-67fcf48c681c9f79c917914498731380-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80098509_2_1-67fcf48c681c9f79c917914498731380-480-0.webp"
   },
   {
     "name": "CLARINS MASCARA DE PESTAÑAS DOUBLE FIX MASCARA WATERPROOF TOPCOAT FOR LASHES 7ML",
@@ -14336,22 +14368,6 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80051985_2-fd8cd2dbc82b6db95817914548373522-480-0.webp"
   },
   {
-    "name": "MAC HIDRATANTE PREP + PRIME SKIN REFINED ZONE TREATMENT SOIN",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$1,100",
-    "providerPrice": "$759",
-    "regularPrice": "$1,100",
-    "salePrice": "$1,100",
-    "profit": "$341",
-    "margin": "31.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-spf-15-108-3-organza.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macm7la01_1-108993b9ee978afdfa17914548749013-480-0.webp"
-  },
-  {
     "name": "CLARINS MASCARA DE PESTAÑAS MASCARA SUPRA VOLUME - INTENSE BLACK",
     "category": "belleza",
     "gender": "women",
@@ -14366,54 +14382,6 @@ window.UFRA_PRODUCTS = [
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-base-de-maquillaje-double-wear-maximum-cover-camouflage-makeup-3c4-medium-deep.html",
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80051985_2-fd8cd2dbc82b6db95817914548373522-480-0.webp"
-  },
-  {
-    "name": "MAC HIDRATANTE PREP + PRIME SKIN REFINED ZONE TREATMENT SOIN",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$759",
-    "providerPrice": "$759",
-    "regularPrice": "$759",
-    "salePrice": "$759",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/mac-brillo-labial-lipglass-ruby-woo.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macm7la01_1-108993b9ee978afdfa17914548749013-480-0.webp"
-  },
-  {
-    "name": "MAC BRILLO LABIAL LIPGLASS - RUBY WOO",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$759",
-    "providerPrice": "$469",
-    "regularPrice": "$759",
-    "salePrice": "$759",
-    "profit": "$290",
-    "margin": "38.2%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/mac-hidratante-prep-prime-skin-refined-zone-treatment-soin.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macs3ht32_2-30cb4aa8277398526817914548774503-480-0.webp"
-  },
-  {
-    "name": "MAC HIDRATANTE PREP + PRIME SKIN REFINED ZONE TREATMENT SOIN",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$759",
-    "providerPrice": "$759",
-    "regularPrice": "$759",
-    "salePrice": "$759",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/mac-labial-liquido-lipglass.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macm7la01_1-108993b9ee978afdfa17914548749013-480-0.webp"
   },
   {
     "name": "CLARINS MASCARA PARA CEJAS BROW DUO - COOL BROWN",
@@ -14467,17 +14435,17 @@ window.UFRA_PRODUCTS = [
     "name": "CLARINS PALETA DE SOMBRAS 4 COLOUR EYESHADOW PALETTE 05 JADE GRADATION 4.2G",
     "category": "belleza",
     "gender": "women",
-    "price": "$899",
+    "price": "$980",
     "providerPrice": "$980",
-    "regularPrice": "$899",
-    "salePrice": "$899",
-    "profit": "$-81",
-    "margin": "-9.0%",
+    "regularPrice": "$980",
+    "salePrice": "$980",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-base-de-maquillaje-even-better-makeup-spf15-cn-58-honey-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80063412_2-6d1c39b09872c4368517914559807176-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80063412_2-6d1c39b09872c4368517914559807176-480-0.webp"
   },
   {
     "name": "CLARINS PALETA DE SOMBRAS 4 COLOUR EYESHADOW PALETTE 05 JADE GRADATION 4.2G",
@@ -14493,7 +14461,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-corrector-even-better-allover-concealer-eraser-cn52-neutral-6ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80063412_2-6d1c39b09872c4368517914559807176-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80063412_2-6d1c39b09872c4368517914559807176-480-0.webp"
   },
   {
     "name": "CLARINS PALETA DE SOMBRAS 4 COLOUR EYESHADOW PALETTE 05 JADE GRADATION 4.2G",
@@ -14509,7 +14477,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-delineador-para-ojos-quickliner-for-eyes-07-really-black-0-3g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80063412_2-6d1c39b09872c4368517914559807176-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80063412_2-6d1c39b09872c4368517914559807176-480-0.webp"
   },
   {
     "name": "CLARINS PALETA DE SOMBRAS 4 COLOUR EYESHADOW PALETTE 05 JADE GRADATION 4.2G",
@@ -14541,7 +14509,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-maquillaje-en-polvo-superpowder-double-face-makeup-07-matte-neutral-10g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80063412_2-6d1c39b09872c4368517914559807176-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80063412_2-6d1c39b09872c4368517914559807176-480-0.webp"
   },
   {
     "name": "CLARINS PALETA DE SOMBRAS 4 COLOUR EYESHADOW PALETTE 05 JADE GRADATION 4.2G",
@@ -14557,7 +14525,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-rubor-cheek-pop-blush-01-ginger-pop-3-5g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80063412_2-6d1c39b09872c4368517914559807176-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80063412_2-6d1c39b09872c4368517914559807176-480-0.webp"
   },
   {
     "name": "CLARINS PALETA DE SOMBRAS 4 COLOUR EYESHADOW PALETTE 05 JADE GRADATION 4.2G",
@@ -14621,7 +14589,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-delineador-para-ojos-double-wear-infinite-waterproof-eyeliner-10-blackened-onyx-0-35g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80063412_2-6d1c39b09872c4368517914559807176-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80063412_2-6d1c39b09872c4368517914559807176-480-0.webp"
   },
   {
     "name": "CLARINS POLVO BRONCEADOR 2 EN 1 TWIST TO GLOW - MANDARIN GLEAM",
@@ -14653,7 +14621,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-base-liquida-skin-illusion-velvet-105n-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80086535_2-e37016516c5970462e17914572175037-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80086535_2-e37016516c5970462e17914572175037-480-0.webp"
   },
   {
     "name": "CLARINS RUBOR JOLI BLUSH CHEEKY ROSE",
@@ -14797,23 +14765,23 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-aceite-facial-lotus-face-treatment-oil.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80074262_2-371ec2ba9bdceff1c617914498696931-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80074262_2-371ec2ba9bdceff1c617914498696931-480-0.webp"
   },
   {
     "name": "CLARINS SUERO FACIAL SHAPING FACIAL LIFT SERUM",
     "category": "belleza",
     "gender": "women",
-    "price": "$900",
+    "price": "$2,820",
     "providerPrice": "$2,200",
-    "regularPrice": "$900",
-    "salePrice": "$900",
-    "profit": "$-1,300",
-    "margin": "-144.4%",
+    "regularPrice": "$2,820",
+    "salePrice": "$2,820",
+    "profit": "$620",
+    "margin": "22.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-balsamo-moisture-rich-body-lotion.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80074262_2-371ec2ba9bdceff1c617914498696931-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80074262_2-371ec2ba9bdceff1c617914498696931-480-0.webp"
   },
   {
     "name": "CLARINS SUERO FACIAL SHAPING FACIAL LIFT SERUM",
@@ -14861,7 +14829,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-crema-revitalizante-nutri-lumiere-jour.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80074262_2-371ec2ba9bdceff1c617914498696931-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80074262_2-371ec2ba9bdceff1c617914498696931-480-0.webp"
   },
   {
     "name": "CLARINS SUERO FACIAL SHAPING FACIAL LIFT SERUM",
@@ -14893,23 +14861,23 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-emulsion-revitalizante-plant-gold-nutri-revitalizing-oil-emulsion.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80074262_2-371ec2ba9bdceff1c617914498696931-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80074262_2-371ec2ba9bdceff1c617914498696931-480-0.webp"
   },
   {
     "name": "CLARINS SUERO FACIAL SHAPING FACIAL LIFT SERUM",
     "category": "belleza",
     "gender": "women",
-    "price": "$820",
+    "price": "$2,200",
     "providerPrice": "$2,200",
-    "regularPrice": "$820",
-    "salePrice": "$820",
-    "profit": "$-1,380",
-    "margin": "-168.3%",
+    "regularPrice": "$2,200",
+    "salePrice": "$2,200",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-protector-solar-crema-corporal-uva-uvb-30-50ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80074262_2-371ec2ba9bdceff1c617914498696931-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80074262_2-371ec2ba9bdceff1c617914498696931-480-0.webp"
   },
   {
     "name": "CLARINS SUERO FACIAL SHAPING FACIAL LIFT SERUM",
@@ -14925,7 +14893,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-tratamiento-de-ojos-v-shaping-facial-lift-eye.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80074262_2-371ec2ba9bdceff1c617914498696931-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80074262_2-371ec2ba9bdceff1c617914498696931-480-0.webp"
   },
   {
     "name": "CLARINS SUERO FACIAL SHAPING FACIAL LIFT SERUM",
@@ -15005,7 +14973,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-mascarilla-facial-intensive-wrap.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80002595_2-85752293e21c45756317914365311216-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80002595_2-85752293e21c45756317914365311216-480-0.webp"
   },
   {
     "name": "CLARINS SUERO PARA LE ROSTRO MULTI-INTENSIVE SUPRA SÉRUM",
@@ -15021,7 +14989,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-all-about-eyes.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80002595_2-85752293e21c45756317914365311216-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80002595_2-85752293e21c45756317914365311216-480-0.webp"
   },
   {
     "name": "CLARINS SUERO PARA LE ROSTRO MULTI-INTENSIVE SUPRA SÉRUM",
@@ -15037,7 +15005,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-crema-de-ojos-de-humectacion-intensa-15ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80002595_2-85752293e21c45756317914365311216-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80002595_2-85752293e21c45756317914365311216-480-0.webp"
   },
   {
     "name": "CLARINS SUERO PARA LE ROSTRO MULTI-INTENSIVE SUPRA SÉRUM",
@@ -15053,7 +15021,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-exfoliante-7-day-scrub-cream-rinse-off-fomula.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80002595_2-85752293e21c45756317914365311216-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80002595_2-85752293e21c45756317914365311216-480-0.webp"
   },
   {
     "name": "CLARINS SUERO PARA LE ROSTRO MULTI-INTENSIVE SUPRA SÉRUM",
@@ -15069,7 +15037,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-hidratante-moistur-surge-face-spra-125ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80002595_2-85752293e21c45756317914365311216-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80002595_2-85752293e21c45756317914365311216-480-0.webp"
   },
   {
     "name": "CLARINS SUERO PARA LE ROSTRO MULTI-INTENSIVE SUPRA SÉRUM",
@@ -15085,7 +15053,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-jabon-liquido-for-men-oil-control-face-wash.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80002595_2-85752293e21c45756317914365311216-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80002595_2-85752293e21c45756317914365311216-480-0.webp"
   },
   {
     "name": "CLARINS SUERO PORE CONTROL SERUM 30ML",
@@ -15136,20 +15104,20 @@ window.UFRA_PRODUCTS = [
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/8/0/80068482_2.jpg"
   },
   {
-    "name": "CLARINS TRATAMIENTO PARA CUELLO Y ESCOTE SUPER RESTORATIVE DÉCOLLETÉ AND NECK CONCENTRATE",
+    "name": "ESTEE LAUDER SUERO FACIAL PERFECTIONIST PRO RAPID FIRM PLUS LIFT TREATMENT",
     "category": "belleza",
     "gender": "women",
-    "price": "$2,590",
-    "providerPrice": "$2,130",
-    "regularPrice": "$2,590",
-    "salePrice": "$2,590",
-    "profit": "$460",
-    "margin": "17.8%",
+    "price": "$4,440",
+    "providerPrice": "$4,440",
+    "regularPrice": "$4,440",
+    "salePrice": "$4,440",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-crema-de-dia-super-restorative-day-cream-very-dry-skin.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80084210_2-a90b403d3f0f88c3da17914549907121-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/p25w010000_2-b75c8337a7b7536a0b17914549707164-480-0.webp"
   },
   {
     "name": "CLARINS TRATAMIENTO PARA LABIOS LIP COMFORT OIL INTENSE FUCHSIA 7ML",
@@ -15325,7 +15293,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-base-liquida-everlasting-youth-fluid-illuminating-and-firming-foundation-spf15-114-cappuccino-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/647j020000_2-15b8daa28f49ed289217914570751660-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/647j020000_2-15b8daa28f49ed289217914570751660-480-0.webp"
   },
   {
     "name": "CLINIQUE BASE EN POLVO SUPERPOWDER DOUBLE FACE MAKEUP - MATTE BEIGE 10G",
@@ -15357,7 +15325,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-labial-liquido-water-lip-stain-orange-water-7ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/647j020000_2-15b8daa28f49ed289217914570751660-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/647j020000_2-15b8daa28f49ed289217914570751660-480-0.webp"
   },
   {
     "name": "CLINIQUE BASE EN POLVO SUPERPOWDER DOUBLE FACE MAKEUP - MATTE BEIGE 10G",
@@ -15373,7 +15341,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-sombra-para-ojos-ombre-4-couleurs-03-flame-gradation-4-2g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/647j020000_2-15b8daa28f49ed289217914570751660-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/647j020000_2-15b8daa28f49ed289217914570751660-480-0.webp"
   },
   {
     "name": "CLINIQUE BASE EN POLVO SUPERPOWDER DOUBLE FACE MAKEUP - MATTE BEIGE 10G",
@@ -15389,7 +15357,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-balsamo-labial-chubby-stick-moisturizing-lip-colour-balm-04-mega-melon-3g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/647j020000_2-15b8daa28f49ed289217914570751660-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/647j020000_2-15b8daa28f49ed289217914570751660-480-0.webp"
   },
   {
     "name": "CLINIQUE BASE EN POLVO SUPERPOWDER DOUBLE FACE MAKEUP - MATTE BEIGE 10G",
@@ -15405,7 +15373,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-balsamo-labial-chubby-stick-moisturizing-lip-colour-balm-13-mighty-mimosa-3g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/647j020000_2-15b8daa28f49ed289217914570751660-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/647j020000_2-15b8daa28f49ed289217914570751660-480-0.webp"
   },
   {
     "name": "CLINIQUE BASE EN POLVO SUPERPOWDER DOUBLE FACE MAKEUP - MATTE BEIGE 10G",
@@ -15421,7 +15389,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-rubor-blushing-blush-powder-blush-bashful-blush-6g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/647j020000_2-15b8daa28f49ed289217914570751660-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/647j020000_2-15b8daa28f49ed289217914570751660-480-0.webp"
   },
   {
     "name": "CLINIQUE BASE LIQUIDA EVEN BETTER CLINICAL SERUM FOUNDATION SPF 20 - CN 58 HONEY 30ML",
@@ -15517,7 +15485,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-base-liquida-even-better-clinical-serum-foundation-spf-20-wn-30-biscuit-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ky19090000_2-3d47af6183a5c7421b17914591797062-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ky19090000_2-3d47af6183a5c7421b17914591797062-480-0.webp"
   },
   {
     "name": "CLINIQUE BASE LIQUIDA EVEN BETTER CLINICAL SERUM FOUNDATION SPF 20 - CN 90 SAND 30ML",
@@ -15533,7 +15501,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-mascara-para-pestanas-high-impact-zero-gravity-mascara-black-8ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ky19090000_2-3d47af6183a5c7421b17914591797062-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ky19090000_2-3d47af6183a5c7421b17914591797062-480-0.webp"
   },
   {
     "name": "CLINIQUE BASE LIQUIDA EVEN BETTER CLINICAL SERUM FOUNDATION SPF 20 - CN 90 SAND 30ML",
@@ -15549,7 +15517,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-polvo-bronceador-bronze-goddess-powder-bronzer-deep-21g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ky19090000_2-3d47af6183a5c7421b17914591797062-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ky19090000_2-3d47af6183a5c7421b17914591797062-480-0.webp"
   },
   {
     "name": "CLINIQUE BASE LÍQUIDA EVEN BETTER CLINICAL SERUM FOUNDATION SPF 20 - WN 38 STONE 30ML",
@@ -15613,7 +15581,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-base-de-maquillaje-stay-mate-sand.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/645j240000_2-e4eb31e8ce5f47852a17914513622659-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/645j240000_2-e4eb31e8ce5f47852a17914513622659-480-0.webp"
   },
   {
     "name": "CLINIQUE BASE MAQUILLAJE EN POLVO STAY MATTE SHEER POWDER STAY TEA",
@@ -15629,7 +15597,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-maquillaje-casi-en-polvo-fps-15-fair.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/645j240000_2-e4eb31e8ce5f47852a17914513622659-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/645j240000_2-e4eb31e8ce5f47852a17914513622659-480-0.webp"
   },
   {
     "name": "CLINIQUE BASE MAQUILLAJE EN POLVO STAY MATTE SHEER POWDER STAY TEA",
@@ -15645,7 +15613,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-maquillaje-casi-en-polvo-fps-15-light.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/645j240000_2-e4eb31e8ce5f47852a17914513622659-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/645j240000_2-e4eb31e8ce5f47852a17914513622659-480-0.webp"
   },
   {
     "name": "CLINIQUE BASE MAQUILLAJE EN POLVO STAY MATTE SHEER POWDER STAY TEA",
@@ -15661,7 +15629,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-maquillaje-casi-en-polvo-fps-15-neutral.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/645j240000_2-e4eb31e8ce5f47852a17914513622659-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/645j240000_2-e4eb31e8ce5f47852a17914513622659-480-0.webp"
   },
   {
     "name": "CLINIQUE BASE MAQUILLAJE EN POLVO STAY MATTE SHEER POWDER STAY TEA",
@@ -15677,7 +15645,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-maquillaje-en-polvo-almost-powder-makeup-deep.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/645j240000_2-e4eb31e8ce5f47852a17914513622659-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/645j240000_2-e4eb31e8ce5f47852a17914513622659-480-0.webp"
   },
   {
     "name": "CLINIQUE BASE MAQUILLAJE EN POLVO STAY MATTE SHEER POWDER STAY TEA",
@@ -15693,7 +15661,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-polvo-compacto-bronceador-true-bronze-powder.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/645j240000_2-e4eb31e8ce5f47852a17914513622659-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/645j240000_2-e4eb31e8ce5f47852a17914513622659-480-0.webp"
   },
   {
     "name": "CLINIQUE BASE MAQUILLAJE EN POLVO STAY MATTE SHEER POWDER STAY TEA",
@@ -15709,7 +15677,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-polvo-compacto-transparente-stay-matte-sheer-pressed-powder.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/645j240000_2-e4eb31e8ce5f47852a17914513622659-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/645j240000_2-e4eb31e8ce5f47852a17914513622659-480-0.webp"
   },
   {
     "name": "CLINIQUE BASE MAQUILLAJE EN POLVO STAY MATTE SHEER POWDER STAY TEA",
@@ -15789,7 +15757,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-paleta-de-sombras-4-colour-eyeshadow-palette-05-jade-gradation-4-2g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/62a4070000_2-291ffe77fb0fa7afbb17914560530904-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/62a4070000_2-291ffe77fb0fa7afbb17914560530904-480-0.webp"
   },
   {
     "name": "CLINIQUE DESMAQUILLANTE ALL-IN-ONE CLEANSING MICELLAR MILK + MAKEUP REMOVER - 200ML",
@@ -15805,7 +15773,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-balsamo-corporal-tonic-hydrating-oil-balm-200ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/kl69010000_1-6bd287657b4689846517914572645118-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/kl69010000_1-6bd287657b4689846517914572645118-480-0.webp"
   },
   {
     "name": "CLINIQUE DESMAQUILLANTE ALL-IN-ONE CLEANSING MICELLAR MILK + MAKEUP REMOVER - 200ML",
@@ -15821,7 +15789,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-crema-hidratante-hydra-essentiel-ha-cream-spf15-50ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/kl69010000_1-6bd287657b4689846517914572645118-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/kl69010000_1-6bd287657b4689846517914572645118-480-0.webp"
   },
   {
     "name": "CLINIQUE DESMAQUILLANTE ALL-IN-ONE CLEANSING MICELLAR MILK + MAKEUP REMOVER - 200ML",
@@ -15837,7 +15805,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-tratamiento-corporal-relajante-body-treatment-oil-100ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/kl69010000_1-6bd287657b4689846517914572645118-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/kl69010000_1-6bd287657b4689846517914572645118-480-0.webp"
   },
   {
     "name": "CLINIQUE DESMAQUILLANTE ALL-IN-ONE CLEANSING MICELLAR MILK + MAKEUP REMOVER - 200ML",
@@ -15853,7 +15821,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-desmaquillante-take-the-day-off-cleansing-balm-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/kl69010000_1-6bd287657b4689846517914572645118-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/kl69010000_1-6bd287657b4689846517914572645118-480-0.webp"
   },
   {
     "name": "CLINIQUE DESMAQUILLANTE ALL-IN-ONE CLEANSING MICELLAR MILK + MAKEUP REMOVER - 200ML",
@@ -15885,7 +15853,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-exfoliante-facial-clarifying-lotion-2-487ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/kl69010000_1-6bd287657b4689846517914572645118-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/kl69010000_1-6bd287657b4689846517914572645118-480-0.webp"
   },
   {
     "name": "CLINIQUE DESMAQUILLANTE TAKE THE DAY OFF CLEANSING BALM - 125ML",
@@ -15901,7 +15869,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-crema-corporal-advanced-body-shaping-cream-200g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6cy401000_1-6d99f82dc87dfa7e3617914569192642-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6cy401000_1-6d99f82dc87dfa7e3617914569192642-480-0.webp"
   },
   {
     "name": "CLINIQUE DESMAQUILLANTE TAKE THE DAY OFF CLEANSING BALM - 125ML",
@@ -15949,7 +15917,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-gel-hidratante-hydra-essentiel-matte-gel-moisturizer-75ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6cy401000_1-6d99f82dc87dfa7e3617914569192642-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6cy401000_1-6d99f82dc87dfa7e3617914569192642-480-0.webp"
   },
   {
     "name": "CLINIQUE DESMAQUILLANTE TAKE THE DAY OFF CLEANSING BALM - 125ML",
@@ -15981,7 +15949,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-protector-solar-sun-care-body-cream-spf30-150ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6cy401000_1-6d99f82dc87dfa7e3617914569192642-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6cy401000_1-6d99f82dc87dfa7e3617914569192642-480-0.webp"
   },
   {
     "name": "CLINIQUE DESMAQUILLANTE TAKE THE DAY OFF CLEANSING BALM - 125ML",
@@ -15997,7 +15965,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-exfoliante-facial-clarifying-lotion-4-400ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6cy401000_1-6d99f82dc87dfa7e3617914569192642-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6cy401000_1-6d99f82dc87dfa7e3617914569192642-480-0.webp"
   },
   {
     "name": "CLINIQUE DESMAQUILLANTE TAKE THE DAY OFF CLEANSING BALM - 125ML",
@@ -16013,7 +15981,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-locion-humectante-dramatically-different-moisturizing-lotion-200ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6cy401000_1-6d99f82dc87dfa7e3617914569192642-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6cy401000_1-6d99f82dc87dfa7e3617914569192642-480-0.webp"
   },
   {
     "name": "CLINIQUE DESMAQUILLANTE TAKE THE DAY OFF MAKEUP REMOVER FOR LIDS, LASHES & LIPS 125ML",
@@ -16045,7 +16013,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-suero-para-le-rostro-multi-intensive-supra-serum.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/667h011000_1_2-78e437f5e4e73f6da817914366797891-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/667h011000_1_2-78e437f5e4e73f6da817914366797891-480-0.webp"
   },
   {
     "name": "CLINIQUE EXFOLIANTE FACIAL CLARIFYING LOTION 2 - 200ML",
@@ -16093,7 +16061,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-hidratante-dramatically-different-hydrating-jelly.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/kh97010000_2-ebfb9916a958ddafcb17914536443357-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/kh97010000_2-ebfb9916a958ddafcb17914536443357-480-0.webp"
   },
   {
     "name": "CLINIQUE HIDRATANTE DRAMATICALLY DIFFERENT HYDRATING JELLY",
@@ -16109,7 +16077,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-gel-hidratante-moisture-surge-eye.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/k9fl010000_2-a87d2eada66b1013f917914536342214-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/k9fl010000_2-a87d2eada66b1013f917914536342214-480-0.webp"
   },
   {
     "name": "CLINIQUE HIDRATANTE DRAMATICALLY DIFFERENT HYDRATING JELLY",
@@ -16125,7 +16093,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-crema-de-noche-resilience-lift-night-lifting.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/k9fl010000_2-a87d2eada66b1013f917914536342214-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/k9fl010000_2-a87d2eada66b1013f917914536342214-480-0.webp"
   },
   {
     "name": "CLINIQUE HIDRATANTE DRAMATICALLY DIFFERENT HYDRATING JELLY",
@@ -16141,7 +16109,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-crema-facial-daywear-advanced-multi-protection-anti-oxidant-creme.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/k9fl010000_2-a87d2eada66b1013f917914536342214-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/k9fl010000_2-a87d2eada66b1013f917914536342214-480-0.webp"
   },
   {
     "name": "CLINIQUE HIDRATANTE DRAMATICALLY DIFFERENT HYDRATING JELLY",
@@ -16173,7 +16141,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-crema-para-ojos-daywear-eye-cooling-antioxidant-moisture-gel-creme.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/k9fl010000_2-a87d2eada66b1013f917914536342214-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/k9fl010000_2-a87d2eada66b1013f917914536342214-480-0.webp"
   },
   {
     "name": "CLINIQUE HIDRATANTE DRAMATICALLY DIFFERENT HYDRATING JELLY",
@@ -16189,7 +16157,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-crema-para-ojos-resilience-multi-effect.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/k9fl010000_2-a87d2eada66b1013f917914536342214-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/k9fl010000_2-a87d2eada66b1013f917914536342214-480-0.webp"
   },
   {
     "name": "CLINIQUE HIDRATANTE DRAMATICALLY DIFFERENT HYDRATING JELLY",
@@ -16205,7 +16173,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-humectante-estee-lauder-resilience-multi-effect.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/k9fl010000_2-a87d2eada66b1013f917914536342214-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/k9fl010000_2-a87d2eada66b1013f917914536342214-480-0.webp"
   },
   {
     "name": "CLINIQUE HIDRATANTE DRAMATICALLY DIFFERENT HYDRATING JELLY",
@@ -16221,7 +16189,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-mascarilla-perfectly-clean-multi-action.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/k9fl010000_2-a87d2eada66b1013f917914536342214-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/k9fl010000_2-a87d2eada66b1013f917914536342214-480-0.webp"
   },
   {
     "name": "CLINIQUE HIDRATANTE DRAMATICALLY DIFFERENT HYDRATING JELLY",
@@ -16269,7 +16237,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-crema-para-ojos-fast-response-eye-cream.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/k9fl010000_2-a87d2eada66b1013f917914536342214-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/k9fl010000_2-a87d2eada66b1013f917914536342214-480-0.webp"
   },
   {
     "name": "CLINIQUE LIMPIADOR FACIAL REDNESS SOLUTIONS SOOTHING CLEANSER - 150ML",
@@ -16317,7 +16285,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-desmaquillante-take-the-day-off-cleansing-balm-125ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/z4a7010000_1-f778902a56e880f60e17914570303345-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/z4a7010000_1-f778902a56e880f60e17914570303345-480-0.webp"
   },
   {
     "name": "CLINIQUE LOCIÓN HUMECTANTE DRAMATICALLY DIFFERENT OIL-FREE GEL",
@@ -16365,7 +16333,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-crema-hidratante-moisture-surge-sheer-hydrator-spf-25-50ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/7t5r010000_4-7864d24a0927a1ae8e17914501773016-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/7t5r010000_4-7864d24a0927a1ae8e17914501773016-480-0.webp"
   },
   {
     "name": "CLINIQUE LOCIÓN HUMECTANTE DRAMATICALLY DIFFERENT OIL-FREE GEL",
@@ -16397,7 +16365,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-crema-hidratante-smart-clinical-repair-wrinkle-correcting-rich-cream-50ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/7t5r010000_4-7864d24a0927a1ae8e17914501773016-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/7t5r010000_4-7864d24a0927a1ae8e17914501773016-480-0.webp"
   },
   {
     "name": "CLINIQUE LOCIÓN HUMECTANTE DRAMATICALLY DIFFERENT OIL-FREE GEL",
@@ -16429,7 +16397,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-desmaquillante-take-the-day-off-cleansing-balm-200ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/7t5r010000_4-7864d24a0927a1ae8e17914501773016-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/7t5r010000_4-7864d24a0927a1ae8e17914501773016-480-0.webp"
   },
   {
     "name": "CLINIQUE LOCIÓN HUMECTANTE DRAMATICALLY DIFFERENT OIL-FREE GEL",
@@ -16445,7 +16413,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-exfoliante-facial-clarifying-lotion-3-487ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/7t5r010000_4-7864d24a0927a1ae8e17914501773016-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/7t5r010000_4-7864d24a0927a1ae8e17914501773016-480-0.webp"
   },
   {
     "name": "CLINIQUE LOCIÓN HUMECTANTE DRAMATICALLY DIFFERENT OIL-FREE GEL",
@@ -16483,17 +16451,17 @@ window.UFRA_PRODUCTS = [
     "name": "CLINIQUE LOCIÓN HUMECTANTE DRAMATICALLY DIFFERENT OIL-FREE GEL",
     "category": "belleza",
     "gender": "women",
-    "price": "$1,330",
+    "price": "$1,420",
     "providerPrice": "$850",
-    "regularPrice": "$1,330",
-    "salePrice": "$1,330",
-    "profit": "$480",
-    "margin": "36.1%",
+    "regularPrice": "$1,999",
+    "salePrice": "$1,420",
+    "profit": "$570",
+    "margin": "40.1%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-suero-facial-even-better-clinical-radical-dark-spot-corrector-interrupter-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/7t5r010000_4-7864d24a0927a1ae8e17914501773016-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/7t5r010000_4-7864d24a0927a1ae8e17914501773016-480-0.webp"
   },
   {
     "name": "CLINIQUE LOCIÓN HUMECTANTE DRAMATICALLY DIFFERENT OIL-FREE GEL",
@@ -16509,7 +16477,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-suero-facial-even-better-clinical-radical-dark-spot-corrector-interrupter-50ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/7t5r010000_4-7864d24a0927a1ae8e17914501773016-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/7t5r010000_4-7864d24a0927a1ae8e17914501773016-480-0.webp"
   },
   {
     "name": "CLINIQUE LOCIÓN HUMECTANTE DRAMATICALLY DIFFERENT OIL-FREE GEL",
@@ -16525,7 +16493,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-suero-facial-smart-clinical-repair-wrinkle-correcting-serum-100ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/7t5r010000_4-7864d24a0927a1ae8e17914501773016-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/7t5r010000_4-7864d24a0927a1ae8e17914501773016-480-0.webp"
   },
   {
     "name": "CLINIQUE LOCIÓN HUMECTANTE DRAMATICALLY DIFFERENT OIL-FREE GEL",
@@ -16557,7 +16525,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-crema-hidratante-resilience-multi-effect-tri-peptide-face-and-neck-creme-50ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/7t5r010000_4-7864d24a0927a1ae8e17914501773016-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/7t5r010000_4-7864d24a0927a1ae8e17914501773016-480-0.webp"
   },
   {
     "name": "CLINIQUE LOCIÓN HUMECTANTE DRAMATICALLY DIFFERENT OIL-FREE GEL",
@@ -16605,7 +16573,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-mascara-high-impact-mascara-black.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6mpy04000_2-35b82271e256450ade17914534630948-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6mpy04000_2-35b82271e256450ade17914534630948-480-0.webp"
   },
   {
     "name": "CLINIQUE MASCARA HIGH IMPACT MASCARA BLACK",
@@ -16621,7 +16589,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-honey.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/68a0010000_2-b0040f32591795bc2e17914534480500-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/68a0010000_2-b0040f32591795bc2e17914534480500-480-0.webp"
   },
   {
     "name": "CLINIQUE MASCARA HIGH IMPACT MASCARA BLACK",
@@ -16637,7 +16605,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-sand.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/68a0010000_2-b0040f32591795bc2e17914534480500-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/68a0010000_2-b0040f32591795bc2e17914534480500-480-0.webp"
   },
   {
     "name": "CLINIQUE MASCARA HIGH IMPACT MASCARA BLACK",
@@ -16653,7 +16621,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-spf15-amber.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/68a0010000_2-b0040f32591795bc2e17914534480500-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/68a0010000_2-b0040f32591795bc2e17914534480500-480-0.webp"
   },
   {
     "name": "CLINIQUE MASCARA HIGH IMPACT MASCARA BLACK",
@@ -16669,7 +16637,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-spf15-auburn.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/68a0010000_2-b0040f32591795bc2e17914534480500-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/68a0010000_2-b0040f32591795bc2e17914534480500-480-0.webp"
   },
   {
     "name": "CLINIQUE MASCARA HIGH IMPACT MASCARA BLACK",
@@ -16685,7 +16653,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-spf15-beige.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/68a0010000_2-b0040f32591795bc2e17914534480500-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/68a0010000_2-b0040f32591795bc2e17914534480500-480-0.webp"
   },
   {
     "name": "CLINIQUE MASCARA HIGH IMPACT MASCARA BLACK",
@@ -16701,7 +16669,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-spf15-sanda-wood.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/68a0010000_2-b0040f32591795bc2e17914534480500-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/68a0010000_2-b0040f32591795bc2e17914534480500-480-0.webp"
   },
   {
     "name": "CLINIQUE MASCARA HIGH IMPACT MASCARA BLACK",
@@ -16717,7 +16685,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-spf15-vainilla.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/68a0010000_2-b0040f32591795bc2e17914534480500-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/68a0010000_2-b0040f32591795bc2e17914534480500-480-0.webp"
   },
   {
     "name": "CLINIQUE MASCARA HIGH IMPACT MASCARA BLACK",
@@ -16749,7 +16717,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-polvo-duo-bronceador-ever-bronze-compact-powder.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/68a0010000_2-b0040f32591795bc2e17914534480500-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/68a0010000_2-b0040f32591795bc2e17914534480500-480-0.webp"
   },
   {
     "name": "CLINIQUE MASCARA HIGH IMPACT MASCARA BLACK",
@@ -16765,7 +16733,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-maquillaje-en-polvo-almost-powder-makeup-neutral.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/68a0010000_2-b0040f32591795bc2e17914534480500-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/68a0010000_2-b0040f32591795bc2e17914534480500-480-0.webp"
   },
   {
     "name": "CLINIQUE MASCARA HIGH IMPACT MASCARA BLACK",
@@ -16797,7 +16765,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-delineador-de-ojos-eye-kohl-eyeliner.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/68a0010000_2-b0040f32591795bc2e17914534480500-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/68a0010000_2-b0040f32591795bc2e17914534480500-480-0.webp"
   },
   {
     "name": "CLINIQUE POLVO COMPACTO BRONCEADOR TRUE BRONZE POWDER",
@@ -16813,7 +16781,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-base-maquillaje-en-polvo-stay-matte-sheer-powder-stay-tea.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6fw2020000_2-592621f972d4bfcc7e17914516656511-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6fw2020000_2-592621f972d4bfcc7e17914516656511-480-0.webp"
   },
   {
     "name": "CLINIQUE RUBOR BLUSHING BLUSH POWDER BLUSH - BASHFUL BLUSH 6G",
@@ -16829,7 +16797,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-base-en-polvo-superpowder-double-face-makeup-matte-beige-10g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6flk200000_2-c91934c3f9bbc83c3c17914570836464-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6flk200000_2-c91934c3f9bbc83c3c17914570836464-480-0.webp"
   },
   {
     "name": "CLINIQUE RUBOR BLUSHING BLUSH POWDER BLUSH SUNSET GLOW",
@@ -16845,7 +16813,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-polvo-bronceador-true-bronzepressed-powder-bronzer.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6flk070000_3-6b890270380cc2380417914350739228-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6flk070000_3-6b890270380cc2380417914350739228-480-0.webp"
   },
   {
     "name": "CLINIQUE RUBOR BLUSHING BLUSH POWDER BLUSH SUNSET GLOW",
@@ -16861,7 +16829,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-base-de-maquillaje-double-wear-stay-in-place-makeup-pure-beige.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6flk070000_3-6b890270380cc2380417914350739228-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6flk070000_3-6b890270380cc2380417914350739228-480-0.webp"
   },
   {
     "name": "CLINIQUE RUBOR BLUSHING BLUSH POWDER BLUSH SUNSET GLOW",
@@ -16877,7 +16845,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-base-en-polvo-studio-fix-powder-plus-foundation-c5.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6flk070000_3-6b890270380cc2380417914350739228-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6flk070000_3-6b890270380cc2380417914350739228-480-0.webp"
   },
   {
     "name": "CLINIQUE RUBOR BLUSHING BLUSH POWDER BLUSH SUNSET GLOW",
@@ -16893,7 +16861,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-delineador-para-ojos-eye-khol-costa-richie.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6flk070000_3-6b890270380cc2380417914350739228-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6flk070000_3-6b890270380cc2380417914350739228-480-0.webp"
   },
   {
     "name": "CLINIQUE RUBOR BLUSHING BLUSH POWDER BLUSH SUNSET GLOW",
@@ -16909,7 +16877,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-mascara-in-extreme-dimension-3d-black-lash-mascara.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6flk070000_3-6b890270380cc2380417914350739228-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6flk070000_3-6b890270380cc2380417914350739228-480-0.webp"
   },
   {
     "name": "CLINIQUE RUBOR BLUSHING BLUSH POWDER BLUSH SUNSET GLOW",
@@ -16941,7 +16909,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-retro-matte-liquid-lipcolour-quite-the-standout.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6flk070000_3-6b890270380cc2380417914350739228-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6flk070000_3-6b890270380cc2380417914350739228-480-0.webp"
   },
   {
     "name": "CLINIQUE RUBOR BLUSHING BLUSH POWDER BLUSH SUNSET GLOW",
@@ -16957,7 +16925,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-rubor-sheertone-gingerly.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6flk070000_3-6b890270380cc2380417914350739228-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6flk070000_3-6b890270380cc2380417914350739228-480-0.webp"
   },
   {
     "name": "CLINIQUE TRATAMIENTO PARA LABIOS MOISTURE SURGE LIP HYDRO PLUMP TREATMENT 10ML",
@@ -16973,7 +16941,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-locion-humectante-dramatically-different-oil-free-gel.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/kjr3010000_4-da6b7bcbfe150945c817914561381927-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/kjr3010000_4-da6b7bcbfe150945c817914561381927-480-0.webp"
   },
   {
     "name": "COACH 90ML EDP",
@@ -16989,7 +16957,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/al-haramain-amber-oud-gold-100ml-edp-ahp1013.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/cc001a01_2-e6466638daf35c89c217914309146932-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/cc001a01_2-e6466638daf35c89c217914309146932-480-0.webp"
   },
   {
     "name": "COACH 90ML EDP",
@@ -17005,7 +16973,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/coach-men-100ml-edp-cc022a01.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/cc001a01_2-e6466638daf35c89c217914309146932-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/cc001a01_2-e6466638daf35c89c217914309146932-480-0.webp"
   },
   {
     "name": "COACH 90ML EDP",
@@ -17021,7 +16989,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/jean-paul-gaultier-le-male-125ml-edt-set-65225139.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/cc001a01_2-e6466638daf35c89c217914309146932-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/cc001a01_2-e6466638daf35c89c217914309146932-480-0.webp"
   },
   {
     "name": "COACH 90ML EDP",
@@ -17037,7 +17005,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/michael-kors-pour-femme-100ml-edp-1g40450432.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/cc001a01_2-e6466638daf35c89c217914309146932-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/cc001a01_2-e6466638daf35c89c217914309146932-480-0.webp"
   },
   {
     "name": "COACH 90ML EDP",
@@ -17053,7 +17021,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/michael-kors-pour-homme-100ml-edp-1g40450310.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/cc001a01_2-e6466638daf35c89c217914309146932-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/cc001a01_2-e6466638daf35c89c217914309146932-480-0.webp"
   },
   {
     "name": "COACH DREAMS MOONLIGHT 90ML EDP",
@@ -17318,14 +17286,14 @@ window.UFRA_PRODUCTS = [
     "shape": "bottle",
     "category": "fragancias",
     "gender": "unisex",
-    "price": "$670",
-    "providerPrice": "$400",
+    "price": "$520",
+    "providerPrice": "$315",
     "regularPrice": "$3,100",
-    "salePrice": "$670",
-    "profit": "$270",
-    "margin": "40.3%",
+    "salePrice": "$520",
+    "profit": "$205",
+    "margin": "39.4%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/36028_2-db5bebfd6e35b325c317914262605714-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/36028_2-db5bebfd6e35b325c317914262605714-480-0.webp"
   },
   {
     "name": "CUBA CITY LAS VEGAS 100ML EDT",
@@ -17360,20 +17328,20 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/73595_2-e2d1fc528315e9424017914262634271-480-0.webp"
   },
   {
-    "name": "CUBA COPA CABANA 100ML EDT",
+    "name": "AZZARO WANTED 100ML EDT",
     "category": "fragancias",
     "gender": "men",
-    "price": "$670",
-    "providerPrice": "$400",
+    "price": "$3,760",
+    "providerPrice": "$2,450",
     "regularPrice": "$3,760",
-    "salePrice": "$670",
-    "profit": "$270",
-    "margin": "40.3%",
-    "pricingStatus": "OK 35-45%",
+    "salePrice": "$3,760",
+    "profit": "$1,310",
+    "margin": "34.8%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carolina-herrera-bad-boy-elixir-100ml-edp-set-65217566.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/73595_2-e2d1fc528315e9424017914262634271-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80012833_2-bb68b842b66a7853c417914276754477-480-0.webp"
   },
   {
     "name": "CUBA COPA CABANA 100ML EDT",
@@ -17443,97 +17411,97 @@ window.UFRA_PRODUCTS = [
     "name": "CUBA GOLD 100ML EDT",
     "category": "fragancias",
     "gender": "women",
-    "price": "$670",
-    "providerPrice": "$400",
+    "price": "$520",
+    "providerPrice": "$315",
     "regularPrice": "$3,590",
-    "salePrice": "$670",
-    "profit": "$270",
-    "margin": "40.3%",
+    "salePrice": "$520",
+    "profit": "$205",
+    "margin": "39.4%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/armaf-odyssey-wild-one-gold-edition-100ml-edp-16072.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/73238_2-2bb4f66adbede1640d17914262682136-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/73238_2-2bb4f66adbede1640d17914262682136-480-0.webp"
   },
   {
     "name": "CUBA GOLD 100ML EDT",
     "category": "fragancias",
     "gender": "men",
-    "price": "$670",
-    "providerPrice": "$400",
+    "price": "$520",
+    "providerPrice": "$315",
     "regularPrice": "$3,050",
-    "salePrice": "$670",
-    "profit": "$270",
-    "margin": "40.3%",
+    "salePrice": "$520",
+    "profit": "$205",
+    "margin": "39.4%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/cuba-prestige-classic-90ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/73238_2-2bb4f66adbede1640d17914262682136-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/73238_2-2bb4f66adbede1640d17914262682136-480-0.webp"
   },
   {
     "name": "CUBA GOLD 100ML EDT",
     "category": "fragancias",
     "gender": "women",
-    "price": "$670",
-    "providerPrice": "$400",
+    "price": "$520",
+    "providerPrice": "$315",
     "regularPrice": "$3,540",
-    "salePrice": "$670",
-    "profit": "$270",
-    "margin": "40.3%",
+    "salePrice": "$520",
+    "profit": "$205",
+    "margin": "39.4%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/grandeur-tubbees-golden-praline-bliss-50ml-edp-p5692.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/73238_2-2bb4f66adbede1640d17914262682136-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/73238_2-2bb4f66adbede1640d17914262682136-480-0.webp"
   },
   {
     "name": "CUBA GOLD 100ML EDT",
     "category": "fragancias",
     "gender": "men",
-    "price": "$670",
-    "providerPrice": "$400",
+    "price": "$520",
+    "providerPrice": "$315",
     "regularPrice": "$3,760",
-    "salePrice": "$670",
-    "profit": "$270",
-    "margin": "40.3%",
+    "salePrice": "$520",
+    "profit": "$205",
+    "margin": "39.4%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rachelle-home-day-236ml-body-mist-643552.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/73238_2-2bb4f66adbede1640d17914262682136-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/73238_2-2bb4f66adbede1640d17914262682136-480-0.webp"
   },
   {
     "name": "CUBA GOLD 100ML EDT",
     "category": "fragancias",
     "gender": "men",
-    "price": "$670",
-    "providerPrice": "$400",
+    "price": "$520",
+    "providerPrice": "$315",
     "regularPrice": "$3,760",
-    "salePrice": "$670",
-    "profit": "$270",
-    "margin": "40.3%",
+    "salePrice": "$520",
+    "profit": "$205",
+    "margin": "39.4%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rachelle-home-night-236ml-body-mist-644641.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/73238_2-2bb4f66adbede1640d17914262682136-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/73238_2-2bb4f66adbede1640d17914262682136-480-0.webp"
   },
   {
     "name": "CUBA GOLD 100ML EDT",
     "category": "fragancias",
     "gender": "men",
-    "price": "$670",
-    "providerPrice": "$400",
+    "price": "$520",
+    "providerPrice": "$315",
     "regularPrice": "$3,500",
-    "salePrice": "$670",
-    "profit": "$270",
-    "margin": "40.3%",
+    "salePrice": "$520",
+    "profit": "$205",
+    "margin": "39.4%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/vera-wang-rock-princess-250ml-body-mist9938964.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/73238_2-2bb4f66adbede1640d17914262682136-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/73238_2-2bb4f66adbede1640d17914262682136-480-0.webp"
   },
   {
     "name": "CUBA GREEN 100ML EDT",
@@ -17699,33 +17667,33 @@ window.UFRA_PRODUCTS = [
     "name": "CUBA LA VIDA 100ML EDP",
     "category": "fragancias",
     "gender": "women",
-    "price": "$670",
-    "providerPrice": "$400",
+    "price": "$520",
+    "providerPrice": "$315",
     "regularPrice": "$3,760",
-    "salePrice": "$670",
-    "profit": "$270",
-    "margin": "40.3%",
+    "salePrice": "$520",
+    "profit": "$205",
+    "margin": "39.4%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/orientica-rose-90ml-edp-ofs5800.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/22061_2_1-0d9163588c25dd40c617914262760939-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/22061_2_1-0d9163588c25dd40c617914262760939-480-0.webp"
   },
   {
     "name": "CUBA LA VIDA 100ML EDP",
     "category": "fragancias",
     "gender": "men",
-    "price": "$670",
-    "providerPrice": "$400",
+    "price": "$520",
+    "providerPrice": "$315",
     "regularPrice": "$3,050",
-    "salePrice": "$670",
-    "profit": "$270",
-    "margin": "40.3%",
+    "salePrice": "$520",
+    "profit": "$205",
+    "margin": "39.4%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/women-secret-forever-gold-250ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/22061_2_1-0d9163588c25dd40c617914262760939-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/22061_2_1-0d9163588c25dd40c617914262760939-480-0.webp"
   },
   {
     "name": "CUBA LA VIDA 100ML EDP",
@@ -17853,7 +17821,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ferrioni-neon-hey-darling-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/73350_4-96f49dfaa6cd6a894617914420240928-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/73350_4-96f49dfaa6cd6a894617914420240928-480-0.webp"
   },
   {
     "name": "CUBA PRESTIGE CLASSIC 90ML EDT",
@@ -17869,7 +17837,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ferrioni-neon-hey-dude-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/73350_4-96f49dfaa6cd6a894617914420240928-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/73350_4-96f49dfaa6cd6a894617914420240928-480-0.webp"
   },
   {
     "name": "CUBA PRESTIGE CLASSIC 90ML EDT",
@@ -17885,7 +17853,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ferrioni-neon-ooh-boy-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/73350_4-96f49dfaa6cd6a894617914420240928-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/73350_4-96f49dfaa6cd6a894617914420240928-480-0.webp"
   },
   {
     "name": "CUBA PRESTIGE CLASSIC 90ML EDT",
@@ -17901,7 +17869,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/nautica-voyage-200ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/73350_4-96f49dfaa6cd6a894617914420240928-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/73350_4-96f49dfaa6cd6a894617914420240928-480-0.webp"
   },
   {
     "name": "CUBA PRESTIGE CLASSIC 90ML EDT",
@@ -17917,7 +17885,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/nina-rouge-80ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/73350_4-96f49dfaa6cd6a894617914420240928-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/73350_4-96f49dfaa6cd6a894617914420240928-480-0.webp"
   },
   {
     "name": "CUBA PRESTIGE CLASSIC 90ML EDT",
@@ -17933,7 +17901,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-big-pony-blue-1-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/73350_4-96f49dfaa6cd6a894617914420240928-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/73350_4-96f49dfaa6cd6a894617914420240928-480-0.webp"
   },
   {
     "name": "CUBA PRESTIGE CLASSIC 90ML EDT",
@@ -17949,7 +17917,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-polo-red-125ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/73350_4-96f49dfaa6cd6a894617914420240928-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/73350_4-96f49dfaa6cd6a894617914420240928-480-0.webp"
   },
   {
     "name": "CUBA PRESTIGE LEGACY 90ML EDT",
@@ -17973,7 +17941,7 @@ window.UFRA_PRODUCTS = [
     "gender": "men",
     "price": "$760",
     "providerPrice": "$455",
-    "regularPrice": "$3,680",
+    "regularPrice": "$3,500",
     "salePrice": "$760",
     "profit": "$305",
     "margin": "40.1%",
@@ -17981,7 +17949,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/adidas-pure-game-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/73575_2-cb48c777aafc7a0dc417914503676675-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/73575_2-cb48c777aafc7a0dc417914503676675-480-0.webp"
   },
   {
     "name": "CUBA PRESTIGE PLATINUM 90ML EDT",
@@ -17989,7 +17957,7 @@ window.UFRA_PRODUCTS = [
     "gender": "men",
     "price": "$760",
     "providerPrice": "$455",
-    "regularPrice": "$3,680",
+    "regularPrice": "$3,500",
     "salePrice": "$760",
     "profit": "$305",
     "margin": "40.1%",
@@ -17997,7 +17965,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/adidas-victory-league-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/73575_2-cb48c777aafc7a0dc417914503676675-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/73575_2-cb48c777aafc7a0dc417914503676675-480-0.webp"
   },
   {
     "name": "CUBA PRESTIGE PLATINUM 90ML EDT",
@@ -18005,7 +17973,7 @@ window.UFRA_PRODUCTS = [
     "gender": "women",
     "price": "$760",
     "providerPrice": "$455",
-    "regularPrice": "$3,680",
+    "regularPrice": "$3,500",
     "salePrice": "$760",
     "profit": "$305",
     "margin": "40.1%",
@@ -18013,7 +17981,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/azzaro-the-most-wanted-intense-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/73575_2-cb48c777aafc7a0dc417914503676675-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/73575_2-cb48c777aafc7a0dc417914503676675-480-0.webp"
   },
   {
     "name": "CUBA PRESTIGE PLATINUM 90ML EDT",
@@ -18037,7 +18005,7 @@ window.UFRA_PRODUCTS = [
     "gender": "women",
     "price": "$760",
     "providerPrice": "$455",
-    "regularPrice": "$3,680",
+    "regularPrice": "$3,500",
     "salePrice": "$760",
     "profit": "$305",
     "margin": "40.1%",
@@ -18045,7 +18013,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/mont-blanc-legend-red-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/73575_2-cb48c777aafc7a0dc417914503676675-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/73575_2-cb48c777aafc7a0dc417914503676675-480-0.webp"
   },
   {
     "name": "CUBA PRESTIGE PLATINUM 90ML EDT",
@@ -18053,7 +18021,7 @@ window.UFRA_PRODUCTS = [
     "gender": "women",
     "price": "$760",
     "providerPrice": "$455",
-    "regularPrice": "$3,680",
+    "regularPrice": "$3,500",
     "salePrice": "$760",
     "profit": "$305",
     "margin": "40.1%",
@@ -18061,7 +18029,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-one-million-royal-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/73575_2-cb48c777aafc7a0dc417914503676675-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/73575_2-cb48c777aafc7a0dc417914503676675-480-0.webp"
   },
   {
     "name": "CUBA PRESTIGE PLATINUM 90ML EDT",
@@ -18069,7 +18037,7 @@ window.UFRA_PRODUCTS = [
     "gender": "men",
     "price": "$760",
     "providerPrice": "$455",
-    "regularPrice": "$3,680",
+    "regularPrice": "$800",
     "salePrice": "$760",
     "profit": "$305",
     "margin": "40.1%",
@@ -18397,7 +18365,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/giorgio-armani-code-refillable-125ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/22318_1-b692513ad1ccc9641017914591168638-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/22318_1-b692513ad1ccc9641017914591168638-480-0.webp"
   },
   {
     "name": "CUBA VIP 100ML EDT",
@@ -18547,12 +18515,12 @@ window.UFRA_PRODUCTS = [
     "name": "DKNY 100ML EDP",
     "category": "fragancias",
     "gender": "men",
-    "price": "$430",
+    "price": "$460",
     "providerPrice": "$2,155",
-    "regularPrice": "$430",
-    "salePrice": "$430",
-    "profit": "$-1,725",
-    "margin": "-401.2%",
+    "regularPrice": "$460",
+    "salePrice": "$460",
+    "profit": "$-1,695",
+    "margin": "-368.5%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
@@ -18563,17 +18531,17 @@ window.UFRA_PRODUCTS = [
     "name": "DKNY 100ML EDP",
     "category": "fragancias",
     "gender": "women",
-    "price": "$2,155",
-    "providerPrice": "$2,155",
-    "regularPrice": "$2,155",
-    "salePrice": "$2,155",
+    "price": "$2,260",
+    "providerPrice": "$2,260",
+    "regularPrice": "$2,260",
+    "salePrice": "$2,260",
     "profit": "$0",
     "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/dkny-women-fall-energizing-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80c8_2-448e708ce97596724e17914310396883-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80c8_2-448e708ce97596724e17914310396883-480-0.webp"
   },
   {
     "name": "DKNY BE DELICIOUS 100ML EDP",
@@ -18590,198 +18558,6 @@ window.UFRA_PRODUCTS = [
     "shape": "bottle",
     "url": "https://ufra.com.mx/dkny-be-delicious-100-ml-edp-spray.html",
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/8/1/81wr_2.jpg"
-  },
-  {
-    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$1,845",
-    "providerPrice": "$1,345",
-    "regularPrice": "$1,845",
-    "salePrice": "$1,845",
-    "profit": "$500",
-    "margin": "27.1%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/elizabeth-arden-splendor-125ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
-  },
-  {
-    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,845",
-    "providerPrice": "$1,345",
-    "regularPrice": "$1,845",
-    "salePrice": "$1,845",
-    "profit": "$500",
-    "margin": "27.1%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/elizabeth-arden-true-love-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
-  },
-  {
-    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,845",
-    "providerPrice": "$1,345",
-    "regularPrice": "$1,845",
-    "salePrice": "$1,845",
-    "profit": "$500",
-    "margin": "27.1%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/elizabeth-taylor-diamonds-and-emeralds-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
-  },
-  {
-    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,845",
-    "providerPrice": "$1,345",
-    "regularPrice": "$1,845",
-    "salePrice": "$1,845",
-    "profit": "$500",
-    "margin": "27.1%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/elizabeth-taylor-diamonds-and-rubies-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
-  },
-  {
-    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,845",
-    "providerPrice": "$1,345",
-    "regularPrice": "$1,845",
-    "salePrice": "$1,845",
-    "profit": "$500",
-    "margin": "27.1%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/elizabeth-taylor-diamonds-and-sapphires-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
-  },
-  {
-    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,845",
-    "providerPrice": "$1,345",
-    "regularPrice": "$1,845",
-    "salePrice": "$1,845",
-    "profit": "$500",
-    "margin": "27.1%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/ferrioni-pink-terrier-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
-  },
-  {
-    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,845",
-    "providerPrice": "$1,345",
-    "regularPrice": "$1,845",
-    "salePrice": "$1,845",
-    "profit": "$500",
-    "margin": "27.1%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/ferrioni-rose-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
-  },
-  {
-    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$2,240",
-    "providerPrice": "$1,345",
-    "regularPrice": "$3,050",
-    "salePrice": "$2,240",
-    "profit": "$895",
-    "margin": "40.0%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/giorgio-armani-acqua-di-gio-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
-  },
-  {
-    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,845",
-    "providerPrice": "$1,345",
-    "regularPrice": "$1,845",
-    "salePrice": "$1,845",
-    "profit": "$500",
-    "margin": "27.1%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/guess-1981-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
-  },
-  {
-    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$1,845",
-    "providerPrice": "$1,345",
-    "regularPrice": "$1,845",
-    "salePrice": "$1,845",
-    "profit": "$500",
-    "margin": "27.1%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/guess-by-marciano-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
-  },
-  {
-    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,845",
-    "providerPrice": "$1,345",
-    "regularPrice": "$1,845",
-    "salePrice": "$1,845",
-    "profit": "$500",
-    "margin": "27.1%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/guess-seductive-red-for-men-226ml-desodorante-body-spray.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
-  },
-  {
-    "name": "SET RALPH LAUREN RALPH'S CLUB PARFUM 2PZS",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$4,300",
-    "providerPrice": "$3,700",
-    "regularPrice": "$4,300",
-    "salePrice": "$4,300",
-    "profit": "$600",
-    "margin": "14.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/dkny-100-ml-edp-spray.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/s5916001_2-435a6484dee6dd278b17914588884649-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA BLUE JASMINE 75ML EDP",
@@ -18829,7 +18605,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-blu-mediterraneo-bergamotto-di-calabria-100ml-edt-adp081662.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/dg-746937_2-b910fdbe2b4b3ff03b17914262984184-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/dg-746937_2-b910fdbe2b4b3ff03b17914262984184-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA DOLCE 75ML EDP",
@@ -18861,7 +18637,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-blu-mediterraneo-mandorlo-di-sicilia-100ml-edt-adp081668.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/dg-746937_2-b910fdbe2b4b3ff03b17914262984184-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/dg-746937_2-b910fdbe2b4b3ff03b17914262984184-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA DOLCE 75ML EDP",
@@ -18877,7 +18653,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-colonia-intensa-100ml-edc-adp082810.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/dg-746937_2-b910fdbe2b4b3ff03b17914262984184-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/dg-746937_2-b910fdbe2b4b3ff03b17914262984184-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA DOLCE 75ML EDP",
@@ -18893,7 +18669,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/dolce-gabbana-devotion-intense-100ml-edp-1g91dv1c00.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/dg-746937_2-b910fdbe2b4b3ff03b17914262984184-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/dg-746937_2-b910fdbe2b4b3ff03b17914262984184-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA DOLCE 75ML EDP",
@@ -18909,7 +18685,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/dolce-gabbana-devotion-pour-homme-100ml-edp1g91dv1c02.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/dg-746937_2-b910fdbe2b4b3ff03b17914262984184-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/dg-746937_2-b910fdbe2b4b3ff03b17914262984184-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA DOLCE 75ML EDP",
@@ -18925,7 +18701,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/dolce-gabbana-light-blue-100-ml-edtp1lb1c02.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/dg-746937_2-b910fdbe2b4b3ff03b17914262984184-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/dg-746937_2-b910fdbe2b4b3ff03b17914262984184-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA DOLCE 75ML EDP",
@@ -18941,7 +18717,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/dolce-gabbana-light-blue-pour-homme-100ml-edt-p1lb1c01.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/dg-746937_2-b910fdbe2b4b3ff03b17914262984184-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/dg-746937_2-b910fdbe2b4b3ff03b17914262984184-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA DOLCE 75ML EDP",
@@ -18957,7 +18733,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/givenchy-organza-100ml-edp-po31161.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/dg-746937_2-b910fdbe2b4b3ff03b17914262984184-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/dg-746937_2-b910fdbe2b4b3ff03b17914262984184-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA DOLCE 75ML EDP",
@@ -18973,7 +18749,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/givenchy-very-irresistible-80ml-edt-p000350.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/dg-746937_2-b910fdbe2b4b3ff03b17914262984184-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/dg-746937_2-b910fdbe2b4b3ff03b17914262984184-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA DOLCE 75ML EDP",
@@ -19053,7 +18829,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$380",
     "margin": "10.1%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/31012500_2-11e227c1d6eeb74a5a17914433901320-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/31012500_2-11e227c1d6eeb74a5a17914433901320-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA K 100ML EDT",
@@ -19168,6 +18944,102 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/30213650_2_2-b50bb5532c3231227717914427332879-480-0.webp"
   },
   {
+    "name": "DOLCE & GABBANA THE ONE 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$2,850",
+    "providerPrice": "$2,750",
+    "regularPrice": "$2,850",
+    "salePrice": "$2,850",
+    "profit": "$100",
+    "margin": "3.5%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/set-antonio-banderas-the-secret-temptation-men-2pzs.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/30213650_2_2-b50bb5532c3231227717914427332879-480-0.webp"
+  },
+  {
+    "name": "DOLCE & GABBANA THE ONE 100ML EDP",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$3,400",
+    "providerPrice": "$2,750",
+    "regularPrice": "$3,400",
+    "salePrice": "$3,400",
+    "profit": "$650",
+    "margin": "19.1%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/dolce-and-gabbana-k-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/30213650_2_2-b50bb5532c3231227717914427332879-480-0.webp"
+  },
+  {
+    "name": "DOLCE & GABBANA THE ONE 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$2,850",
+    "providerPrice": "$2,750",
+    "regularPrice": "$2,850",
+    "salePrice": "$2,850",
+    "profit": "$100",
+    "margin": "3.5%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/ferrioni-uomo-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/30213650_2_2-b50bb5532c3231227717914427332879-480-0.webp"
+  },
+  {
+    "name": "DOLCE & GABBANA THE ONE 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$2,850",
+    "providerPrice": "$2,750",
+    "regularPrice": "$2,850",
+    "salePrice": "$2,850",
+    "profit": "$100",
+    "margin": "3.5%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/rabanne-phantom-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/30213650_2_2-b50bb5532c3231227717914427332879-480-0.webp"
+  },
+  {
+    "name": "DOLCE & GABBANA THE ONE 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$2,850",
+    "providerPrice": "$2,750",
+    "regularPrice": "$2,850",
+    "salePrice": "$2,850",
+    "profit": "$100",
+    "margin": "3.5%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/set-benetton-united-dreams-together-for-him-3pzs.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/30213650_2_2-b50bb5532c3231227717914427332879-480-0.webp"
+  },
+  {
+    "name": "DOLCE & GABBANA THE ONE 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$2,850",
+    "providerPrice": "$2,750",
+    "regularPrice": "$2,850",
+    "salePrice": "$2,850",
+    "profit": "$100",
+    "margin": "3.5%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/set-cuba-black-for-men-3pzs.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/30213650_2_2-b50bb5532c3231227717914427332879-480-0.webp"
+  },
+  {
     "name": "DOLCE & GABBANA THE ONE 100ML EDT",
     "category": "fragancias",
     "gender": "women",
@@ -19181,7 +19053,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ariana-grande-cloud-100ml-edp-arg4lr18134.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/81076491_2-13b5c12a512d7175e617914263058835-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/81076491_2-13b5c12a512d7175e617914263058835-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA THE ONE 100ML EDT",
@@ -19197,7 +19069,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ariana-grande-cloud-2-0-intense-100ml-edp-arg4lr21134cu.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/81076491_2-13b5c12a512d7175e617914263058835-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/81076491_2-13b5c12a512d7175e617914263058835-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA THE ONE 100ML EDT",
@@ -19213,7 +19085,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ariana-grande-sweet-like-candy-100ml-edp-set-arg2534gsw.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/81076491_2-13b5c12a512d7175e617914263058835-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/81076491_2-13b5c12a512d7175e617914263058835-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA THE ONE 100ML EDT",
@@ -19229,7 +19101,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/armaf-club-de-nuit-intense-man-200ml-edp-13102.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/81076491_2-13b5c12a512d7175e617914263058835-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/81076491_2-13b5c12a512d7175e617914263058835-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA THE ONE 100ML EDT",
@@ -19245,7 +19117,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/azzaro-wanted-100ml-edp-le171100.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/81076491_2-13b5c12a512d7175e617914263058835-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/81076491_2-13b5c12a512d7175e617914263058835-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA THE ONE 100ML EDT",
@@ -19261,7 +19133,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/banderas-her-secret-temptation-80ml-edt-65115508.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/81076491_2-13b5c12a512d7175e617914263058835-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/81076491_2-13b5c12a512d7175e617914263058835-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA THE ONE 100ML EDT",
@@ -19277,7 +19149,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/coach-gold-90ml-parfum-cc023a01.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/81076491_2-13b5c12a512d7175e617914263058835-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/81076491_2-13b5c12a512d7175e617914263058835-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA THE ONE 100ML EDT",
@@ -19293,18 +19165,18 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/dolce-gabbana-dolce-violet-75ml-edt-1g90311000.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/81076491_2-13b5c12a512d7175e617914263058835-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/81076491_2-13b5c12a512d7175e617914263058835-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA THE ONE 100ML EDT",
     "category": "fragancias",
     "gender": "women",
-    "price": "$4,470",
+    "price": "$4,300",
     "providerPrice": "$2,750",
-    "regularPrice": "$4,470",
-    "salePrice": "$4,470",
-    "profit": "$1,720",
-    "margin": "38.5%",
+    "regularPrice": "$4,300",
+    "salePrice": "$4,300",
+    "profit": "$1,550",
+    "margin": "36.0%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
@@ -19405,7 +19277,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guerlain-la-petite-robe-noire-100ml-edtg014927.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/81076491_2-13b5c12a512d7175e617914263058835-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/81076491_2-13b5c12a512d7175e617914263058835-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA THE ONE 100ML EDT",
@@ -19421,7 +19293,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/hugo-boss-the-scent-for-her-100ml-edp-refillable2021120016.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/81076491_2-13b5c12a512d7175e617914263058835-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/81076491_2-13b5c12a512d7175e617914263058835-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA THE ONE 150ML EDP",
@@ -19469,7 +19341,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/bharara-viking-rio-parfum-100ml-edp-refillable-r230829.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/81037117_2-c26ccb09c29f0488c117914333406062-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/81037117_2-c26ccb09c29f0488c117914333406062-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA THE ONE 75ML EDP",
@@ -19501,7 +19373,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$460",
     "margin": "11.4%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/81037117_2-c26ccb09c29f0488c117914333406062-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/81037117_2-c26ccb09c29f0488c117914333406062-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA THE ONE 75ML EDP",
@@ -19517,7 +19389,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$400",
     "margin": "10.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/81037117_2-c26ccb09c29f0488c117914333406062-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/81037117_2-c26ccb09c29f0488c117914333406062-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA THE ONE 75ML EDP",
@@ -19533,7 +19405,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$190",
     "margin": "5.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/81037117_2-c26ccb09c29f0488c117914333406062-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/81037117_2-c26ccb09c29f0488c117914333406062-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA THE ONE FOR MEN GOLD INTENSE 100ML EDP",
@@ -19613,7 +19485,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/montblanc-signature-absolue-90ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/1g93500002_6-98a544a430943d5beb17914531760859-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/1g93500002_6-98a544a430943d5beb17914531760859-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA THE ONLY ONE INTENSE 100ML EDP",
@@ -19645,7 +19517,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/set-adolfo-dominguez-gardenia-2pzs-120ml-edt-body-lotion-75ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/1g93500002_6-98a544a430943d5beb17914531760859-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/1g93500002_6-98a544a430943d5beb17914531760859-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA THE ONLY ONE INTENSE 100ML EDP",
@@ -19661,7 +19533,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/tommy-100ml-edt-sin-celofan.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/1g93500002_6-98a544a430943d5beb17914531760859-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/1g93500002_6-98a544a430943d5beb17914531760859-480-0.webp"
   },
   {
     "name": "DOLCE & GABBANA VELVET AMBER SKIN 100ML EDP",
@@ -19907,6 +19779,182 @@ window.UFRA_PRODUCTS = [
     "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
     "category": "fragancias",
     "gender": "women",
+    "price": "$1,845",
+    "providerPrice": "$1,345",
+    "regularPrice": "$1,845",
+    "salePrice": "$1,845",
+    "profit": "$500",
+    "margin": "27.1%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/elizabeth-arden-splendor-125ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
+  },
+  {
+    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,845",
+    "providerPrice": "$1,345",
+    "regularPrice": "$1,845",
+    "salePrice": "$1,845",
+    "profit": "$500",
+    "margin": "27.1%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/elizabeth-arden-true-love-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
+  },
+  {
+    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,845",
+    "providerPrice": "$1,345",
+    "regularPrice": "$1,845",
+    "salePrice": "$1,845",
+    "profit": "$500",
+    "margin": "27.1%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/elizabeth-taylor-diamonds-and-emeralds-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
+  },
+  {
+    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,845",
+    "providerPrice": "$1,345",
+    "regularPrice": "$1,845",
+    "salePrice": "$1,845",
+    "profit": "$500",
+    "margin": "27.1%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/elizabeth-taylor-diamonds-and-rubies-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
+  },
+  {
+    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,845",
+    "providerPrice": "$1,345",
+    "regularPrice": "$1,845",
+    "salePrice": "$1,845",
+    "profit": "$500",
+    "margin": "27.1%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/elizabeth-taylor-diamonds-and-sapphires-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
+  },
+  {
+    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,845",
+    "providerPrice": "$1,345",
+    "regularPrice": "$1,845",
+    "salePrice": "$1,845",
+    "profit": "$500",
+    "margin": "27.1%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/ferrioni-pink-terrier-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
+  },
+  {
+    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,845",
+    "providerPrice": "$1,345",
+    "regularPrice": "$1,845",
+    "salePrice": "$1,845",
+    "profit": "$500",
+    "margin": "27.1%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/ferrioni-rose-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
+  },
+  {
+    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$2,240",
+    "providerPrice": "$1,345",
+    "regularPrice": "$3,050",
+    "salePrice": "$2,240",
+    "profit": "$895",
+    "margin": "40.0%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/giorgio-armani-acqua-di-gio-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
+  },
+  {
+    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$990",
+    "providerPrice": "$1,345",
+    "regularPrice": "$990",
+    "salePrice": "$990",
+    "profit": "$-355",
+    "margin": "-35.9%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/guess-1981-100ml-edt.html",
+    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
+  },
+  {
+    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$1,845",
+    "providerPrice": "$1,345",
+    "regularPrice": "$1,845",
+    "salePrice": "$1,845",
+    "profit": "$500",
+    "margin": "27.1%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/guess-by-marciano-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
+  },
+  {
+    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,845",
+    "providerPrice": "$1,345",
+    "regularPrice": "$1,845",
+    "salePrice": "$1,845",
+    "profit": "$500",
+    "margin": "27.1%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/guess-seductive-red-for-men-226ml-desodorante-body-spray.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
+  },
+  {
+    "name": "ELIZABETH ARDEN 5TH AVENUE 125ML EDP",
+    "category": "fragancias",
+    "gender": "women",
     "price": "$780",
     "providerPrice": "$470",
     "regularPrice": "$3,050",
@@ -19933,7 +19981,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$895",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/3906400_2-ebf4a8fa2e464e62fc17914310706453-480-0.webp"
   },
   {
     "name": "ELIZABETH ARDEN RED DOOR 100ML EDT",
@@ -19965,7 +20013,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/victoria-s-secret-coconut-milk-rose-236ml-body-mist-30666352.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/1209400_2-9c8e7faca228df8ffc17914310803023-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/1209400_2-9c8e7faca228df8ffc17914310803023-480-0.webp"
   },
   {
     "name": "ELIZABETH ARDEN SPLENDOR 125ML EDP",
@@ -19981,7 +20029,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/victoria-s-secret-love-spell-250ml-body-mist-30664441.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/1209400_2-9c8e7faca228df8ffc17914310803023-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/1209400_2-9c8e7faca228df8ffc17914310803023-480-0.webp"
   },
   {
     "name": "ELIZABETH ARDEN SPLENDOR 125ML EDP",
@@ -19997,7 +20045,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/victoria-s-secret-midnight-bloom-250ml-body-mist-30664434.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/1209400_2-9c8e7faca228df8ffc17914310803023-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/1209400_2-9c8e7faca228df8ffc17914310803023-480-0.webp"
   },
   {
     "name": "ELIZABETH ARDEN SPLENDOR 125ML EDP",
@@ -20013,7 +20061,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/victoria-s-secret-rush-250-ml-body-mist-30666312.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/1209400_2-9c8e7faca228df8ffc17914310803023-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/1209400_2-9c8e7faca228df8ffc17914310803023-480-0.webp"
   },
   {
     "name": "ELIZABETH ARDEN SPLENDOR 125ML EDP",
@@ -20029,7 +20077,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/victoria-s-secret-temptation-250-ml-body-mist-30666311.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/1209400_2-9c8e7faca228df8ffc17914310803023-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/1209400_2-9c8e7faca228df8ffc17914310803023-480-0.webp"
   },
   {
     "name": "ELIZABETH ARDEN SUNFLOWERS 100ML EDT",
@@ -20061,7 +20109,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/elizabeth-taylor-brilliant-white-diamonds-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
   },
   {
     "name": "ELIZABETH ARDEN SUNFLOWERS 100ML EDT",
@@ -20077,7 +20125,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-75ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
   },
   {
     "name": "ELIZABETH ARDEN SUNFLOWERS 100ML EDT",
@@ -20093,7 +20141,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-dare-100ml-edt-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
   },
   {
     "name": "ELIZABETH ARDEN SUNFLOWERS 100ML EDT",
@@ -20109,19 +20157,19 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-girl-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
   },
   {
     "name": "ELIZABETH ARDEN SUNFLOWERS 100ML EDT",
     "category": "fragancias",
     "gender": "men",
-    "price": "$1,260",
+    "price": "$975",
     "providerPrice": "$755",
-    "regularPrice": "$4,490",
-    "salePrice": "$1,260",
-    "profit": "$505",
-    "margin": "40.1%",
-    "pricingStatus": "OK 35-45%",
+    "regularPrice": "$975",
+    "salePrice": "$975",
+    "profit": "$220",
+    "margin": "22.6%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-seductive-red-men-100-ml-edt-spray.html",
@@ -20141,7 +20189,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/hugo-boss-hugo-xy-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
   },
   {
     "name": "ELIZABETH ARDEN SUNFLOWERS 100ML EDT",
@@ -20157,7 +20205,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/katy-perry-purr-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
   },
   {
     "name": "ELIZABETH ARDEN SUNFLOWERS 100ML EDT",
@@ -20173,7 +20221,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$505",
     "margin": "40.1%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
   },
   {
     "name": "ELIZABETH ARDEN SUNFLOWERS 100ML EDT",
@@ -20195,17 +20243,17 @@ window.UFRA_PRODUCTS = [
     "name": "ELIZABETH ARDEN SUNFLOWERS 100ML EDT",
     "category": "belleza",
     "gender": "women",
-    "price": "$499",
+    "price": "$1,260",
     "providerPrice": "$755",
-    "regularPrice": "$499",
-    "salePrice": "$499",
-    "profit": "$-256",
-    "margin": "-51.3%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "regularPrice": "$2,750",
+    "salePrice": "$1,260",
+    "profit": "$505",
+    "margin": "40.1%",
+    "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-labial-m-a-cximal-silky-matte-lipstick-taupe-3-5g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
   },
   {
     "name": "ELIZABETH ARDEN SUNFLOWERS 100ML EDT",
@@ -20221,7 +20269,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/moschino-fresh-pink-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
   },
   {
     "name": "ELIZABETH ARDEN SUNFLOWERS 100ML EDT",
@@ -20237,7 +20285,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/paris-hilton-can-can-burlesque-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
   },
   {
     "name": "ELIZABETH ARDEN SUNFLOWERS 100ML EDT",
@@ -20253,7 +20301,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/perry-ellis-18-orchid-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/7577400_2-a7c6f16ad6602acff217914310845488-480-0.webp"
   },
   {
     "name": "ELIZABETH TAYLOR BRILLIANT WHITE DIAMONDS 100ML EDT",
@@ -20269,7 +20317,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/paris-hilton-platinum-rush-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/brlf00002_2_4-0405b83136f7b1da4317914310872547-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/brlf00002_2_4-0405b83136f7b1da4317914310872547-480-0.webp"
   },
   {
     "name": "ELIZABETH TAYLOR BRILLIANT WHITE DIAMONDS 100ML EDT",
@@ -20285,7 +20333,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/paris-hilton-rose-rush-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/brlf00002_2_4-0405b83136f7b1da4317914310872547-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/brlf00002_2_4-0405b83136f7b1da4317914310872547-480-0.webp"
   },
   {
     "name": "EMPORIO ARMANI LENTES EA216230018754 NEGRO MATE",
@@ -20381,7 +20429,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-rubor-blushing-blush-powder-blush-sunset-glow.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/1g5yc10000_2-52be7166ce5e4f24be17914351038538-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/1g5yc10000_2-52be7166ce5e4f24be17914351038538-480-0.webp"
   },
   {
     "name": "ESTEE LAUDER BASE DE MAQUILLAJE DOUBLE WEAR STAY IN PLACE MAKEUP SPF10 2N1 DESERT BEIGE 30ML",
@@ -20589,7 +20637,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-crema-de-noche-nutri-lumiere-night-cream-50ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ycfa01000_1-498df743755664c63917914502248927-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ycfa01000_1-498df743755664c63917914502248927-480-0.webp"
   },
   {
     "name": "ESTEE LAUDER LOCIÓN TÓNICA PERFECTLY CLEAN MULTI-ACTION TONING LOTION | REFINER",
@@ -20621,7 +20669,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-locion-hidratante-dramatically-different-moisturizing-lotion.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ycfa01000_1-498df743755664c63917914502248927-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ycfa01000_1-498df743755664c63917914502248927-480-0.webp"
   },
   {
     "name": "ESTEE LAUDER LOCIÓN TÓNICA PERFECTLY CLEAN MULTI-ACTION TONING LOTION | REFINER",
@@ -20637,7 +20685,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-locion-clarificadora-clarifying-lotion-3.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ycfa01000_1-498df743755664c63917914502248927-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ycfa01000_1-498df743755664c63917914502248927-480-0.webp"
   },
   {
     "name": "ESTEE LAUDER LOCIÓN TÓNICA PERFECTLY CLEAN MULTI-ACTION TONING LOTION | REFINER",
@@ -20653,7 +20701,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-protector-solar-sun-broad-spectrum-spf50.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ycfa01000_1-498df743755664c63917914502248927-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ycfa01000_1-498df743755664c63917914502248927-480-0.webp"
   },
   {
     "name": "ESTEE LAUDER LOCIÓN TÓNICA PERFECTLY CLEAN MULTI-ACTION TONING LOTION | REFINER",
@@ -20669,7 +20717,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-suero-de-masaje-para-ojos-all-about-eyes.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ycfa01000_1-498df743755664c63917914502248927-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ycfa01000_1-498df743755664c63917914502248927-480-0.webp"
   },
   {
     "name": "ESTEE LAUDER LOCIÓN TÓNICA PERFECTLY CLEAN MULTI-ACTION TONING LOTION | REFINER",
@@ -20685,7 +20733,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-tonico-facial-aclaradora-cinique-2.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ycfa01000_1-498df743755664c63917914502248927-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ycfa01000_1-498df743755664c63917914502248927-480-0.webp"
   },
   {
     "name": "ESTEE LAUDER LOCIÓN TÓNICA PERFECTLY CLEAN MULTI-ACTION TONING LOTION | REFINER",
@@ -20701,7 +20749,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-tonico-facial-clarifying-lotion-400ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ycfa01000_1-498df743755664c63917914502248927-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ycfa01000_1-498df743755664c63917914502248927-480-0.webp"
   },
   {
     "name": "ESTEE LAUDER LOCIÓN TÓNICA PERFECTLY CLEAN MULTI-ACTION TONING LOTION | REFINER",
@@ -20717,7 +20765,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-locion-desmaquillante-para-parpados-y-labios.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ycfa01000_1-498df743755664c63917914502248927-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ycfa01000_1-498df743755664c63917914502248927-480-0.webp"
   },
   {
     "name": "ESTEE LAUDER SUERO ADVANCED NIGHT REPAIR SYNCHRONIZED MULTI-RECOVERY COMPLEX SERUM",
@@ -20861,7 +20909,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ferrioni-green-for-her-100ml-edt-recarga-1320044035.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/5034_2-34a6e763eb0616d9c017914311617120-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/5034_2-34a6e763eb0616d9c017914311617120-480-0.webp"
   },
   {
     "name": "FERRIONI BLUE TERRIER 100ML EDT",
@@ -20877,7 +20925,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ferrioni-green-for-him-100ml-edt-recarga-1320045035.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/5034_2-34a6e763eb0616d9c017914311617120-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/5034_2-34a6e763eb0616d9c017914311617120-480-0.webp"
   },
   {
     "name": "FERRIONI BLUE TERRIER 100ML EDT",
@@ -20893,7 +20941,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ferrioni-magic-236ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/5034_2-34a6e763eb0616d9c017914311617120-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/5034_2-34a6e763eb0616d9c017914311617120-480-0.webp"
   },
   {
     "name": "FERRIONI BLUE TERRIER 100ML EDT",
@@ -20909,7 +20957,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ferrioni-rainbow-236ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/5034_2-34a6e763eb0616d9c017914311617120-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/5034_2-34a6e763eb0616d9c017914311617120-480-0.webp"
   },
   {
     "name": "FERRIONI BLUE TERRIER 100ML EDT",
@@ -20925,7 +20973,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ferrioni-sunset-vibes-malibu-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/5034_2-34a6e763eb0616d9c017914311617120-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/5034_2-34a6e763eb0616d9c017914311617120-480-0.webp"
   },
   {
     "name": "FERRIONI BLUE TERRIER 100ML EDT",
@@ -20941,23 +20989,23 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ferrioni-terrier-for-her-90ml-edp-1320046034.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/5034_2-34a6e763eb0616d9c017914311617120-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/5034_2-34a6e763eb0616d9c017914311617120-480-0.webp"
   },
   {
     "name": "FERRIONI BLUE TERRIER 100ML EDT",
     "category": "fragancias",
     "gender": "men",
-    "price": "$1,860",
+    "price": "$2,580",
     "providerPrice": "$1,550",
-    "regularPrice": "$1,860",
-    "salePrice": "$1,860",
-    "profit": "$310",
-    "margin": "16.7%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "regularPrice": "$4,580",
+    "salePrice": "$2,580",
+    "profit": "$1,030",
+    "margin": "39.9%",
+    "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ferrioni-uomo-100ml-edt-set-2003433.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/5034_2-34a6e763eb0616d9c017914311617120-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/5034_2-34a6e763eb0616d9c017914311617120-480-0.webp"
   },
   {
     "name": "FERRIONI BLUE TERRIER 100ML EDT",
@@ -21005,7 +21053,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-75ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/5034_2-34a6e763eb0616d9c017914311617120-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/5034_2-34a6e763eb0616d9c017914311617120-480-0.webp"
   },
   {
     "name": "FERRIONI BLUE TERRIER 100ML EDT",
@@ -21021,7 +21069,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-seductive-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/5034_2-34a6e763eb0616d9c017914311617120-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/5034_2-34a6e763eb0616d9c017914311617120-480-0.webp"
   },
   {
     "name": "FERRIONI BLUE TERRIER 100ML EDT",
@@ -21037,7 +21085,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/halston-z-14-125ml-edc.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/5034_2-34a6e763eb0616d9c017914311617120-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/5034_2-34a6e763eb0616d9c017914311617120-480-0.webp"
   },
   {
     "name": "FERRIONI RAINBOW 236ML BODY MIST",
@@ -21045,7 +21093,7 @@ window.UFRA_PRODUCTS = [
     "gender": "men",
     "price": "$420",
     "providerPrice": "$250",
-    "regularPrice": "$3,760",
+    "regularPrice": "$2,690",
     "salePrice": "$420",
     "profit": "$170",
     "margin": "40.5%",
@@ -21069,7 +21117,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-velvet-112c.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/1570006010_2-6e92e060476011819017914426700470-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/1570006010_2-6e92e060476011819017914426700470-480-0.webp"
   },
   {
     "name": "FLASH SUERO AMPLIFICADOR DE PESTAÑAS FLASH 2ML",
@@ -21091,17 +21139,17 @@ window.UFRA_PRODUCTS = [
     "name": "FLASH SUERO AMPLIFICADOR DE PESTAÑAS FLASH 2ML",
     "category": "belleza",
     "gender": "women",
-    "price": "$720",
+    "price": "$915",
     "providerPrice": "$915",
-    "regularPrice": "$720",
-    "salePrice": "$720",
-    "profit": "$-195",
-    "margin": "-27.1%",
+    "regularPrice": "$915",
+    "salePrice": "$915",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-corrector-everlasting-concealer-medium.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/1570006010_2-6e92e060476011819017914426700470-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/1570006010_2-6e92e060476011819017914426700470-480-0.webp"
   },
   {
     "name": "FLASH SUERO AMPLIFICADOR DE PESTAÑAS FLASH 2ML",
@@ -21117,7 +21165,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-corrector-everlasting-concealer-medium-deep.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/1570006010_2-6e92e060476011819017914426700470-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/1570006010_2-6e92e060476011819017914426700470-480-0.webp"
   },
   {
     "name": "FLASH SUERO AMPLIFICADOR DE PESTAÑAS FLASH 2ML",
@@ -21149,7 +21197,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-mascara-de-pestanas-wonder-perfect-4d-waterproof.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/1570006010_2-6e92e060476011819017914426700470-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/1570006010_2-6e92e060476011819017914426700470-480-0.webp"
   },
   {
     "name": "FLASH SUERO AMPLIFICADOR DE PESTAÑAS FLASH 2ML",
@@ -21181,7 +21229,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-base-en-polvo-stay-matte-sheer-pressed-powder-golden.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/1570006010_2-6e92e060476011819017914426700470-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/1570006010_2-6e92e060476011819017914426700470-480-0.webp"
   },
   {
     "name": "FLASH SUERO AMPLIFICADOR DE PESTAÑAS FLASH 2ML",
@@ -21213,7 +21261,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-high-impact-extreme-volume-mascara-01-extreme-black-10ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/1570006010_2-6e92e060476011819017914426700470-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/1570006010_2-6e92e060476011819017914426700470-480-0.webp"
   },
   {
     "name": "FLASH SUERO AMPLIFICADOR DE PESTAÑAS FLASH 2ML",
@@ -21261,7 +21309,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-stay-matte-sheer-pressed-powder-stay.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/1570006010_2-6e92e060476011819017914426700470-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/1570006010_2-6e92e060476011819017914426700470-480-0.webp"
   },
   {
     "name": "FLASH SUERO AMPLIFICADOR DE PESTAÑAS FLASH 2ML",
@@ -21277,7 +21325,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-stay-matte-sheer-pressed-powder-stay-beige-7-6g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/1570006010_2-6e92e060476011819017914426700470-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/1570006010_2-6e92e060476011819017914426700470-480-0.webp"
   },
   {
     "name": "FLASH SUERO AMPLIFICADOR DE PESTAÑAS FLASH 2ML",
@@ -21293,7 +21341,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-delineador-de-ojos-estee-lauder-little-black-liner.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/1570006010_2-6e92e060476011819017914426700470-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/1570006010_2-6e92e060476011819017914426700470-480-0.webp"
   },
   {
     "name": "FRAGANCIAS",
@@ -21325,7 +21373,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/oscar-de-la-renta-esprit-d-oscar-amour-100ml-edp-59759.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/gryf423059_6-90389ba988d078948817914263635258-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/gryf423059_6-90389ba988d078948817914263635258-480-0.webp"
   },
   {
     "name": "GEOFFREY BEENE GREY FLANNEL 240ML EDT",
@@ -21341,7 +21389,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/shakira-kiss-honey-80ml-edt-65213648.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/gryf423059_6-90389ba988d078948817914263635258-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/gryf423059_6-90389ba988d078948817914263635258-480-0.webp"
   },
   {
     "name": "GIORGIO ARMANI ACQUA DI GIO PROFONDO REFILLABLE 200ML EDP",
@@ -21517,7 +21565,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/adidas-dynamic-pulse-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/60493_2-c276e66c604deed4f217914531707277-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/60493_2-c276e66c604deed4f217914531707277-480-0.webp"
   },
   {
     "name": "GIORGIO ARMANI ARMANI CODE PARFUM 125ML EDP",
@@ -21533,7 +21581,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/bharara-king-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/60493_2-c276e66c604deed4f217914531707277-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/60493_2-c276e66c604deed4f217914531707277-480-0.webp"
   },
   {
     "name": "GIORGIO ARMANI ARMANI CODE PARFUM 125ML EDP",
@@ -21549,7 +21597,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ferrioni-sunset-vives-bombay-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/60493_2-c276e66c604deed4f217914531707277-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/60493_2-c276e66c604deed4f217914531707277-480-0.webp"
   },
   {
     "name": "GIORGIO ARMANI ARMANI CODE PARFUM 125ML EDP",
@@ -21581,7 +21629,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-big-pony-pink-2-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/60493_2-c276e66c604deed4f217914531707277-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/60493_2-c276e66c604deed4f217914531707277-480-0.webp"
   },
   {
     "name": "GIORGIO ARMANI ARMANI CODE PARFUM 125ML EDP",
@@ -21613,7 +21661,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/tom-ford-grey-vetiver-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/60493_2-c276e66c604deed4f217914531707277-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/60493_2-c276e66c604deed4f217914531707277-480-0.webp"
   },
   {
     "name": "GIORGIO ARMANI ARMANI CODE PARFUM 125ML EDP",
@@ -21629,7 +21677,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/tommy2-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/60493_2-c276e66c604deed4f217914531707277-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/60493_2-c276e66c604deed4f217914531707277-480-0.webp"
   },
   {
     "name": "GIORGIO ARMANI ARMANI CODE PARFUM 125ML EDP",
@@ -21645,7 +21693,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/tommy-impact-intense-100ml-edp4ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/60493_2-c276e66c604deed4f217914531707277-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/60493_2-c276e66c604deed4f217914531707277-480-0.webp"
   },
   {
     "name": "GIORGIO ARMANI ARMANI EAU DE NUIT 100ML EDT",
@@ -21693,7 +21741,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/calvin-klein-one-shock-200ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/2896335_2-87593c22a5a91c82b917914590940490-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/2896335_2-87593c22a5a91c82b917914590940490-480-0.webp"
   },
   {
     "name": "GIORGIO ARMANI CODE REFILLABLE 125ML EDP",
@@ -21709,7 +21757,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lattafa-sheikh-shuyukh-luxe-edition-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/2896335_2-87593c22a5a91c82b917914590940490-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/2896335_2-87593c22a5a91c82b917914590940490-480-0.webp"
   },
   {
     "name": "GIORGIO ARMANI CODE REFILLABLE 125ML EDP",
@@ -21725,7 +21773,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-phantom-parfum-refillable-150ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/2896335_2-87593c22a5a91c82b917914590940490-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/2896335_2-87593c22a5a91c82b917914590940490-480-0.webp"
   },
   {
     "name": "GIORGIO ARMANI EMPORIO ARMANI DIAMONDS 100ML EDP",
@@ -21757,7 +21805,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-blu-mediterraneo-arancia-di-capri-180ml-edt-adp081661.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/94732206_2-d8cc892ed7d94aac2517914312730744-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/94732206_2-d8cc892ed7d94aac2517914312730744-480-0.webp"
   },
   {
     "name": "GIORGIO ARMANI EMPORIO ARMANI STRONGER WITH YOU 100ML EDT",
@@ -21773,7 +21821,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-blu-mediterraneo-bergamotto-di-calabria-180ml-edt-adp081663.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/94732206_2-d8cc892ed7d94aac2517914312730744-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/94732206_2-d8cc892ed7d94aac2517914312730744-480-0.webp"
   },
   {
     "name": "GIORGIO ARMANI EMPORIO ARMANI STRONGER WITH YOU 100ML EDT",
@@ -21805,7 +21853,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/giorgio-armani-acqua-di-gio-100ml-edp-le309800.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/94732206_2-d8cc892ed7d94aac2517914312730744-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/94732206_2-d8cc892ed7d94aac2517914312730744-480-0.webp"
   },
   {
     "name": "GIORGIO ARMANI EMPORIO ARMANI STRONGER WITH YOU 100ML EDT",
@@ -21821,7 +21869,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/giorgio-armani-code-125ml-edt-refillable-3638132.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/94732206_2-d8cc892ed7d94aac2517914312730744-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/94732206_2-d8cc892ed7d94aac2517914312730744-480-0.webp"
   },
   {
     "name": "GIORGIO ARMANI EMPORIO ARMANI STRONGER WITH YOU 100ML EDT",
@@ -21837,7 +21885,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/giorgio-armani-my-way-90ml-edp-set-lf614900.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/94732206_2-d8cc892ed7d94aac2517914312730744-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/94732206_2-d8cc892ed7d94aac2517914312730744-480-0.webp"
   },
   {
     "name": "GIORGIO ARMANI EMPORIO ARMANI STRONGER WITH YOU 100ML EDT",
@@ -21853,7 +21901,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/giorgio-armani-my-way-parfum-90ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/94732206_2-d8cc892ed7d94aac2517914312730744-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/94732206_2-d8cc892ed7d94aac2517914312730744-480-0.webp"
   },
   {
     "name": "GIORGIO ARMANI EMPORIO ARMANI STRONGER WITH YOU 100ML EDT",
@@ -21869,7 +21917,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/giorgio-armani-si-passione-intense-100ml-edp-le824900.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/94732206_2-d8cc892ed7d94aac2517914312730744-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/94732206_2-d8cc892ed7d94aac2517914312730744-480-0.webp"
   },
   {
     "name": "GIORGIO ARMANI MY WAY 90ML EDP",
@@ -22013,7 +22061,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$0",
     "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/p037236_2-7fe6aeee4968b7abf617914312858271-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/p037236_2-7fe6aeee4968b7abf617914312858271-480-0.webp"
   },
   {
     "name": "GIVENCHY ANGE OU DEMON 100ML EDP",
@@ -22029,7 +22077,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$0",
     "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/p037236_2-7fe6aeee4968b7abf617914312858271-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/p037236_2-7fe6aeee4968b7abf617914312858271-480-0.webp"
   },
   {
     "name": "GIVENCHY ANGE OU DEMON LE SECRET 100ML EDP",
@@ -22541,7 +22589,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-and-fitch-authentic-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/g014320_2-c36fcaf5d63f356b8717914508972953-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/g014320_2-c36fcaf5d63f356b8717914508972953-480-0.webp"
   },
   {
     "name": "GUERLAIN IDYLLE 75ML EDP",
@@ -22573,7 +22621,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/nina-ricci-nature-80ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/g014320_2-c36fcaf5d63f356b8717914508972953-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/g014320_2-c36fcaf5d63f356b8717914508972953-480-0.webp"
   },
   {
     "name": "GUERLAIN IDYLLE 75ML EDP",
@@ -22637,7 +22685,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ferrioni-blue-terrier-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/g030312_2_1-62e41c7d53c377395e17914313425706-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/g030312_2_1-62e41c7d53c377395e17914313425706-480-0.webp"
   },
   {
     "name": "GUERLAIN L'HOMME IDEAL 100ML EDP",
@@ -22653,7 +22701,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-blu-mediterraneo-mirto-di-panarea-100ml-edt-adp081666.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/g030312_2_1-62e41c7d53c377395e17914313425706-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/g030312_2_1-62e41c7d53c377395e17914313425706-480-0.webp"
   },
   {
     "name": "GUERLAIN L'HOMME IDEAL 100ML EDP",
@@ -22669,7 +22717,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lacoste-noir-100ml-edt-lc005a01.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/g030312_2_1-62e41c7d53c377395e17914313425706-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/g030312_2_1-62e41c7d53c377395e17914313425706-480-0.webp"
   },
   {
     "name": "GUERLAIN L'HOMME IDEAL 100ML EDP",
@@ -22733,7 +22781,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lancome-over-the-top-100ml-edt-lf473200.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/g030296_2-ee8b0fe30dd1ddbca717914313437629-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/g030296_2-ee8b0fe30dd1ddbca717914313437629-480-0.webp"
   },
   {
     "name": "GUERLAIN L'INSTANT 100ML EDT",
@@ -22877,7 +22925,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$110",
     "margin": "3.7%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/113626_2-3d23b18decad4a312017914313656190-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/113626_2-3d23b18decad4a312017914313656190-480-0.webp"
   },
   {
     "name": "GUERLAIN SHALIMAR 90ML EDT",
@@ -22893,7 +22941,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$210",
     "margin": "6.8%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/113626_2-3d23b18decad4a312017914313656190-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/113626_2-3d23b18decad4a312017914313656190-480-0.webp"
   },
   {
     "name": "GUERLAIN VETIVER 100ML EDT",
@@ -22941,7 +22989,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/antonio-puig-quorum-100ml-edt-kit-manicure.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/g030487_2_1-67c32ead8e84ca7c4617914497884593-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/g030487_2_1-67c32ead8e84ca7c4617914497884593-480-0.webp"
   },
   {
     "name": "GUERLAIN VETIVER 150ML EDT",
@@ -22957,7 +23005,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/set-antonio-banderas-the-secret-temptation-2pzs.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/g030487_2_1-67c32ead8e84ca7c4617914497884593-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/g030487_2_1-67c32ead8e84ca7c4617914497884593-480-0.webp"
   },
   {
     "name": "GUERLAIN VETIVER 150ML EDT",
@@ -22973,7 +23021,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carolina-herrera-100ml-edt-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/g030487_2_1-67c32ead8e84ca7c4617914497884593-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/g030487_2_1-67c32ead8e84ca7c4617914497884593-480-0.webp"
   },
   {
     "name": "GUERLAIN VETIVER 150ML EDT",
@@ -22989,7 +23037,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/cuba-hot-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/g030487_2_1-67c32ead8e84ca7c4617914497884593-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/g030487_2_1-67c32ead8e84ca7c4617914497884593-480-0.webp"
   },
   {
     "name": "GUERLAIN VETIVER 150ML EDT",
@@ -23005,7 +23053,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/dolce-and-gabbana-125ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/g030487_2_1-67c32ead8e84ca7c4617914497884593-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/g030487_2_1-67c32ead8e84ca7c4617914497884593-480-0.webp"
   },
   {
     "name": "GUERLAIN VETIVER 150ML EDT",
@@ -23021,7 +23069,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/dolce-and-gabbana-intenso-pour-homme-125ml-edp-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/g030487_2_1-67c32ead8e84ca7c4617914497884593-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/g030487_2_1-67c32ead8e84ca7c4617914497884593-480-0.webp"
   },
   {
     "name": "GUERLAIN VETIVER 150ML EDT",
@@ -23037,7 +23085,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/paco-rabanne-invictus-victory-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/g030487_2_1-67c32ead8e84ca7c4617914497884593-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/g030487_2_1-67c32ead8e84ca7c4617914497884593-480-0.webp"
   },
   {
     "name": "GUERLAIN VETIVER 150ML EDT",
@@ -23053,7 +23101,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-one-million-elixir-intense-200ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/g030487_2_1-67c32ead8e84ca7c4617914497884593-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/g030487_2_1-67c32ead8e84ca7c4617914497884593-480-0.webp"
   },
   {
     "name": "GUERLAIN VETIVER 150ML EDT",
@@ -23069,7 +23117,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/set-antonio-banderas-her-secret-temptation-2pzs-3.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/g030487_2_1-67c32ead8e84ca7c4617914497884593-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/g030487_2_1-67c32ead8e84ca7c4617914497884593-480-0.webp"
   },
   {
     "name": "GUERLAIN VETIVER PARFUM 100ML EDP",
@@ -23088,84 +23136,84 @@ window.UFRA_PRODUCTS = [
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/g/0/g030523_2.jpg"
   },
   {
-    "name": "GUESS 1981 100ML EDT",
+    "name": "JEAN PAUL GAULTIER 125ML EDT",
     "url": "https://ufra.com.mx/guess-iconic-men-100ml-edp-23644.html",
     "description": "",
     "shape": "bottle",
     "category": "fragancias",
     "gender": "men",
-    "price": "$1,650",
-    "providerPrice": "$990",
+    "price": "$2,950",
+    "providerPrice": "$2,950",
     "regularPrice": "$2,950",
-    "salePrice": "$1,650",
-    "profit": "$660",
-    "margin": "40.0%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/27000_2-e4fb35e91a8a62046217914313774080-480-0.webp"
+    "salePrice": "$2,950",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/31753_2_4-1b9be259e832593a9817914316191928-480-0.webp"
   },
   {
-    "name": "GUESS 1981 100ML EDT",
+    "name": "ARIANA GRANDE 100ML EDP",
     "category": "fragancias",
     "gender": "men",
-    "price": "$1,650",
-    "providerPrice": "$990",
+    "price": "$2,480",
+    "providerPrice": "$1,490",
     "regularPrice": "$3,500",
-    "salePrice": "$1,650",
-    "profit": "$660",
-    "margin": "40.0%",
+    "salePrice": "$2,480",
+    "profit": "$990",
+    "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-la-mia-bella-vita-250ml-body-mist-34994.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/27000_2-e4fb35e91a8a62046217914313774080-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
-    "name": "GUESS 1981 100ML EDT",
+    "name": "ARIANA GRANDE 100ML EDP",
     "category": "fragancias",
     "gender": "men",
-    "price": "$1,650",
-    "providerPrice": "$990",
+    "price": "$2,480",
+    "providerPrice": "$1,490",
     "regularPrice": "$3,500",
-    "salePrice": "$1,650",
-    "profit": "$660",
-    "margin": "40.0%",
+    "salePrice": "$2,480",
+    "profit": "$990",
+    "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-seductive-kiss-75ml-edt-33100.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/27000_2-e4fb35e91a8a62046217914313774080-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
-    "name": "GUESS 1981 100ML EDT",
+    "name": "ARIANA GRANDE 100ML EDP",
     "category": "fragancias",
     "gender": "men",
-    "price": "$1,650",
-    "providerPrice": "$990",
+    "price": "$2,480",
+    "providerPrice": "$1,490",
     "regularPrice": "$3,500",
-    "salePrice": "$1,650",
-    "profit": "$660",
-    "margin": "40.0%",
+    "salePrice": "$2,480",
+    "profit": "$990",
+    "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-travel-stories-fiji-250ml-body-mist-34940.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/27000_2-e4fb35e91a8a62046217914313774080-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
-    "name": "GUESS 1981 100ML EDT",
+    "name": "ARIANA GRANDE 100ML EDP",
     "category": "fragancias",
     "gender": "men",
-    "price": "$1,650",
-    "providerPrice": "$990",
+    "price": "$2,480",
+    "providerPrice": "$1,490",
     "regularPrice": "$3,500",
-    "salePrice": "$1,650",
-    "profit": "$660",
-    "margin": "40.0%",
+    "salePrice": "$2,480",
+    "profit": "$990",
+    "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-travel-stories-rio-250ml-body-mist-34939.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/27000_2-e4fb35e91a8a62046217914313774080-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/arglr15134_2-ff044ff0598e1d2c8317914276297099-480-0.webp"
   },
   {
     "name": "GUESS 1981 LOS ANGELES FOR MEN 100ML EDT SET",
@@ -23182,54 +23230,6 @@ window.UFRA_PRODUCTS = [
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-1981-los-angeles-for-men-100ml-edt-set-33049.html",
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/3/3/33049_1.jpg"
-  },
-  {
-    "name": "DOLCE & GABBANA THE ONE 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$2,850",
-    "providerPrice": "$2,750",
-    "regularPrice": "$2,850",
-    "salePrice": "$2,850",
-    "profit": "$100",
-    "margin": "3.5%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/set-antonio-banderas-the-secret-temptation-men-2pzs.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/30213650_2_2-b50bb5532c3231227717914427332879-480-0.webp"
-  },
-  {
-    "name": "DOLCE & GABBANA THE ONE 100ML EDP",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$3,400",
-    "providerPrice": "$2,750",
-    "regularPrice": "$3,400",
-    "salePrice": "$3,400",
-    "profit": "$650",
-    "margin": "19.1%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/dolce-and-gabbana-k-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/30213650_2_2-b50bb5532c3231227717914427332879-480-0.webp"
-  },
-  {
-    "name": "DOLCE & GABBANA THE ONE 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$2,850",
-    "providerPrice": "$2,750",
-    "regularPrice": "$2,850",
-    "salePrice": "$2,850",
-    "profit": "$100",
-    "margin": "3.5%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/ferrioni-uomo-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/30213650_2_2-b50bb5532c3231227717914427332879-480-0.webp"
   },
   {
     "name": "GUESS 1981 LOS ANGELES MEN 100ML EDT",
@@ -23264,22 +23264,6 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/32211_2_2-c6cef0a7d2aab08e3e17914427046306-480-0.webp"
   },
   {
-    "name": "DOLCE & GABBANA THE ONE 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$2,850",
-    "providerPrice": "$2,750",
-    "regularPrice": "$2,850",
-    "salePrice": "$2,850",
-    "profit": "$100",
-    "margin": "3.5%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/rabanne-phantom-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/30213650_2_2-b50bb5532c3231227717914427332879-480-0.webp"
-  },
-  {
     "name": "GUESS 1981 LOS ANGELES MEN 100ML EDT",
     "category": "fragancias",
     "gender": "men",
@@ -23294,38 +23278,6 @@ window.UFRA_PRODUCTS = [
     "shape": "bottle",
     "url": "https://ufra.com.mx/set-benetton-colors-black-intenso-2pzs.html",
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/32211_2_2-c6cef0a7d2aab08e3e17914427046306-480-0.webp"
-  },
-  {
-    "name": "DOLCE & GABBANA THE ONE 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$2,850",
-    "providerPrice": "$2,750",
-    "regularPrice": "$2,850",
-    "salePrice": "$2,850",
-    "profit": "$100",
-    "margin": "3.5%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/set-benetton-united-dreams-together-for-him-3pzs.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/30213650_2_2-b50bb5532c3231227717914427332879-480-0.webp"
-  },
-  {
-    "name": "DOLCE & GABBANA THE ONE 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$2,850",
-    "providerPrice": "$2,750",
-    "regularPrice": "$2,850",
-    "salePrice": "$2,850",
-    "profit": "$100",
-    "margin": "3.5%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/set-cuba-black-for-men-3pzs.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/30213650_2_2-b50bb5532c3231227717914427332879-480-0.webp"
   },
   {
     "name": "GUESS 1981 MEN 100ML EDT SET",
@@ -23357,7 +23309,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/banderas-the-icon-supreme-100ml-edp-set-65213593.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/70287776_2_4-4ba34f450947aeb83517914313782599-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/70287776_2_4-4ba34f450947aeb83517914313782599-480-0.webp"
   },
   {
     "name": "GUESS 75ML EDP",
@@ -23373,7 +23325,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/benetton-colors-woman-rose-intenso-80ml-edp-65212113.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/70287776_2_4-4ba34f450947aeb83517914313782599-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/70287776_2_4-4ba34f450947aeb83517914313782599-480-0.webp"
   },
   {
     "name": "GUESS 75ML EDP",
@@ -23389,7 +23341,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-1981-los-angeles-250ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/70287776_2_4-4ba34f450947aeb83517914313782599-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/70287776_2_4-4ba34f450947aeb83517914313782599-480-0.webp"
   },
   {
     "name": "GUESS 75ML EDP",
@@ -23405,7 +23357,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-forever-75ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/70287776_2_4-4ba34f450947aeb83517914313782599-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/70287776_2_4-4ba34f450947aeb83517914313782599-480-0.webp"
   },
   {
     "name": "GUESS 75ML EDP",
@@ -23421,7 +23373,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-seductive-250ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/70287776_2_4-4ba34f450947aeb83517914313782599-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/70287776_2_4-4ba34f450947aeb83517914313782599-480-0.webp"
   },
   {
     "name": "GUESS 75ML EDP",
@@ -23437,7 +23389,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$700",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/70287776_2_4-4ba34f450947aeb83517914313782599-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/70287776_2_4-4ba34f450947aeb83517914313782599-480-0.webp"
   },
   {
     "name": "GUESS 75ML EDP",
@@ -23453,7 +23405,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$700",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/70287776_2_4-4ba34f450947aeb83517914313782599-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/70287776_2_4-4ba34f450947aeb83517914313782599-480-0.webp"
   },
   {
     "name": "GUESS 75ML EDP",
@@ -23469,7 +23421,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$700",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/70287776_2_4-4ba34f450947aeb83517914313782599-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/70287776_2_4-4ba34f450947aeb83517914313782599-480-0.webp"
   },
   {
     "name": "GUESS 75ML EDP",
@@ -23485,7 +23437,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-uomo-est-1981-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/70287776_2_4-4ba34f450947aeb83517914313782599-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/70287776_2_4-4ba34f450947aeb83517914313782599-480-0.webp"
   },
   {
     "name": "GUESS 75ML EDT",
@@ -23645,7 +23597,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/adolfo-dominguez-bambu-radiant-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/32790_2-32828551ccdc22952017914420311988-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/32790_2-32828551ccdc22952017914420311988-480-0.webp"
   },
   {
     "name": "GUESS FOREVER 75ML EDP",
@@ -23661,7 +23613,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carlo-corinto-femme-verte-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/32790_2-32828551ccdc22952017914420311988-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/32790_2-32828551ccdc22952017914420311988-480-0.webp"
   },
   {
     "name": "GUESS FOREVER 75ML EDP",
@@ -23677,7 +23629,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ferrioni-neon-ooh-girl-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/32790_2-32828551ccdc22952017914420311988-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/32790_2-32828551ccdc22952017914420311988-480-0.webp"
   },
   {
     "name": "GUESS FOREVER 75ML EDP",
@@ -23709,7 +23661,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/michael-kors-gorgeous-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/32790_2-32828551ccdc22952017914420311988-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/32790_2-32828551ccdc22952017914420311988-480-0.webp"
   },
   {
     "name": "GUESS FOREVER 75ML EDP",
@@ -23725,7 +23677,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/montblanc-signature-90ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/32790_2-32828551ccdc22952017914420311988-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/32790_2-32828551ccdc22952017914420311988-480-0.webp"
   },
   {
     "name": "GUESS FOREVER 75ML EDP",
@@ -23741,19 +23693,19 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/moschino-toy-2-bubblegum-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/32790_2-32828551ccdc22952017914420311988-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/32790_2-32828551ccdc22952017914420311988-480-0.webp"
   },
   {
     "name": "GUESS FOREVER 75ML EDP",
     "category": "fragancias",
     "gender": "men",
-    "price": "$1,750",
+    "price": "$430",
     "providerPrice": "$1,050",
-    "regularPrice": "$4,020",
-    "salePrice": "$1,750",
-    "profit": "$700",
-    "margin": "40.0%",
-    "pricingStatus": "OK 35-45%",
+    "regularPrice": "$430",
+    "salePrice": "$430",
+    "profit": "$-620",
+    "margin": "-144.2%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/perry-ellis-360-red-236ml-body-mist.html",
@@ -23773,7 +23725,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/shakira-dance-midnight-80ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/32790_2-32828551ccdc22952017914420311988-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/32790_2-32828551ccdc22952017914420311988-480-0.webp"
   },
   {
     "name": "GUESS FOREVER 75ML EDP",
@@ -23789,7 +23741,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/shakira-dance-midnight-red-80ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/32790_2-32828551ccdc22952017914420311988-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/32790_2-32828551ccdc22952017914420311988-480-0.webp"
   },
   {
     "name": "GUESS GIRL 250ML BODY MIST",
@@ -23965,7 +23917,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rachelle-lovely-night-body-mist-236ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/32963_1-4eae6178a481554dee17914498540339-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/32963_1-4eae6178a481554dee17914498540339-480-0.webp"
   },
   {
     "name": "GUESS SEDUCTIVE 75ML EDT SET",
@@ -24083,17 +24035,17 @@ window.UFRA_PRODUCTS = [
     "name": "GUESS SEDUCTIVE SUNKISSED 250ML BODY MIST",
     "category": "fragancias",
     "gender": "women",
-    "price": "$400",
+    "price": "$375",
     "providerPrice": "$340",
-    "regularPrice": "$400",
-    "salePrice": "$400",
-    "profit": "$60",
-    "margin": "15.0%",
+    "regularPrice": "$375",
+    "salePrice": "$375",
+    "profit": "$35",
+    "margin": "9.3%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/cuba-night-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/32231_1-82f9dcf5b76effa2f317914446635380-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/32231_1-82f9dcf5b76effa2f317914446635380-480-0.webp"
   },
   {
     "name": "GUESS SEDUCTIVE SUNKISSED 250ML BODY MIST",
@@ -24109,19 +24061,19 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-love-seductive-red-for-women-250ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/32231_1-82f9dcf5b76effa2f317914446635380-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/32231_1-82f9dcf5b76effa2f317914446635380-480-0.webp"
   },
   {
     "name": "GUESS SEDUCTIVE SUNKISSED 250ML BODY MIST",
     "category": "fragancias",
     "gender": "men",
-    "price": "$570",
+    "price": "$375",
     "providerPrice": "$340",
-    "regularPrice": "$1,610",
-    "salePrice": "$570",
-    "profit": "$230",
-    "margin": "40.4%",
-    "pricingStatus": "OK 35-45%",
+    "regularPrice": "$375",
+    "salePrice": "$375",
+    "profit": "$35",
+    "margin": "9.3%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-sexy-skin-sweet-sugar-250ml-body-mist.html",
@@ -24141,7 +24093,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/mugler-alien-goddess-90ml-edp-rechargeable.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/32231_1-82f9dcf5b76effa2f317914446635380-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/32231_1-82f9dcf5b76effa2f317914446635380-480-0.webp"
   },
   {
     "name": "GUESS SEDUCTIVE SUNKISSED 250ML BODY MIST",
@@ -24157,7 +24109,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/perry-ellis-very-pink-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/32231_1-82f9dcf5b76effa2f317914446635380-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/32231_1-82f9dcf5b76effa2f317914446635380-480-0.webp"
   },
   {
     "name": "GUESS SEDUCTIVE SUNKISSED 250ML BODY MIST",
@@ -24173,7 +24125,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-olympea-solar-intense-80ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/32231_1-82f9dcf5b76effa2f317914446635380-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/32231_1-82f9dcf5b76effa2f317914446635380-480-0.webp"
   },
   {
     "name": "GUESS SEDUCTIVE SUNKISSED 250ML BODY MIST",
@@ -24189,7 +24141,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rachelle-lovely-day-body-mist-236ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/32231_1-82f9dcf5b76effa2f317914446635380-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/32231_1-82f9dcf5b76effa2f317914446635380-480-0.webp"
   },
   {
     "name": "GUESS SEXY SKIN SOLAR WARMTH 250ML BODY MIST",
@@ -24221,7 +24173,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-seductive-sunkissed-250ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/32704_1-c7feab6ac292a57fee17914446696955-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/32704_1-c7feab6ac292a57fee17914446696955-480-0.webp"
   },
   {
     "name": "HALLOWEEN 100ML EDT",
@@ -24269,7 +24221,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/armaf-club-de-nuit-milestone-105ml-edp-13212.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/34201_6-88e1d734c8f2ae432117914316385087-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/34201_6-88e1d734c8f2ae432117914316385087-480-0.webp"
   },
   {
     "name": "HALLOWEEN 100ML EDT",
@@ -24285,7 +24237,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/bharara-rohit-bronze-100ml-edp-r626460.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/34201_6-88e1d734c8f2ae432117914316385087-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/34201_6-88e1d734c8f2ae432117914316385087-480-0.webp"
   },
   {
     "name": "HALLOWEEN 100ML EDT",
@@ -24301,7 +24253,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/grandeur-tubbees-tres-leches-50ml-edp-p5698.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/34201_6-88e1d734c8f2ae432117914316385087-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/34201_6-88e1d734c8f2ae432117914316385087-480-0.webp"
   },
   {
     "name": "HALLOWEEN 100ML EDT",
@@ -24333,7 +24285,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,170",
     "margin": "40.1%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/34201_6-88e1d734c8f2ae432117914316385087-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/34201_6-88e1d734c8f2ae432117914316385087-480-0.webp"
   },
   {
     "name": "HALLOWEEN 100ML EDT",
@@ -24349,7 +24301,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,170",
     "margin": "40.1%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/34201_6-88e1d734c8f2ae432117914316385087-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/34201_6-88e1d734c8f2ae432117914316385087-480-0.webp"
   },
   {
     "name": "HALLOWEEN 125ML EDT",
@@ -24509,7 +24461,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-blu-mediterraneo-mandarino-di-sicilia-100ml-edt-adp081630.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/82419207_2_1-74e80d16ed730a3ce717914341004023-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/82419207_2_1-74e80d16ed730a3ce717914341004023-480-0.webp"
   },
   {
     "name": "HUGO BOSS BOTTLED 200ML EDT",
@@ -24541,7 +24493,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-polo-red-200ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/22088_6-774d02f4e96b4cf99117914436042176-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/22088_6-774d02f4e96b4cf99117914436042176-480-0.webp"
   },
   {
     "name": "HUGO BOSS BOTTLED NIGHT 100ML EDT",
@@ -24557,7 +24509,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/boss-bottled-tonic-100ml-edt-61264.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/81188045_2-1a26b2e682a1df167c17914314859451-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/81188045_2-1a26b2e682a1df167c17914314859451-480-0.webp"
   },
   {
     "name": "HUGO BOSS BOTTLED NIGHT 100ML EDT",
@@ -24573,7 +24525,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$480",
     "margin": "14.4%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/81188045_2-1a26b2e682a1df167c17914314859451-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/81188045_2-1a26b2e682a1df167c17914314859451-480-0.webp"
   },
   {
     "name": "HUGO BOSS BOTTLED NIGHT 100ML EDT",
@@ -24589,7 +24541,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$250",
     "margin": "8.1%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/81188045_2-1a26b2e682a1df167c17914314859451-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/81188045_2-1a26b2e682a1df167c17914314859451-480-0.webp"
   },
   {
     "name": "HUGO BOSS BOTTLED NIGHT 100ML EDT",
@@ -24749,7 +24701,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lattafa-lail-maleki-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80957439_2-53082f3c9bdec05ced17914541072695-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80957439_2-53082f3c9bdec05ced17914541072695-480-0.webp"
   },
   {
     "name": "HUGO BOSS HUGO EXTREME 75ML EDP",
@@ -24925,7 +24877,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-camelia-100ml-edp-81021.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/31716_2-a1f035fdd63ecd0c5317914316134451-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/31716_2-a1f035fdd63ecd0c5317914316134451-480-0.webp"
   },
   {
     "name": "JEAN PAUL GAULTIER 100ML EDT",
@@ -25005,7 +24957,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/acqua-di-parma-colonia-futura-180ml-edc-280030.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/31753_2_4-1b9be259e832593a9817914316191928-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/31753_2_4-1b9be259e832593a9817914316191928-480-0.webp"
   },
   {
     "name": "JEAN PAUL GAULTIER 125ML EDT",
@@ -25037,7 +24989,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/jean-paul-gaultier-classique-100ml-edt-set-65215142.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/31753_2_4-1b9be259e832593a9817914316191928-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/31753_2_4-1b9be259e832593a9817914316191928-480-0.webp"
   },
   {
     "name": "JEAN PAUL GAULTIER 125ML EDT",
@@ -25053,7 +25005,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/jean-paul-gaultier-classique-100ml-edt-set-65211547.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/31753_2_4-1b9be259e832593a9817914316191928-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/31753_2_4-1b9be259e832593a9817914316191928-480-0.webp"
   },
   {
     "name": "JEAN PAUL GAULTIER 125ML EDT",
@@ -25117,7 +25069,23 @@ window.UFRA_PRODUCTS = [
     "profit": "$740",
     "margin": "20.1%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/31753_2_4-1b9be259e832593a9817914316191928-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/31753_2_4-1b9be259e832593a9817914316191928-480-0.webp"
+  },
+  {
+    "name": "JEAN PAUL GAULTIER 125ML EDT",
+    "url": "https://ufra.com.mx/jean-paul-gaultier-le-male-elixir-parfum-125ml-edp-65189084.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$3,900",
+    "providerPrice": "$2,950",
+    "regularPrice": "$3,900",
+    "salePrice": "$3,900",
+    "profit": "$950",
+    "margin": "24.4%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/31753_2_4-1b9be259e832593a9817914316191928-480-0.webp"
   },
   {
     "name": "JEAN PAUL GAULTIER DIVINE 100ML EDP",
@@ -25197,7 +25165,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/jo-milano-game-of-spades-moon-100ml-edp-jm43019.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65119981_2-bc0848963e7297dfe417914316296765-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65119981_2-bc0848963e7297dfe417914316296765-480-0.webp"
   },
   {
     "name": "JEAN PAUL GAULTIER JEAN PAUL LE MALE ULTRA 125ML EDT",
@@ -25405,7 +25373,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/bharara-blossom-bouquet-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65176518_2-9faa017d467095b3b917914568942218-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65176518_2-9faa017d467095b3b917914568942218-480-0.webp"
   },
   {
     "name": "JEAN PAUL GAULTIER SCANDAL 80ML EDP",
@@ -25421,7 +25389,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/coach-love-90ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65176518_2-9faa017d467095b3b917914568942218-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65176518_2-9faa017d467095b3b917914568942218-480-0.webp"
   },
   {
     "name": "JEAN PAUL GAULTIER SCANDAL 80ML EDP",
@@ -25437,7 +25405,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/cuba-touch-for-women-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65176518_2-9faa017d467095b3b917914568942218-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65176518_2-9faa017d467095b3b917914568942218-480-0.webp"
   },
   {
     "name": "JEAN PAUL GAULTIER SCANDAL 80ML EDP",
@@ -25469,7 +25437,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/set-paris-hilton-4pzs-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65176518_2-9faa017d467095b3b917914568942218-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65176518_2-9faa017d467095b3b917914568942218-480-0.webp"
   },
   {
     "name": "JEAN PAUL GAULTIER SCANDAL 80ML EDP SET 65238124",
@@ -25857,6 +25825,22 @@ window.UFRA_PRODUCTS = [
   },
   {
     "name": "JUICY VIVA LA JUICY 100ML EDP",
+    "url": "https://ufra.com.mx/kenzo-flower-100ml-edp-85180000.html",
+    "description": "",
+    "shape": "bottle",
+    "category": "fragancias",
+    "gender": "unisex",
+    "price": "$3,150",
+    "providerPrice": "$2,180",
+    "regularPrice": "$3,150",
+    "salePrice": "$3,150",
+    "profit": "$970",
+    "margin": "30.8%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
+  },
+  {
+    "name": "JUICY VIVA LA JUICY 100ML EDP",
     "category": "fragancias",
     "gender": "women",
     "price": "$3,150",
@@ -25870,6 +25854,166 @@ window.UFRA_PRODUCTS = [
     "shape": "bottle",
     "url": "https://ufra.com.mx/meow-katy-perry-100ml-edp.html",
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
+  },
+  {
+    "name": "JUICY VIVA LA JUICY 100ML EDP",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$3,150",
+    "providerPrice": "$2,180",
+    "regularPrice": "$3,150",
+    "salePrice": "$3,150",
+    "profit": "$970",
+    "margin": "30.8%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/kenzo-world-75ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
+  },
+  {
+    "name": "JUICY VIVA LA JUICY 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$2,990",
+    "providerPrice": "$2,180",
+    "regularPrice": "$2,990",
+    "salePrice": "$2,990",
+    "profit": "$810",
+    "margin": "27.1%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/moschino-fresh-couture-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
+  },
+  {
+    "name": "JUICY VIVA LA JUICY 100ML EDP",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$2,990",
+    "providerPrice": "$2,180",
+    "regularPrice": "$2,990",
+    "salePrice": "$2,990",
+    "profit": "$810",
+    "margin": "27.1%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/moschino-fresh-gold-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
+  },
+  {
+    "name": "JUICY VIVA LA JUICY 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$2,990",
+    "providerPrice": "$2,180",
+    "regularPrice": "$2,990",
+    "salePrice": "$2,990",
+    "profit": "$810",
+    "margin": "27.1%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/moschino-i-love-love-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
+  },
+  {
+    "name": "JUICY VIVA LA JUICY 100ML EDP",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$2,990",
+    "providerPrice": "$2,180",
+    "regularPrice": "$2,990",
+    "salePrice": "$2,990",
+    "profit": "$810",
+    "margin": "27.1%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/paris-hilton-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
+  },
+  {
+    "name": "JUICY VIVA LA JUICY 100ML EDP",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$2,990",
+    "providerPrice": "$2,180",
+    "regularPrice": "$2,990",
+    "salePrice": "$2,990",
+    "profit": "$810",
+    "margin": "27.1%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/paris-hilton-can-can-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
+  },
+  {
+    "name": "JUICY VIVA LA JUICY 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$2,990",
+    "providerPrice": "$2,180",
+    "regularPrice": "$2,990",
+    "salePrice": "$2,990",
+    "profit": "$810",
+    "margin": "27.1%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/paris-hilton-gold-rush-100ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
+  },
+  {
+    "name": "JUICY VIVA LA JUICY 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$2,990",
+    "providerPrice": "$2,180",
+    "regularPrice": "$2,990",
+    "salePrice": "$2,990",
+    "profit": "$810",
+    "margin": "27.1%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/perry-ellis-360-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
+  },
+  {
+    "name": "JUICY VIVA LA JUICY 100ML EDP",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$2,990",
+    "providerPrice": "$2,180",
+    "regularPrice": "$2,990",
+    "salePrice": "$2,990",
+    "profit": "$810",
+    "margin": "27.1%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/perry-ellis-360-purple-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
+  },
+  {
+    "name": "JUICY VIVA LA JUICY 100ML EDP",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$3,150",
+    "providerPrice": "$2,180",
+    "regularPrice": "$3,150",
+    "salePrice": "$3,150",
+    "profit": "$970",
+    "margin": "30.8%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/katy-perry-mad-potion-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
   },
   {
     "name": "JUICY VIVA LA JUICY NOIR 100ML EDP",
@@ -25901,7 +26045,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$955",
     "margin": "40.1%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/vbrf40001_2_4-64decc445b0d31baba17914317087723-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/vbrf40001_2_4-64decc445b0d31baba17914317087723-480-0.webp"
   },
   {
     "name": "JUICY VIVA LA JUICY NOIR 100ML EDP",
@@ -25917,7 +26061,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/montblanc-lady-emblem-75ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/vbrf40001_2_4-64decc445b0d31baba17914317087723-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/vbrf40001_2_4-64decc445b0d31baba17914317087723-480-0.webp"
   },
   {
     "name": "JUICY VIVA LA JUICY NOIR 100ML EDP",
@@ -25933,7 +26077,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/mugler-alien-90ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/vbrf40001_2_4-64decc445b0d31baba17914317087723-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/vbrf40001_2_4-64decc445b0d31baba17914317087723-480-0.webp"
   },
   {
     "name": "JUICY VIVA LA JUICY NOIR 100ML EDP",
@@ -25949,7 +26093,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/perry-ellis-360-purple-236ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/vbrf40001_2_4-64decc445b0d31baba17914317087723-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/vbrf40001_2_4-64decc445b0d31baba17914317087723-480-0.webp"
   },
   {
     "name": "JUICY VIVA LA JUICY NOIR 100ML EDP",
@@ -25965,7 +26109,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/perry-ellis-reserve-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/vbrf40001_2_4-64decc445b0d31baba17914317087723-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/vbrf40001_2_4-64decc445b0d31baba17914317087723-480-0.webp"
   },
   {
     "name": "JUICY VIVA LA JUICY NOIR 100ML EDP",
@@ -25981,7 +26125,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-romance-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/vbrf40001_2_4-64decc445b0d31baba17914317087723-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/vbrf40001_2_4-64decc445b0d31baba17914317087723-480-0.webp"
   },
   {
     "name": "JUICY VIVA LA JUICY NOIR 100ML EDP",
@@ -25997,7 +26141,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/revlon-charlie-red-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/vbrf40001_2_4-64decc445b0d31baba17914317087723-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/vbrf40001_2_4-64decc445b0d31baba17914317087723-480-0.webp"
   },
   {
     "name": "JUICY VIVA LA JUICY NOIR 100ML EDP",
@@ -26013,7 +26157,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/salvatore-ferragamo-signorina-eleganza-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/vbrf40001_2_4-64decc445b0d31baba17914317087723-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/vbrf40001_2_4-64decc445b0d31baba17914317087723-480-0.webp"
   },
   {
     "name": "JUSBOX FEEL N CHILL 78ML EDP 1394",
@@ -26048,150 +26192,6 @@ window.UFRA_PRODUCTS = [
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/k/s/ks004a01_2.jpg"
   },
   {
-    "name": "JUICY VIVA LA JUICY 100ML EDP",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$3,150",
-    "providerPrice": "$2,055",
-    "regularPrice": "$3,150",
-    "salePrice": "$3,150",
-    "profit": "$1,095",
-    "margin": "34.8%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/kenzo-world-75ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
-  },
-  {
-    "name": "JUICY VIVA LA JUICY 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$2,990",
-    "providerPrice": "$2,055",
-    "regularPrice": "$2,990",
-    "salePrice": "$2,990",
-    "profit": "$935",
-    "margin": "31.3%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/moschino-fresh-couture-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
-  },
-  {
-    "name": "JUICY VIVA LA JUICY 100ML EDP",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$2,990",
-    "providerPrice": "$2,055",
-    "regularPrice": "$2,990",
-    "salePrice": "$2,990",
-    "profit": "$935",
-    "margin": "31.3%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/moschino-fresh-gold-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
-  },
-  {
-    "name": "JUICY VIVA LA JUICY 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$2,990",
-    "providerPrice": "$2,055",
-    "regularPrice": "$2,990",
-    "salePrice": "$2,990",
-    "profit": "$935",
-    "margin": "31.3%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/moschino-i-love-love-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
-  },
-  {
-    "name": "JUICY VIVA LA JUICY 100ML EDP",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$2,990",
-    "providerPrice": "$2,055",
-    "regularPrice": "$2,990",
-    "salePrice": "$2,990",
-    "profit": "$935",
-    "margin": "31.3%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/paris-hilton-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
-  },
-  {
-    "name": "JUICY VIVA LA JUICY 100ML EDP",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$2,990",
-    "providerPrice": "$2,055",
-    "regularPrice": "$2,990",
-    "salePrice": "$2,990",
-    "profit": "$935",
-    "margin": "31.3%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/paris-hilton-can-can-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
-  },
-  {
-    "name": "JUICY VIVA LA JUICY 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$2,990",
-    "providerPrice": "$2,055",
-    "regularPrice": "$2,990",
-    "salePrice": "$2,990",
-    "profit": "$935",
-    "margin": "31.3%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/paris-hilton-gold-rush-100ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
-  },
-  {
-    "name": "JUICY VIVA LA JUICY 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$2,990",
-    "providerPrice": "$2,055",
-    "regularPrice": "$2,990",
-    "salePrice": "$2,990",
-    "profit": "$935",
-    "margin": "31.3%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/perry-ellis-360-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
-  },
-  {
-    "name": "JUICY VIVA LA JUICY 100ML EDP",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$2,990",
-    "providerPrice": "$2,055",
-    "regularPrice": "$2,990",
-    "salePrice": "$2,990",
-    "profit": "$935",
-    "margin": "31.3%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/perry-ellis-360-purple-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
-  },
-  {
     "name": "KATY PERRY MAD POTION 100ML EDP",
     "category": "fragancias",
     "gender": "women",
@@ -26221,7 +26221,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-fitch-authentic-moment-man-100ml-edt-16952.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/820462_2-bebcb69cf08178eff117914317426099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/820462_2-bebcb69cf08178eff117914317426099-480-0.webp"
   },
   {
     "name": "KATY PERRY MAD POTION 100ML EDP",
@@ -26237,7 +26237,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-fitch-authentic-moment-woman-100ml-edp-16962.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/820462_2-bebcb69cf08178eff117914317426099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/820462_2-bebcb69cf08178eff117914317426099-480-0.webp"
   },
   {
     "name": "KATY PERRY MAD POTION 100ML EDP",
@@ -26253,7 +26253,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-fitch-authentic-night-woman-100ml-edp-16902.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/820462_2-bebcb69cf08178eff117914317426099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/820462_2-bebcb69cf08178eff117914317426099-480-0.webp"
   },
   {
     "name": "KATY PERRY MAD POTION 100ML EDP",
@@ -26269,7 +26269,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-fitch-away-100ml-edp-16980.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/820462_2-bebcb69cf08178eff117914317426099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/820462_2-bebcb69cf08178eff117914317426099-480-0.webp"
   },
   {
     "name": "KATY PERRY MAD POTION 100ML EDP",
@@ -26285,7 +26285,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-fitch-first-instinct-blue-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/820462_2-bebcb69cf08178eff117914317426099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/820462_2-bebcb69cf08178eff117914317426099-480-0.webp"
   },
   {
     "name": "KATY PERRY MAD POTION 100ML EDP",
@@ -26301,7 +26301,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-fitch-first-instinct-blue-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/820462_2-bebcb69cf08178eff117914317426099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/820462_2-bebcb69cf08178eff117914317426099-480-0.webp"
   },
   {
     "name": "KATY PERRY MAD POTION 100ML EDP",
@@ -26317,7 +26317,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-fitch-first-instinct-100ml-edp-16315.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/820462_2-bebcb69cf08178eff117914317426099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/820462_2-bebcb69cf08178eff117914317426099-480-0.webp"
   },
   {
     "name": "KATY PERRY MAD POTION 100ML EDP",
@@ -26333,7 +26333,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-crema-correctora-moisture-surge-cc-cream-hydrating-colour-corrector-spf-30-light-medium-40ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/820462_2-bebcb69cf08178eff117914317426099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/820462_2-bebcb69cf08178eff117914317426099-480-0.webp"
   },
   {
     "name": "KATY PERRY MAD POTION 100ML EDP",
@@ -26349,7 +26349,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/juicy-viva-la-juicy-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/820462_2-bebcb69cf08178eff117914317426099-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/820462_2-bebcb69cf08178eff117914317426099-480-0.webp"
   },
   {
     "name": "KATY PERRY PURR 100ML EDP",
@@ -26358,14 +26358,14 @@ window.UFRA_PRODUCTS = [
     "shape": "bottle",
     "category": "fragancias",
     "gender": "unisex",
-    "price": "$1,460",
-    "providerPrice": "$875",
+    "price": "$1,870",
+    "providerPrice": "$1,120",
     "regularPrice": "$2,750",
-    "salePrice": "$1,460",
-    "profit": "$585",
+    "salePrice": "$1,870",
+    "profit": "$750",
     "margin": "40.1%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/121580_2-6e90c223bb7dba1e9e17914317098647-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/121580_2-6e90c223bb7dba1e9e17914317098647-480-0.webp"
   },
   {
     "name": "KATY PERRY PURR 100ML EDP",
@@ -26403,33 +26403,33 @@ window.UFRA_PRODUCTS = [
     "name": "KATY PERRY PURR 100ML EDP",
     "category": "fragancias",
     "gender": "men",
-    "price": "$1,460",
-    "providerPrice": "$875",
+    "price": "$1,870",
+    "providerPrice": "$1,120",
     "regularPrice": "$4,470",
-    "salePrice": "$1,460",
-    "profit": "$585",
+    "salePrice": "$1,870",
+    "profit": "$750",
     "margin": "40.1%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/victoria-s-secret-bare-vanilla-250ml-body-mist-30664439.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/121580_2-6e90c223bb7dba1e9e17914317098647-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/121580_2-6e90c223bb7dba1e9e17914317098647-480-0.webp"
   },
   {
     "name": "KATY PERRY PURR 100ML EDP",
     "category": "fragancias",
     "gender": "men",
-    "price": "$1,460",
-    "providerPrice": "$875",
+    "price": "$1,870",
+    "providerPrice": "$1,120",
     "regularPrice": "$4,470",
-    "salePrice": "$1,460",
-    "profit": "$585",
+    "salePrice": "$1,870",
+    "profit": "$750",
     "margin": "40.1%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/victoria-s-secret-romantic-250ml-body-mist-30666313.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/121580_2-6e90c223bb7dba1e9e17914317098647-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/121580_2-6e90c223bb7dba1e9e17914317098647-480-0.webp"
   },
   {
     "name": "KATY PERRY'S MAD LOVE 100ML EDP",
@@ -26446,22 +26446,6 @@ window.UFRA_PRODUCTS = [
     "shape": "bottle",
     "url": "https://ufra.com.mx/katy-perrys-mad-love-100ml-edp.html",
     "image": "https://ufra.com.mx/media/catalog/product/cache/10e56701521ad9e46e7cdb93701735bd/2/5/25167_1_4.jpg"
-  },
-  {
-    "name": "JUICY VIVA LA JUICY 100ML EDP",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$3,150",
-    "providerPrice": "$2,055",
-    "regularPrice": "$3,150",
-    "salePrice": "$3,150",
-    "profit": "$1,095",
-    "margin": "34.8%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/katy-perry-mad-potion-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/jy2f00003_2-4487aa386216bd13e817914317024332-480-0.webp"
   },
   {
     "name": "KENZO FLOWER 100ML EDP",
@@ -26493,7 +26477,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$200",
     "margin": "6.3%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/85180000_6-a2e2eac59cb14aa7dc17914317615119-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/85180000_6-a2e2eac59cb14aa7dc17914317615119-480-0.webp"
   },
   {
     "name": "KENZO FLOWER 100ML EDT",
@@ -26541,7 +26525,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/kenzo-homme-110ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/k010372_2-73cefcce9144f159b817914580759016-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/k010372_2-73cefcce9144f159b817914580759016-480-0.webp"
   },
   {
     "name": "KENZO FLOWER L'ABSOLUE 100ML EDP",
@@ -26557,7 +26541,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/orientica-fleur-90ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/k010372_2-73cefcce9144f159b817914580759016-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/k010372_2-73cefcce9144f159b817914580759016-480-0.webp"
   },
   {
     "name": "KENZO FLOWER L'ABSOLUE 100ML EDP",
@@ -26717,7 +26701,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/calvin-klein-eternity-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/k77183400_2_2-c81f88bfa089bf028a17914273257161-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/k77183400_2_2-c81f88bfa089bf028a17914273257161-480-0.webp"
   },
   {
     "name": "KENZO PARFUM D'ETE 75ML EDP",
@@ -26733,7 +26717,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/calvin-klein-eternity-air-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/k77183400_2_2-c81f88bfa089bf028a17914273257161-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/k77183400_2_2-c81f88bfa089bf028a17914273257161-480-0.webp"
   },
   {
     "name": "KENZO PARFUM D'ETE 75ML EDP",
@@ -26749,7 +26733,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/calvin-klein-euphoria-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/k77183400_2_2-c81f88bfa089bf028a17914273257161-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/k77183400_2_2-c81f88bfa089bf028a17914273257161-480-0.webp"
   },
   {
     "name": "KENZO PARFUM D'ETE 75ML EDP",
@@ -26765,7 +26749,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/calvin-klein-obsession-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/k77183400_2_2-c81f88bfa089bf028a17914273257161-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/k77183400_2_2-c81f88bfa089bf028a17914273257161-480-0.webp"
   },
   {
     "name": "KENZO PARFUM D'ETE 75ML EDP",
@@ -26781,7 +26765,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/calvin-klein-one-shock-100ml-edt-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/k77183400_2_2-c81f88bfa089bf028a17914273257161-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/k77183400_2_2-c81f88bfa089bf028a17914273257161-480-0.webp"
   },
   {
     "name": "KENZO PARFUM D'ETE 75ML EDP",
@@ -26797,7 +26781,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carlo-corinto-black-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/k77183400_2_2-c81f88bfa089bf028a17914273257161-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/k77183400_2_2-c81f88bfa089bf028a17914273257161-480-0.webp"
   },
   {
     "name": "KENZO PARFUM D'ETE 75ML EDP",
@@ -26813,7 +26797,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carolina-herrera-212-vip-80ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/k77183400_2_2-c81f88bfa089bf028a17914273257161-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/k77183400_2_2-c81f88bfa089bf028a17914273257161-480-0.webp"
   },
   {
     "name": "KENZO PARFUM D'ETE 75ML EDP",
@@ -26829,7 +26813,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carolina-herrera-good-girl-80ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/k77183400_2_2-c81f88bfa089bf028a17914273257161-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/k77183400_2_2-c81f88bfa089bf028a17914273257161-480-0.webp"
   },
   {
     "name": "KENZO PARFUM D'ETE 75ML EDP",
@@ -26845,7 +26829,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/davidoff-cool-water-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/k77183400_2_2-c81f88bfa089bf028a17914273257161-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/k77183400_2_2-c81f88bfa089bf028a17914273257161-480-0.webp"
   },
   {
     "name": "KENZO PARFUM D'ETE 75ML EDP",
@@ -26909,7 +26893,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-1981-indigo-men-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ls-000002_6_1-ea3be463e7168e617217914318008519-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ls-000002_6_1-ea3be463e7168e617217914318008519-480-0.webp"
   },
   {
     "name": "LACOSTE BLANC 175ML EDT",
@@ -26925,7 +26909,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-1981-men-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ls-000002_6_1-ea3be463e7168e617217914318008519-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ls-000002_6_1-ea3be463e7168e617217914318008519-480-0.webp"
   },
   {
     "name": "LACOSTE BLANC 175ML EDT",
@@ -26941,7 +26925,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/jean-paul-gaultier-jean-paul-le-male-ultra-125ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ls-000002_6_1-ea3be463e7168e617217914318008519-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ls-000002_6_1-ea3be463e7168e617217914318008519-480-0.webp"
   },
   {
     "name": "LACOSTE BLANC 175ML EDT",
@@ -26957,7 +26941,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/jo-milano-game-of-spades-king-100ml-edp-jm24860.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ls-000002_6_1-ea3be463e7168e617217914318008519-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ls-000002_6_1-ea3be463e7168e617217914318008519-480-0.webp"
   },
   {
     "name": "LACOSTE BLANC 175ML EDT",
@@ -26973,7 +26957,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/montblanc-75ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ls-000002_6_1-ea3be463e7168e617217914318008519-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ls-000002_6_1-ea3be463e7168e617217914318008519-480-0.webp"
   },
   {
     "name": "LACOSTE BLANC 175ML EDT",
@@ -26989,7 +26973,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/montblanc-legend-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ls-000002_6_1-ea3be463e7168e617217914318008519-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ls-000002_6_1-ea3be463e7168e617217914318008519-480-0.webp"
   },
   {
     "name": "LACOSTE BLANC 175ML EDT",
@@ -27005,7 +26989,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/nautica-blue-sail-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ls-000002_6_1-ea3be463e7168e617217914318008519-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ls-000002_6_1-ea3be463e7168e617217914318008519-480-0.webp"
   },
   {
     "name": "LACOSTE BLANC 175ML EDT",
@@ -27021,7 +27005,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/nautica-voyage-n-83-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ls-000002_6_1-ea3be463e7168e617217914318008519-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ls-000002_6_1-ea3be463e7168e617217914318008519-480-0.webp"
   },
   {
     "name": "LACOSTE BLANC 175ML EDT",
@@ -27037,7 +27021,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/perry-ellis-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ls-000002_6_1-ea3be463e7168e617217914318008519-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ls-000002_6_1-ea3be463e7168e617217914318008519-480-0.webp"
   },
   {
     "name": "LACOSTE BLANC 175ML EDT",
@@ -27053,18 +27037,18 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-polo-blue-125ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ls-000002_6_1-ea3be463e7168e617217914318008519-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ls-000002_6_1-ea3be463e7168e617217914318008519-480-0.webp"
   },
   {
     "name": "LACOSTE BLANC 175ML EDT",
     "category": "fragancias",
     "gender": "men",
-    "price": "$3,190",
+    "price": "$2,150",
     "providerPrice": "$3,190",
-    "regularPrice": "$3,190",
-    "salePrice": "$3,190",
-    "profit": "$0",
-    "margin": "0.0%",
+    "regularPrice": "$2,150",
+    "salePrice": "$2,150",
+    "profit": "$-1,040",
+    "margin": "-48.4%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
@@ -27117,7 +27101,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lacoste-blanc-pure-175ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80948321_2-b526b30292c325744b17914318221279-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80948321_2-b526b30292c325744b17914318221279-480-0.webp"
   },
   {
     "name": "LACOSTE ESSENTIAL 125ML EDT",
@@ -27149,7 +27133,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,060",
     "margin": "34.8%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80948321_2-b526b30292c325744b17914318221279-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80948321_2-b526b30292c325744b17914318221279-480-0.webp"
   },
   {
     "name": "LACOSTE ESSENTIAL 125ML EDT",
@@ -27158,12 +27142,12 @@ window.UFRA_PRODUCTS = [
     "shape": "bottle",
     "category": "fragancias",
     "gender": "unisex",
-    "price": "$3,050",
+    "price": "$2,890",
     "providerPrice": "$1,990",
-    "regularPrice": "$3,050",
-    "salePrice": "$3,050",
-    "profit": "$1,060",
-    "margin": "34.8%",
+    "regularPrice": "$2,890",
+    "salePrice": "$2,890",
+    "profit": "$900",
+    "margin": "31.1%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80948321_2-b526b30292c325744b17914318221279-480-0.webp"
   },
@@ -27181,7 +27165,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,200",
     "margin": "37.6%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/80948321_2-b526b30292c325744b17914318221279-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80948321_2-b526b30292c325744b17914318221279-480-0.webp"
   },
   {
     "name": "LACOSTE FEMME 90ML EDP",
@@ -27917,7 +27901,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$500",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/74553_2-9bfd4ed885aed4cfd617914550786732-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/74553_2-9bfd4ed885aed4cfd617914550786732-480-0.webp"
   },
   {
     "name": "LATTAFA QAED AL FURSAN 90ML EDP",
@@ -27933,7 +27917,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lattafa-fakhar-100ml-edp-set-34910.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/74553_2-9bfd4ed885aed4cfd617914550786732-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/74553_2-9bfd4ed885aed4cfd617914550786732-480-0.webp"
   },
   {
     "name": "LATTAFA QAED AL FURSAN 90ML EDP",
@@ -27949,7 +27933,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lattafa-peace-love-100ml-edp-60592.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/74553_2-9bfd4ed885aed4cfd617914550786732-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/74553_2-9bfd4ed885aed4cfd617914550786732-480-0.webp"
   },
   {
     "name": "LATTAFA QAED AL FURSAN 90ML EDP",
@@ -27965,7 +27949,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lattafa-pride-ajwaa-90ml-edp-59217.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/74553_2-9bfd4ed885aed4cfd617914550786732-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/74553_2-9bfd4ed885aed4cfd617914550786732-480-0.webp"
   },
   {
     "name": "LATTAFA QAED AL FURSAN 90ML EDP",
@@ -27981,7 +27965,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lattafa-pride-eternal-oud-100ml-edp-73811.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/74553_2-9bfd4ed885aed4cfd617914550786732-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/74553_2-9bfd4ed885aed4cfd617914550786732-480-0.webp"
   },
   {
     "name": "LATTAFA QAED AL FURSAN 90ML EDP",
@@ -28256,6 +28240,22 @@ window.UFRA_PRODUCTS = [
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/m/a/macsrmx03_1.jpg"
   },
   {
+    "name": "CLARINS MASCARA DE PESTAÑAS MASCARA SUPRA VOLUME - INTENSE BLACK",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$759",
+    "providerPrice": "$670",
+    "regularPrice": "$759",
+    "salePrice": "$759",
+    "profit": "$89",
+    "margin": "11.7%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/mac-hidratante-prep-prime-skin-refined-zone-treatment-soin.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80051985_2-fd8cd2dbc82b6db95817914548373522-480-0.webp"
+  },
+  {
     "name": "MAC DELINEADOR DE OJOS BRUSHSTROKE LIQUID EYELINER",
     "category": "belleza",
     "gender": "women",
@@ -28285,7 +28285,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-mascara-de-pestanas-sumptuous-extreme-waterproof-lash.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsgfj02_2-e1123a87d0b614294e17914538358390-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsgfj02_2-e1123a87d0b614294e17914538358390-480-0.webp"
   },
   {
     "name": "MAC DELINEADOR DE OJOS BRUSHSTROKE LIQUID EYELINER",
@@ -28301,7 +28301,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-gel-para-cejas-brow-gel-brunette.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsgfj02_2-e1123a87d0b614294e17914538358390-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsgfj02_2-e1123a87d0b614294e17914538358390-480-0.webp"
   },
   {
     "name": "MAC DELINEADOR DE OJOS BRUSHSTROKE LIQUID EYELINER",
@@ -28317,7 +28317,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-gel-para-cejas-brow-gel-spiked.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsgfj02_2-e1123a87d0b614294e17914538358390-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsgfj02_2-e1123a87d0b614294e17914538358390-480-0.webp"
   },
   {
     "name": "MAC DELINEADOR DE OJOS BRUSHSTROKE LIQUID EYELINER",
@@ -28333,7 +28333,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-gel-para-cejas-brow-gel-stud.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsgfj02_2-e1123a87d0b614294e17914538358390-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsgfj02_2-e1123a87d0b614294e17914538358390-480-0.webp"
   },
   {
     "name": "MAC DELINEADOR DE OJOS BRUSHSTROKE LIQUID EYELINER",
@@ -28365,7 +28365,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-paleta-studio-fix-conceal-and-correct-palette-medium-6-gm-multicolor.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsgfj02_2-e1123a87d0b614294e17914538358390-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsgfj02_2-e1123a87d0b614294e17914538358390-480-0.webp"
   },
   {
     "name": "MAC DELINEADOR DE OJOS BRUSHSTROKE LIQUID EYELINER",
@@ -28381,7 +28381,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-rubor-powder-blush-burnt-pepper.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsgfj02_2-e1123a87d0b614294e17914538358390-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsgfj02_2-e1123a87d0b614294e17914538358390-480-0.webp"
   },
   {
     "name": "MAC ESTILIZADOR LAPIZ DE CEJA BROW PENCIL BRUNETTE",
@@ -28413,7 +28413,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-delineador-de-ojos-brushstroke-liquid-eyeliner.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macshph05_2-10a798fb34704ce8c117914538382449-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macshph05_2-10a798fb34704ce8c117914538382449-480-0.webp"
   },
   {
     "name": "MAC GEL PARA CEJAS CON COLOR BROW",
@@ -28429,7 +28429,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-gel-para-cejas-con-color-brow-strut.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macshph02_2-16100034f37b9ef69817914515349659-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macshph02_2-16100034f37b9ef69817914515349659-480-0.webp"
   },
   {
     "name": "MAC GEL PARA CEJAS CON COLOR BROW STRUT",
@@ -28445,7 +28445,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-base-corrector-beyond-perfecting-ivory.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macshph08_2-3d5280f71298dd443617914515136418-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macshph08_2-3d5280f71298dd443617914515136418-480-0.webp"
   },
   {
     "name": "MAC GEL PARA CEJAS CON COLOR BROW STRUT",
@@ -28477,7 +28477,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-lapiz-de-ceja-estee-lauder-the-brow-multitasker-3-in-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macshph08_2-3d5280f71298dd443617914515136418-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macshph08_2-3d5280f71298dd443617914515136418-480-0.webp"
   },
   {
     "name": "MAC GEL PARA CEJAS CON COLOR BROW STRUT",
@@ -28493,7 +28493,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-mascara-de-pestanas-estee-lauder-sumptuous-extreme.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macshph08_2-3d5280f71298dd443617914515136418-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macshph08_2-3d5280f71298dd443617914515136418-480-0.webp"
   },
   {
     "name": "MAC GEL PARA CEJAS CON COLOR BROW STRUT",
@@ -28509,7 +28509,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-mascara-de-pestanas-estee-lauder-sumptuous-rebel.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macshph08_2-3d5280f71298dd443617914515136418-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macshph08_2-3d5280f71298dd443617914515136418-480-0.webp"
   },
   {
     "name": "MAC GEL PARA CEJAS CON COLOR BROW STRUT",
@@ -28525,7 +28525,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-gel-para-cejas-brow-gel-lingering.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macshph08_2-3d5280f71298dd443617914515136418-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macshph08_2-3d5280f71298dd443617914515136418-480-0.webp"
   },
   {
     "name": "MAC GEL PARA CEJAS CON COLOR BROW STRUT",
@@ -28541,7 +28541,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-gel-para-cejas-con-color-brow.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macshph08_2-3d5280f71298dd443617914515136418-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macshph08_2-3d5280f71298dd443617914515136418-480-0.webp"
   },
   {
     "name": "MAC GEL PARA CEJAS CON COLOR BROW STRUT",
@@ -28557,7 +28557,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-mascara-de-pestanas-magic-extension.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macshph08_2-3d5280f71298dd443617914515136418-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macshph08_2-3d5280f71298dd443617914515136418-480-0.webp"
   },
   {
     "name": "MAC GEL PARA CEJAS CON COLOR BROW STRUT",
@@ -28573,23 +28573,23 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-sombra-de-ojos-dazzle-shadow.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macshph08_2-3d5280f71298dd443617914515136418-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macshph08_2-3d5280f71298dd443617914515136418-480-0.webp"
   },
   {
     "name": "MAC GEL PARA CEJAS CON COLOR BROW STRUT",
     "category": "belleza",
     "gender": "women",
-    "price": "$539",
+    "price": "$669",
     "providerPrice": "$669",
-    "regularPrice": "$539",
-    "salePrice": "$539",
-    "profit": "$-130",
-    "margin": "-24.1%",
+    "regularPrice": "$669",
+    "salePrice": "$669",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-sombra-de-ojos-dazzleshadow-eyeshadow-slow.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macshph08_2-3d5280f71298dd443617914515136418-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macshph08_2-3d5280f71298dd443617914515136418-480-0.webp"
   },
   {
     "name": "MAC HIDRATANTE PREP + PRIME FIX + MATTE",
@@ -28608,132 +28608,68 @@ window.UFRA_PRODUCTS = [
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/m/a/macs6kn01_2.jpg"
   },
   {
+    "name": "CLARINS MASCARA DE PESTAÑAS MASCARA SUPRA VOLUME - INTENSE BLACK",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$1,100",
+    "providerPrice": "$670",
+    "regularPrice": "$1,100",
+    "salePrice": "$1,100",
+    "profit": "$430",
+    "margin": "39.1%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/clarins-base-de-maquillaje-skin-illusion-spf-15-108-3-organza.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80051985_2-fd8cd2dbc82b6db95817914548373522-480-0.webp"
+  },
+  {
+    "name": "CLARINS MASCARA DE PESTAÑAS MASCARA SUPRA VOLUME - INTENSE BLACK",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$759",
+    "providerPrice": "$670",
+    "regularPrice": "$759",
+    "salePrice": "$759",
+    "profit": "$89",
+    "margin": "11.7%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/mac-brillo-labial-lipglass-ruby-woo.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80051985_2-fd8cd2dbc82b6db95817914548373522-480-0.webp"
+  },
+  {
+    "name": "CLARINS MASCARA DE PESTAÑAS MASCARA SUPRA VOLUME - INTENSE BLACK",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$759",
+    "providerPrice": "$670",
+    "regularPrice": "$759",
+    "salePrice": "$759",
+    "profit": "$89",
+    "margin": "11.7%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/mac-labial-liquido-lipglass.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/80051985_2-fd8cd2dbc82b6db95817914548373522-480-0.webp"
+  },
+  {
     "name": "MAC HIDRATANTE PREP + PRIME SKIN REFINED ZONE TREATMENT SOIN",
     "category": "belleza",
     "gender": "women",
-    "price": "$670",
+    "price": "$759",
     "providerPrice": "$759",
-    "regularPrice": "$670",
-    "salePrice": "$670",
-    "profit": "$-89",
-    "margin": "-13.3%",
+    "regularPrice": "$759",
+    "salePrice": "$759",
+    "profit": "$0",
+    "margin": "0.0%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-mascara-de-pestanas-mascara-supra-volume-intense-black.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macm7la01_1-108993b9ee978afdfa17914548749013-480-0.webp"
-  },
-  {
-    "name": "MAC LABIAL LIQUIDO POWDER KISS LIQUID LIPCOLOUR  - DATE- MAKER 5ML",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$790",
-    "providerPrice": "$579",
-    "regularPrice": "$790",
-    "salePrice": "$790",
-    "profit": "$211",
-    "margin": "26.7%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-labial-joli-rouge-satin-lipstick-769-burgundy-lily-3-5g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsjc214_2-a3a1d3b2ff28298d7717914592934185-480-0.webp"
-  },
-  {
-    "name": "MAC LABIAL LIQUIDO POWDER KISS LIQUID LIPCOLOUR  - DATE- MAKER 5ML",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$790",
-    "providerPrice": "$579",
-    "regularPrice": "$790",
-    "salePrice": "$790",
-    "profit": "$211",
-    "margin": "26.7%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-labial-liquido-lip-comfort-oil-03-cherry-7ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsjc214_2-a3a1d3b2ff28298d7717914592934185-480-0.webp"
-  },
-  {
-    "name": "MAC LABIAL LIQUIDO POWDER KISS LIQUID LIPCOLOUR  - DATE- MAKER 5ML",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$790",
-    "providerPrice": "$579",
-    "regularPrice": "$790",
-    "salePrice": "$790",
-    "profit": "$211",
-    "margin": "26.7%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-labial-liquido-lip-comfort-oil-04-pitaya-7ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsjc214_2-a3a1d3b2ff28298d7717914592934185-480-0.webp"
-  },
-  {
-    "name": "MAC LABIAL LIQUIDO POWDER KISS LIQUID LIPCOLOUR  - DATE- MAKER 5ML",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$790",
-    "providerPrice": "$579",
-    "regularPrice": "$790",
-    "salePrice": "$790",
-    "profit": "$211",
-    "margin": "26.7%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-labial-liquido-lip-comfort-oil-08-strawberry-7ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsjc214_2-a3a1d3b2ff28298d7717914592934185-480-0.webp"
-  },
-  {
-    "name": "MAC LABIAL LIQUIDO POWDER KISS LIQUID LIPCOLOUR  - DATE- MAKER 5ML",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$790",
-    "providerPrice": "$579",
-    "regularPrice": "$790",
-    "salePrice": "$790",
-    "profit": "$211",
-    "margin": "26.7%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-labial-liquido-lip-comfort-oil-09-chocolate-7ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsjc214_2-a3a1d3b2ff28298d7717914592934185-480-0.webp"
-  },
-  {
-    "name": "MAC LABIAL LIQUIDO POWDER KISS LIQUID LIPCOLOUR  - DATE- MAKER 5ML",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$790",
-    "providerPrice": "$579",
-    "regularPrice": "$790",
-    "salePrice": "$790",
-    "profit": "$211",
-    "margin": "26.7%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-labial-liquido-lip-comfort-oil-10-plum-7ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsjc214_2-a3a1d3b2ff28298d7717914592934185-480-0.webp"
-  },
-  {
-    "name": "MAC LABIAL LIQUIDO POWDER KISS LIQUID LIPCOLOUR  - DATE- MAKER 5ML",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$790",
-    "providerPrice": "$579",
-    "regularPrice": "$790",
-    "salePrice": "$790",
-    "profit": "$211",
-    "margin": "26.7%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/clarins-labial-liquido-lip-comfort-oil-16-fuchsia-7ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsjc214_2-a3a1d3b2ff28298d7717914592934185-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macm7la01_1-108993b9ee978afdfa17914548749013-480-0.webp"
   },
   {
     "name": "MAC LABIAL LIQUIDO LIPGLASS - NYMPHETTE 3.1ML",
@@ -28812,6 +28748,118 @@ window.UFRA_PRODUCTS = [
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "compact",
+    "url": "https://ufra.com.mx/clarins-labial-joli-rouge-satin-lipstick-769-burgundy-lily-3-5g.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsjc214_2-a3a1d3b2ff28298d7717914592934185-480-0.webp"
+  },
+  {
+    "name": "MAC LABIAL LIQUIDO POWDER KISS LIQUID LIPCOLOUR  - DATE- MAKER 5ML",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$790",
+    "providerPrice": "$579",
+    "regularPrice": "$790",
+    "salePrice": "$790",
+    "profit": "$211",
+    "margin": "26.7%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/clarins-labial-liquido-lip-comfort-oil-03-cherry-7ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsjc214_2-a3a1d3b2ff28298d7717914592934185-480-0.webp"
+  },
+  {
+    "name": "MAC LABIAL LIQUIDO POWDER KISS LIQUID LIPCOLOUR  - DATE- MAKER 5ML",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$790",
+    "providerPrice": "$579",
+    "regularPrice": "$790",
+    "salePrice": "$790",
+    "profit": "$211",
+    "margin": "26.7%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/clarins-labial-liquido-lip-comfort-oil-04-pitaya-7ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsjc214_2-a3a1d3b2ff28298d7717914592934185-480-0.webp"
+  },
+  {
+    "name": "MAC LABIAL LIQUIDO POWDER KISS LIQUID LIPCOLOUR  - DATE- MAKER 5ML",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$790",
+    "providerPrice": "$579",
+    "regularPrice": "$790",
+    "salePrice": "$790",
+    "profit": "$211",
+    "margin": "26.7%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/clarins-labial-liquido-lip-comfort-oil-08-strawberry-7ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsjc214_2-a3a1d3b2ff28298d7717914592934185-480-0.webp"
+  },
+  {
+    "name": "MAC LABIAL LIQUIDO POWDER KISS LIQUID LIPCOLOUR  - DATE- MAKER 5ML",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$790",
+    "providerPrice": "$579",
+    "regularPrice": "$790",
+    "salePrice": "$790",
+    "profit": "$211",
+    "margin": "26.7%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/clarins-labial-liquido-lip-comfort-oil-09-chocolate-7ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsjc214_2-a3a1d3b2ff28298d7717914592934185-480-0.webp"
+  },
+  {
+    "name": "MAC LABIAL LIQUIDO POWDER KISS LIQUID LIPCOLOUR  - DATE- MAKER 5ML",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$790",
+    "providerPrice": "$579",
+    "regularPrice": "$790",
+    "salePrice": "$790",
+    "profit": "$211",
+    "margin": "26.7%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/clarins-labial-liquido-lip-comfort-oil-10-plum-7ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsjc214_2-a3a1d3b2ff28298d7717914592934185-480-0.webp"
+  },
+  {
+    "name": "MAC LABIAL LIQUIDO POWDER KISS LIQUID LIPCOLOUR  - DATE- MAKER 5ML",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$790",
+    "providerPrice": "$579",
+    "regularPrice": "$790",
+    "salePrice": "$790",
+    "profit": "$211",
+    "margin": "26.7%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/clarins-labial-liquido-lip-comfort-oil-16-fuchsia-7ml.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsjc214_2-a3a1d3b2ff28298d7717914592934185-480-0.webp"
+  },
+  {
+    "name": "MAC LABIAL LIQUIDO POWDER KISS LIQUID LIPCOLOUR  - DATE- MAKER 5ML",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$790",
+    "providerPrice": "$579",
+    "regularPrice": "$790",
+    "salePrice": "$790",
+    "profit": "$211",
+    "margin": "26.7%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
     "url": "https://ufra.com.mx/mac-labial-liquido-lipglass-nymphette-3-1ml.html",
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsjc214_2-a3a1d3b2ff28298d7717914592934185-480-0.webp"
   },
@@ -28845,7 +28893,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-delineador-para-ojos-eye-kohl-feline-1-45g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macmy3n01_2-b481a196610fe7148617914557777337-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macmy3n01_2-b481a196610fe7148617914557777337-480-0.webp"
   },
   {
     "name": "MAC LABIAL LIQUIDO RETRO MATTE LIQUID LIPCOLOUR- FASHION LEGACY 5ML",
@@ -28877,7 +28925,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-mascara-para-pestanas-up-for-everything-lash-mascara-8-5g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macmy3n01_2-b481a196610fe7148617914557777337-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macmy3n01_2-b481a196610fe7148617914557777337-480-0.webp"
   },
   {
     "name": "MAC LABIAL LIQUIDO RETRO MATTE LIQUID LIPCOLOUR- FASHION LEGACY 5ML",
@@ -28893,7 +28941,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-rubor-extra-dimension-blush-sweets-for-my-sweet-4g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macmy3n01_2-b481a196610fe7148617914557777337-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macmy3n01_2-b481a196610fe7148617914557777337-480-0.webp"
   },
   {
     "name": "MAC LABIAL LIQUIDO RETRO MATTE LIQUID LIPCOLOUR- FASHION LEGACY 5ML",
@@ -29005,7 +29053,87 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-rubor-powder-blush-pink-swoon.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macm38091_2-9854718388f0d8c16d17914537196707-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macm38091_2-9854718388f0d8c16d17914537196707-480-0.webp"
+  },
+  {
+    "name": "MAC RUBOR POWDER BLUSH - PINK SWOON",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$699",
+    "providerPrice": "$699",
+    "regularPrice": "$699",
+    "salePrice": "$699",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/mac-delineador-de-ojos-liquido-eye-liner.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macm2206r_2-7082172fe040db8c0a17914537114963-480-0.webp"
+  },
+  {
+    "name": "MAC RUBOR POWDER BLUSH - PINK SWOON",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$699",
+    "providerPrice": "$699",
+    "regularPrice": "$699",
+    "salePrice": "$699",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/mac-rubor-sheertone-blush-peaches.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macm2206r_2-7082172fe040db8c0a17914537114963-480-0.webp"
+  },
+  {
+    "name": "MAC RUBOR POWDER BLUSH - PINK SWOON",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$699",
+    "providerPrice": "$699",
+    "regularPrice": "$699",
+    "salePrice": "$699",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/mac-sombra-de-ojos-extra-dimension-eye-shadow.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macm2206r_2-7082172fe040db8c0a17914537114963-480-0.webp"
+  },
+  {
+    "name": "MAC RUBOR POWDER BLUSH - PINK SWOON",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$699",
+    "providerPrice": "$699",
+    "regularPrice": "$699",
+    "salePrice": "$699",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/mac-sombra-de-ojos-extra-dimension-eye-shadow-smoky-mauve.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macm2206r_2-7082172fe040db8c0a17914537114963-480-0.webp"
+  },
+  {
+    "name": "MAC RUBOR POWDER BLUSH - PINK SWOON",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$699",
+    "providerPrice": "$699",
+    "regularPrice": "$699",
+    "salePrice": "$699",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/mac-sombra-de-ojos-extra-dimension-eye-shadow-sweet-heat.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macm2206r_2-7082172fe040db8c0a17914537114963-480-0.webp"
   },
   {
     "name": "MAC LOCIÓN DESMAQUILLANTE PARA PARPADOS Y LABIOS",
@@ -29021,7 +29149,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-locion-tonica-perfectly-clean-multi-action-toning-lotion-refiner.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macm6gt01_1-86faa1a1dbd9ffb05e17914502683650-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macm6gt01_1-86faa1a1dbd9ffb05e17914502683650-480-0.webp"
   },
   {
     "name": "MAC MASCARA IN EXTREME DIMENSION 3D BLACK LASH MASCARA",
@@ -29053,7 +29181,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-base-liquida-studio-fix-fluid-spf15-24hr-matte-foundation-oil-control-nc18-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macmn65010_3-5d77da89892aeb312917914363583924-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macmn65010_3-5d77da89892aeb312917914363583924-480-0.webp"
   },
   {
     "name": "MAC MASCARA IN EXTREME DIMENSION 3D BLACK LASH MASCARA",
@@ -29085,7 +29213,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-base-liquida-studio-fix-fluid-spf15-24hr-matte-foundation-oil-control-nc35-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macmn65010_3-5d77da89892aeb312917914363583924-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macmn65010_3-5d77da89892aeb312917914363583924-480-0.webp"
   },
   {
     "name": "MAC MASCARA IN EXTREME DIMENSION 3D BLACK LASH MASCARA",
@@ -29101,7 +29229,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-base-liquida-studio-fix-fluid-spf15-24hr-matte-foundation-oil-control-nc37-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macmn65010_3-5d77da89892aeb312917914363583924-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macmn65010_3-5d77da89892aeb312917914363583924-480-0.webp"
   },
   {
     "name": "MAC MASCARA IN EXTREME DIMENSION 3D BLACK LASH MASCARA",
@@ -29117,7 +29245,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-base-liquida-studio-fix-fluid-spf15-24hr-matte-foundation-oil-control-nc40-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macmn65010_3-5d77da89892aeb312917914363583924-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macmn65010_3-5d77da89892aeb312917914363583924-480-0.webp"
   },
   {
     "name": "MAC RIZADOR DE PESTAÑAS FULL LASH CURLER - 1PZA",
@@ -29133,7 +29261,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-rubor-sheertone-blush-pinch-me-6g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macmml601_1-9a9640709bb6702e7a17914569669657-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macmml601_1-9a9640709bb6702e7a17914569669657-480-0.webp"
   },
   {
     "name": "MAC RUBOR EXTRA DIMENSION BLUSH - SWEETS FOR MY SWEET 4G",
@@ -29149,39 +29277,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-labial-liquido-retro-matte-liquid-lipcolour-fashion-legacy-5ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macs61112_3-d07c2b279b08dcb61017914557878922-480-0.webp"
-  },
-  {
-    "name": "MAC LIP PENCIL RUBY WOO",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$699",
-    "providerPrice": "$459",
-    "regularPrice": "$699",
-    "salePrice": "$699",
-    "profit": "$240",
-    "margin": "34.3%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/mac-delineador-de-ojos-liquido-eye-liner.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macm38091_2-9854718388f0d8c16d17914537196707-480-0.webp"
-  },
-  {
-    "name": "MAC RUBOR SHEERTONE BLUSH PEACHES",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$699",
-    "providerPrice": "$699",
-    "regularPrice": "$699",
-    "salePrice": "$699",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/mac-lip-pencil-ruby-woo.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macm39h03_2-8bee06a552c083417517914537243061-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macs61112_3-d07c2b279b08dcb61017914557878922-480-0.webp"
   },
   {
     "name": "MAC RUBOR POWDER BLUSH - PINK SWOON",
@@ -29200,70 +29296,6 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macm2206r_3-b088d4e7fded20594317914537091898-480-0.webp"
   },
   {
-    "name": "MAC LIP PENCIL RUBY WOO",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$699",
-    "providerPrice": "$459",
-    "regularPrice": "$699",
-    "salePrice": "$699",
-    "profit": "$240",
-    "margin": "34.3%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/mac-rubor-sheertone-blush-peaches.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macm38091_2-9854718388f0d8c16d17914537196707-480-0.webp"
-  },
-  {
-    "name": "MAC LIP PENCIL RUBY WOO",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$699",
-    "providerPrice": "$459",
-    "regularPrice": "$699",
-    "salePrice": "$699",
-    "profit": "$240",
-    "margin": "34.3%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/mac-sombra-de-ojos-extra-dimension-eye-shadow.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macm38091_2-9854718388f0d8c16d17914537196707-480-0.webp"
-  },
-  {
-    "name": "MAC LIP PENCIL RUBY WOO",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$699",
-    "providerPrice": "$459",
-    "regularPrice": "$699",
-    "salePrice": "$699",
-    "profit": "$240",
-    "margin": "34.3%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/mac-sombra-de-ojos-extra-dimension-eye-shadow-smoky-mauve.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macm38091_2-9854718388f0d8c16d17914537196707-480-0.webp"
-  },
-  {
-    "name": "MAC LIP PENCIL RUBY WOO",
-    "category": "belleza",
-    "gender": "women",
-    "price": "$699",
-    "providerPrice": "$459",
-    "regularPrice": "$699",
-    "salePrice": "$699",
-    "profit": "$240",
-    "margin": "34.3%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "compact",
-    "url": "https://ufra.com.mx/mac-sombra-de-ojos-extra-dimension-eye-shadow-sweet-heat.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macm38091_2-9854718388f0d8c16d17914537196707-480-0.webp"
-  },
-  {
     "name": "MAC RUBOR SHEERTONE BLUSH - PINCH ME 6G",
     "category": "belleza",
     "gender": "women",
@@ -29277,7 +29309,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-delineador-para-ojos-high-impact-easy-liquid-liner-black-67g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macm39h15_2-92a55ed7b6570c675717914569584084-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macm39h15_2-92a55ed7b6570c675717914569584084-480-0.webp"
   },
   {
     "name": "MAC RUBOR SHEERTONE BLUSH - PINCH ME 6G",
@@ -29293,7 +29325,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-delineador-para-ojos-quickliner-for-eyes-dark-chocolate-0-3g-cafe-oscuro.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macm39h15_2-92a55ed7b6570c675717914569584084-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macm39h15_2-92a55ed7b6570c675717914569584084-480-0.webp"
   },
   {
     "name": "MAC RUBOR SHEERTONE BLUSH - PINCH ME 6G",
@@ -29309,7 +29341,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-base-liquida-double-wear-maximum-cover-camouflage-makeup-for-face-and-body-spf-15-3w1-tawny-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macm39h15_2-92a55ed7b6570c675717914569584084-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macm39h15_2-92a55ed7b6570c675717914569584084-480-0.webp"
   },
   {
     "name": "MAC RUBOR SHEERTONE BLUSH - PINCH ME 6G",
@@ -29325,7 +29357,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-delineador-para-ojos-colour-excess-gel-pencil-eye-liner-glide-eor-die-35g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macm39h15_2-92a55ed7b6570c675717914569584084-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macm39h15_2-92a55ed7b6570c675717914569584084-480-0.webp"
   },
   {
     "name": "MAC RUBOR SHEERTONE BLUSH - PINCH ME 6G",
@@ -29341,7 +29373,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-rizador-de-pestanas-full-lash-curler-1pza.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macm39h15_2-92a55ed7b6570c675717914569584084-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macm39h15_2-92a55ed7b6570c675717914569584084-480-0.webp"
   },
   {
     "name": "MAC RUBOR SHEERTONE BLUSH - PINCH ME 6G",
@@ -29360,6 +29392,22 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macm39h15_3-da61b0272dca0696d717914569569995-480-0.webp"
   },
   {
+    "name": "MAC RUBOR POWDER BLUSH - PINK SWOON",
+    "category": "belleza",
+    "gender": "women",
+    "price": "$699",
+    "providerPrice": "$699",
+    "regularPrice": "$699",
+    "salePrice": "$699",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "compact",
+    "url": "https://ufra.com.mx/mac-lip-pencil-ruby-woo.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macm2206r_2-7082172fe040db8c0a17914537114963-480-0.webp"
+  },
+  {
     "name": "MAC SOMBRA DE OJOS EXTRA DIMENSION EYE SHADOW FATHOMS DEEP",
     "category": "belleza",
     "gender": "women",
@@ -29373,7 +29421,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-delineador-para-ojos-crayon-khol-carbon-black-1-05g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macmtcn38_2-c66e61f8d18e71a05917914522425930-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macmtcn38_2-c66e61f8d18e71a05917914522425930-480-0.webp"
   },
   {
     "name": "MAC SOMBRA DE OJOS EXTRA DIMENSION EYE SHADOW FATHOMS DEEP",
@@ -29389,7 +29437,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-paleta-de-sombras-4-colour-eyeshadow-palette-01-fairy-tale-nude-gradation-4-2g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macmtcn38_2-c66e61f8d18e71a05917914522425930-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macmtcn38_2-c66e61f8d18e71a05917914522425930-480-0.webp"
   },
   {
     "name": "MAC SOMBRA DE OJOS EXTRA DIMENSION EYE SHADOW FATHOMS DEEP",
@@ -29405,7 +29453,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clarins-paleta-de-sombras-4-colour-eyeshadow-palette-04-brown-sugar-gradation-4-2g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macmtcn38_2-c66e61f8d18e71a05917914522425930-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macmtcn38_2-c66e61f8d18e71a05917914522425930-480-0.webp"
   },
   {
     "name": "MAC SOMBRA DE OJOS EXTRA DIMENSION EYE SHADOW FATHOMS DEEP",
@@ -29421,7 +29469,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-sombra-de-ojos-extra-dimension.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macmtcn38_2-c66e61f8d18e71a05917914522425930-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macmtcn38_2-c66e61f8d18e71a05917914522425930-480-0.webp"
   },
   {
     "name": "MAC SOMBRA DE OJOS EXTRA DIMENSION EYE SHADOW FATHOMS DEEP",
@@ -29437,7 +29485,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-sombra-de-ojos-extra-dimension-eye-shadow-ready-to-party.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macmtcn38_2-c66e61f8d18e71a05917914522425930-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macmtcn38_2-c66e61f8d18e71a05917914522425930-480-0.webp"
   },
   {
     "name": "MAC SOMBRA DE OJOS EXTRA DIMENSION EYE SHADOW FATHOMS DEEP",
@@ -29453,7 +29501,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-sombra-de-ojos-maquillaje-extra-dimension.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macmtcn38_2-c66e61f8d18e71a05917914522425930-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macmtcn38_2-c66e61f8d18e71a05917914522425930-480-0.webp"
   },
   {
     "name": "MAC SOMBRA DE OJOS EXTRA DIMENSION EYE SHADOW READY TO PARTY",
@@ -29469,7 +29517,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-sombra-de-ojos-extra-dimension-eye-shadow-fathoms-deep.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macmtcn18_2-af7016334f4bd7b77117914522548147-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macmtcn18_2-af7016334f4bd7b77117914522548147-480-0.webp"
   },
   {
     "name": "MAC SOMBRA PARA OJOS DAZZLESHADOW EXTREME - DISCOTHEQUE 1.5G",
@@ -29491,33 +29539,33 @@ window.UFRA_PRODUCTS = [
     "name": "MAC SOMBRA PARA OJOS DAZZLESHADOW EXTREME - DISCOTHEQUE 1.5G",
     "category": "belleza",
     "gender": "women",
-    "price": "$720",
+    "price": "$900",
     "providerPrice": "$539",
-    "regularPrice": "$720",
-    "salePrice": "$720",
-    "profit": "$181",
-    "margin": "25.1%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "regularPrice": "$950",
+    "salePrice": "$900",
+    "profit": "$361",
+    "margin": "40.1%",
+    "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-balsamo-labial-chubby-stick-moisturizing-lip-colour-balm-05-chunky-cherry-3g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsjc009_2-998def5d798233990217914574486419-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsjc009_2-998def5d798233990217914574486419-480-0.webp"
   },
   {
     "name": "MAC SOMBRA PARA OJOS DAZZLESHADOW EXTREME - DISCOTHEQUE 1.5G",
     "category": "belleza",
     "gender": "women",
-    "price": "$720",
+    "price": "$900",
     "providerPrice": "$539",
-    "regularPrice": "$720",
-    "salePrice": "$720",
-    "profit": "$181",
-    "margin": "25.1%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "regularPrice": "$950",
+    "salePrice": "$900",
+    "profit": "$361",
+    "margin": "40.1%",
+    "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-balsamo-labial-chubby-stick-moisturizing-lip-colour-balm-07-super-strawberry-3g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsjc009_2-998def5d798233990217914574486419-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsjc009_2-998def5d798233990217914574486419-480-0.webp"
   },
   {
     "name": "MAC SOMBRA PARA OJOS DAZZLESHADOW EXTREME - DISCOTHEQUE 1.5G",
@@ -29533,7 +29581,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/clinique-rubor-cheek-pop-blush-peach-pop-3-5g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsjc009_2-998def5d798233990217914574486419-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsjc009_2-998def5d798233990217914574486419-480-0.webp"
   },
   {
     "name": "MAC SOMBRA PARA OJOS DAZZLESHADOW EXTREME - DISCOTHEQUE 1.5G",
@@ -29541,7 +29589,7 @@ window.UFRA_PRODUCTS = [
     "gender": "women",
     "price": "$900",
     "providerPrice": "$539",
-    "regularPrice": "$950",
+    "regularPrice": "$1,230",
     "salePrice": "$900",
     "profit": "$361",
     "margin": "40.1%",
@@ -29549,7 +29597,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-lapiz-para-cejas-the-brow-multitasker-3-in-1-dark-brunette-0-2g-25g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsjc009_2-998def5d798233990217914574486419-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsjc009_2-998def5d798233990217914574486419-480-0.webp"
   },
   {
     "name": "MAC SOMBRA PARA OJOS DAZZLESHADOW EXTREME - DISCOTHEQUE 1.5G",
@@ -29565,7 +29613,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-polvo-bronceador-bronze-goddess-powder-bronzer-light-21g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsjc009_2-998def5d798233990217914574486419-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsjc009_2-998def5d798233990217914574486419-480-0.webp"
   },
   {
     "name": "MAC SOMBRA PARA OJOS DAZZLESHADOW EXTREME - DISCOTHEQUE 1.5G",
@@ -29581,7 +29629,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-polvo-bronceador-bronze-goddess-powder-bronzer-medium-21g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsjc009_2-998def5d798233990217914574486419-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsjc009_2-998def5d798233990217914574486419-480-0.webp"
   },
   {
     "name": "MAC SOMBRA PARA OJOS DAZZLESHADOW EXTREME - DISCOTHEQUE 1.5G",
@@ -29597,23 +29645,23 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/estee-lauder-polvo-bronceador-bronze-goddess-powder-bronzer-medium-deep-21g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsjc009_2-998def5d798233990217914574486419-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsjc009_2-998def5d798233990217914574486419-480-0.webp"
   },
   {
     "name": "MAC SOMBRA PARA OJOS DAZZLESHADOW EXTREME - DISCOTHEQUE 1.5G",
     "category": "belleza",
     "gender": "women",
-    "price": "$889",
+    "price": "$900",
     "providerPrice": "$539",
-    "regularPrice": "$889",
-    "salePrice": "$889",
-    "profit": "$350",
-    "margin": "39.4%",
+    "regularPrice": "$950",
+    "salePrice": "$900",
+    "profit": "$361",
+    "margin": "40.1%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-base-de-maquillaje-studio-waterweight-spf-30-foundation-nw-20-30ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsjc009_2-998def5d798233990217914574486419-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsjc009_2-998def5d798233990217914574486419-480-0.webp"
   },
   {
     "name": "MAC SOMBRA PARA OJOS DAZZLESHADOW EXTREME - DISCOTHEQUE 1.5G",
@@ -29629,7 +29677,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-sombra-para-ojos-dazzleshadow-extreme-illuminaughty-1-5g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsjc009_2-998def5d798233990217914574486419-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsjc009_2-998def5d798233990217914574486419-480-0.webp"
   },
   {
     "name": "MAC SOMBRA PARA OJOS DAZZLESHADOW EXTREME - ILLUMINAUGHTY 1.5G",
@@ -29645,7 +29693,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "compact",
     "url": "https://ufra.com.mx/mac-sombra-para-ojos-dazzleshadow-extreme-discotheque-1-5g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/macsjc010_2-0f8bdc8e1b680c33bb17914574514882-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/macsjc010_2-0f8bdc8e1b680c33bb17914574514882-480-0.webp"
   },
   {
     "name": "MAC SOMBRA PARA OJOS DAZZLESHADOW EXTREME - INCINERATED 1.5G",
@@ -29825,6 +29873,22 @@ window.UFRA_PRODUCTS = [
   },
   {
     "name": "MON GUERLAIN 100ML EDP",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$3,640",
+    "providerPrice": "$3,640",
+    "regularPrice": "$3,640",
+    "salePrice": "$3,640",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/bvlgari-splendida-patchouli-tentation-100ml-edp-i0041116.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/g013140_2_1-f1b88bcebdef2e7c5d17914313632765-480-0.webp"
+  },
+  {
+    "name": "MON GUERLAIN 100ML EDP",
     "url": "https://ufra.com.mx/versace-eau-fraiche-extreme-100ml-edp-1300501010.html",
     "description": "",
     "shape": "bottle",
@@ -29885,7 +29949,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/montblanc-collection-patchouli-ink-125ml-edp-1c7l26a003.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/b0135001_2_2-8c0ab38cb7b828dabb17914319697403-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/b0135001_2_2-8c0ab38cb7b828dabb17914319697403-480-0.webp"
   },
   {
     "name": "MONTBLANC 75ML EDT",
@@ -29907,13 +29971,13 @@ window.UFRA_PRODUCTS = [
     "name": "MONTBLANC 75ML EDT",
     "category": "fragancias",
     "gender": "men",
-    "price": "$3,320",
+    "price": "$450",
     "providerPrice": "$1,990",
-    "regularPrice": "$3,590",
-    "salePrice": "$3,320",
-    "profit": "$1,330",
-    "margin": "40.1%",
-    "pricingStatus": "OK 35-45%",
+    "regularPrice": "$450",
+    "salePrice": "$450",
+    "profit": "$-1,540",
+    "margin": "-342.2%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/montblanc-legend-7-5ml-edt-discovery-set-mb008g29.html",
@@ -29933,7 +29997,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/montblanc-legend-red-200ml-edp-1c7l021a05.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/b0135001_2_2-8c0ab38cb7b828dabb17914319697403-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/b0135001_2_2-8c0ab38cb7b828dabb17914319697403-480-0.webp"
   },
   {
     "name": "MONTBLANC EXPLORER EXTREME 100ML PARFUM 1C7L028A01",
@@ -29950,54 +30014,6 @@ window.UFRA_PRODUCTS = [
     "margin": "",
     "pricingStatus": "SIN PRECIO PROVEEDOR",
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/1/c/1c7l028a01_2.jpg"
-  },
-  {
-    "name": "AZZARO CHROME PARFUM 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$2,400",
-    "providerPrice": "$2,400",
-    "regularPrice": "$2,400",
-    "salePrice": "$2,400",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/antonio-banderas-king-of-seduction-200ml-edt-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/le109000_2-a59a1bf2482ecd582617914564773216-480-0.webp"
-  },
-  {
-    "name": "BANDERAS KING OF SEDUCTION 200ML EDT",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$2,400",
-    "providerPrice": "$1,550",
-    "regularPrice": "$2,400",
-    "salePrice": "$2,400",
-    "profit": "$850",
-    "margin": "35.4%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/antonio-banderas-the-icon-attitude-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65196999_2-17d0435b1c8a7c396317914564754578-480-0.webp"
-  },
-  {
-    "name": "BANDERAS KING OF SEDUCTION 200ML EDT",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$2,400",
-    "providerPrice": "$1,550",
-    "regularPrice": "$2,400",
-    "salePrice": "$2,400",
-    "profit": "$850",
-    "margin": "35.4%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/lattafa-ramz-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65196999_2-17d0435b1c8a7c396317914564754578-480-0.webp"
   },
   {
     "name": "MONTBLANC EXPLORER PLATINUM 200ML EDP",
@@ -30045,7 +30061,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/armaf-club-de-nuit-parfum-intense-man-150ml-edp-13101.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6s32_2_1-0a28faad3732ce2a4417914320163976-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6s32_2_1-0a28faad3732ce2a4417914320163976-480-0.webp"
   },
   {
     "name": "MOSCHINO FRESH GOLD 100ML EDP",
@@ -30077,7 +30093,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/banderas-the-icon-elixir-100ml-edp-65196656.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6s32_2_1-0a28faad3732ce2a4417914320163976-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6s32_2_1-0a28faad3732ce2a4417914320163976-480-0.webp"
   },
   {
     "name": "MOSCHINO FRESH GOLD 100ML EDP",
@@ -30093,7 +30109,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/banderas-the-icon-splendid-100ml-edp-65198674.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6s32_2_1-0a28faad3732ce2a4417914320163976-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6s32_2_1-0a28faad3732ce2a4417914320163976-480-0.webp"
   },
   {
     "name": "MOSCHINO FRESH GOLD 100ML EDP",
@@ -30109,7 +30125,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/banderas-the-secret-100ml-edt-65035619.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6s32_2_1-0a28faad3732ce2a4417914320163976-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6s32_2_1-0a28faad3732ce2a4417914320163976-480-0.webp"
   },
   {
     "name": "MOSCHINO FRESH GOLD 100ML EDP",
@@ -30125,7 +30141,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/banderas-the-secret-200ml-edt-65082803.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6s32_2_1-0a28faad3732ce2a4417914320163976-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6s32_2_1-0a28faad3732ce2a4417914320163976-480-0.webp"
   },
   {
     "name": "MOSCHINO FRESH GOLD 100ML EDP",
@@ -30141,7 +30157,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/banderas-the-secret-absolu-100ml-edp-65200349.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6s32_2_1-0a28faad3732ce2a4417914320163976-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6s32_2_1-0a28faad3732ce2a4417914320163976-480-0.webp"
   },
   {
     "name": "MOSCHINO I LOVE LOVE 100ML EDT",
@@ -30173,7 +30189,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/tommy-hilfiger-tommy-impact-together-100ml-edt-1g6l061910.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6a32_2-62ecb11e13c727020d17914320043121-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6a32_2-62ecb11e13c727020d17914320043121-480-0.webp"
   },
   {
     "name": "MOSCHINO TOY 2 100ML EDP",
@@ -30189,7 +30205,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carlo-corinto-femme-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6v32_2-63dc8ae4020bbaa55a17914338717104-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6v32_2-63dc8ae4020bbaa55a17914338717104-480-0.webp"
   },
   {
     "name": "MOSCHINO TOY 2 100ML EDP",
@@ -30205,7 +30221,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carolina-herrera-good-girl-150ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6v32_2-63dc8ae4020bbaa55a17914338717104-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6v32_2-63dc8ae4020bbaa55a17914338717104-480-0.webp"
   },
   {
     "name": "MOSCHINO TOY 2 100ML EDP",
@@ -30221,7 +30237,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/kenzo-amour-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6v32_2-63dc8ae4020bbaa55a17914338717104-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6v32_2-63dc8ae4020bbaa55a17914338717104-480-0.webp"
   },
   {
     "name": "MOSCHINO TOY 2 100ML EDP",
@@ -30237,7 +30253,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/montblanc-legend-200ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6v32_2-63dc8ae4020bbaa55a17914338717104-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6v32_2-63dc8ae4020bbaa55a17914338717104-480-0.webp"
   },
   {
     "name": "MOSCHINO TOY 2 100ML EDP",
@@ -30253,7 +30269,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/perry-ellis-360-236ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6v32_2-63dc8ae4020bbaa55a17914338717104-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6v32_2-63dc8ae4020bbaa55a17914338717104-480-0.webp"
   },
   {
     "name": "MOSCHINO TOY 2 100ML EDP",
@@ -30269,7 +30285,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/perry-ellis-360-collection-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6v32_2-63dc8ae4020bbaa55a17914338717104-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6v32_2-63dc8ae4020bbaa55a17914338717104-480-0.webp"
   },
   {
     "name": "MOSCHINO TOY 2 GUMMY 100ML EDP 1261600332",
@@ -30317,7 +30333,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/mugler-angel-refill-bottle-100ml-edp-76420.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/280211_2-f46811b96cd5a1b45f17914328274237-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/280211_2-f46811b96cd5a1b45f17914328274237-480-0.webp"
   },
   {
     "name": "MUGLER ALIEN HYPERSENSE 90ML EDP REFILLABLE",
@@ -30334,54 +30350,6 @@ window.UFRA_PRODUCTS = [
     "shape": "bottle",
     "url": "https://ufra.com.mx/mugler-alien-hypersense-90ml-edp-refillable-le597400.html",
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/l/e/le597400_2.jpg"
-  },
-  {
-    "name": "SET JEAN PAUL GAULTIER CLASSIQUE 3PZS",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$3,900",
-    "providerPrice": "$3,300",
-    "regularPrice": "$3,900",
-    "salePrice": "$3,900",
-    "profit": "$600",
-    "margin": "15.4%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/armaf-club-de-nuit-woman-105ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65193311_1-7e73b0cdf39898169017914541250781-480-0.webp"
-  },
-  {
-    "name": "SET JEAN PAUL GAULTIER CLASSIQUE 3PZS",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$3,900",
-    "providerPrice": "$3,300",
-    "regularPrice": "$3,900",
-    "salePrice": "$3,900",
-    "profit": "$600",
-    "margin": "15.4%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/carolina-herrera-pasion-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65193311_1-7e73b0cdf39898169017914541250781-480-0.webp"
-  },
-  {
-    "name": "JEAN PAUL GAULTIER 125ML EDT",
-    "url": "https://ufra.com.mx/jean-paul-gaultier-le-male-elixir-parfum-125ml-edp-65189084.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$3,900",
-    "providerPrice": "$2,950",
-    "regularPrice": "$3,900",
-    "salePrice": "$3,900",
-    "profit": "$950",
-    "margin": "24.4%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/31753_2_4-1b9be259e832593a9817914316191928-480-0.webp"
   },
   {
     "name": "MUGLER ANGEL NOVA FRUITÉE 100ML EDP REFILLABLE",
@@ -30429,7 +30397,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/aspen-118ml-edc.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
   },
   {
     "name": "NAUTICA BLUE 100ML EDT",
@@ -30461,7 +30429,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/nautica-classic-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
   },
   {
     "name": "NAUTICA BLUE 100ML EDT",
@@ -30477,7 +30445,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/nautica-voyage-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
   },
   {
     "name": "NAUTICA BLUE 100ML EDT",
@@ -30493,7 +30461,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/nautica-voyage-heritage-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
   },
   {
     "name": "NAUTICA BLUE 100ML EDT",
@@ -30509,7 +30477,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/nautica-voyage-sport-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
   },
   {
     "name": "NAUTICA BLUE 100ML EDT",
@@ -30531,13 +30499,13 @@ window.UFRA_PRODUCTS = [
     "name": "NAUTICA BLUE 100ML EDT",
     "category": "fragancias",
     "gender": "women",
-    "price": "$1,400",
+    "price": "$1,150",
     "providerPrice": "$840",
-    "regularPrice": "$3,875",
-    "salePrice": "$1,400",
-    "profit": "$560",
-    "margin": "40.0%",
-    "pricingStatus": "OK 35-45%",
+    "regularPrice": "$1,150",
+    "salePrice": "$1,150",
+    "profit": "$310",
+    "margin": "27.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/oscar-de-la-renta-extraordinary-petale-90ml-edp-sprazy.html",
@@ -30547,13 +30515,13 @@ window.UFRA_PRODUCTS = [
     "name": "NAUTICA BLUE 100ML EDT",
     "category": "fragancias",
     "gender": "men",
-    "price": "$1,400",
+    "price": "$1,150",
     "providerPrice": "$840",
-    "regularPrice": "$3,875",
-    "salePrice": "$1,400",
-    "profit": "$560",
-    "margin": "40.0%",
-    "pricingStatus": "OK 35-45%",
+    "regularPrice": "$1,150",
+    "salePrice": "$1,150",
+    "profit": "$310",
+    "margin": "27.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/oscar-de-la-renta-pour-lui-90ml-edt.html",
@@ -30573,7 +30541,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/paco-rabanne-invictus-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
   },
   {
     "name": "NAUTICA BLUE 100ML EDT",
@@ -30589,7 +30557,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/parlux-animale-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
   },
   {
     "name": "NAUTICA BLUE 100ML EDT",
@@ -30605,7 +30573,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/parlux-animale-animale-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
   },
   {
     "name": "NAUTICA BLUE 100ML EDT",
@@ -30621,7 +30589,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/perry-ellis-360-collection-noir-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
   },
   {
     "name": "NAUTICA BLUE 100ML EDT",
@@ -30637,7 +30605,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/perry-ellis-360-100ml-edt-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
   },
   {
     "name": "NAUTICA BLUE 100ML EDT",
@@ -30653,7 +30621,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/perry-ellis-360-white-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
   },
   {
     "name": "NAUTICA BLUE 100ML EDT",
@@ -30669,7 +30637,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/perry-ellis-aqua-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
   },
   {
     "name": "NAUTICA BLUE 100ML EDT",
@@ -30685,7 +30653,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/perry-ellis-aqua-extreme-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
   },
   {
     "name": "NAUTICA BLUE 100ML EDT",
@@ -30701,7 +30669,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-one-million-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
   },
   {
     "name": "NAUTICA BLUE 100ML EDT",
@@ -30717,7 +30685,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-one-million-200ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
   },
   {
     "name": "NAUTICA BLUE 100ML EDT",
@@ -30733,7 +30701,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-pure-xs-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
   },
   {
     "name": "NAUTICA BLUE 100ML EDT",
@@ -30749,7 +30717,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-pure-xs-80ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
   },
   {
     "name": "NAUTICA BLUE 100ML EDT",
@@ -30765,7 +30733,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$560",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
   },
   {
     "name": "NAUTICA BLUE 100ML EDT",
@@ -30797,7 +30765,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$560",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
   },
   {
     "name": "NAUTICA BLUE 100ML EDT",
@@ -30829,7 +30797,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/victoria-s-secret-velvet-petals-250ml-body-mist-30664440.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/508027_2-c080e6b7db3438959517914320643653-480-0.webp"
   },
   {
     "name": "NAUTICA CLASSIC 100ML EDT 2 PZAS",
@@ -30861,7 +30829,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/nautica-blue-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6613600_2-50d909729bef2c45fe17914321053756-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6613600_2-50d909729bef2c45fe17914321053756-480-0.webp"
   },
   {
     "name": "NAUTICA VOYAGE SPORT 100ML EDT",
@@ -30877,7 +30845,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/banderas-her-golden-secret-80ml-edt-65144392.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/5878_2-c68e8e6a3b2a2d2ae517914322113306-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/5878_2-c68e8e6a3b2a2d2ae517914322113306-480-0.webp"
   },
   {
     "name": "NAUTICA VOYAGE SPORT 100ML EDT 2 PZAS",
@@ -31005,7 +30973,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ferrioni-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65182276_2_1-79de89b284ab7f168017914430640265-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65182276_2_1-79de89b284ab7f168017914430640265-480-0.webp"
   },
   {
     "name": "NINA RICCI NINA 80ML EDT REFILLABLE",
@@ -31021,7 +30989,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/shakira-dance-midnight-muse-80ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65182276_2_1-79de89b284ab7f168017914430640265-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65182276_2_1-79de89b284ab7f168017914430640265-480-0.webp"
   },
   {
     "name": "NINA RICCI VENUS 80ML EDP SET 65220933",
@@ -31171,17 +31139,65 @@ window.UFRA_PRODUCTS = [
     "name": "ORIENTICA XO XCLUSIF OUD ROUGE 60ML EDP",
     "category": "fragancias",
     "gender": "men",
-    "price": "$4,250",
+    "price": "$4,440",
     "providerPrice": "$3,100",
-    "regularPrice": "$4,250",
-    "salePrice": "$4,250",
-    "profit": "$1,150",
-    "margin": "27.1%",
+    "regularPrice": "$4,440",
+    "salePrice": "$4,440",
+    "profit": "$1,340",
+    "margin": "30.2%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/set-orientica-luxury-collection-royal-amber-4pzs-1.html",
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ofs5777_2_1-db5520811748c5b07b17914531889945-480-0.webp"
+  },
+  {
+    "name": "ORIENTICA XO XCLUSIF OUD ROUGE 60ML EDP",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$3,390",
+    "providerPrice": "$3,240",
+    "regularPrice": "$3,390",
+    "salePrice": "$3,390",
+    "profit": "$150",
+    "margin": "4.4%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/lattafa-asad-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ofs5777_2_1-db5520811748c5b07b17914531889945-480-0.webp"
+  },
+  {
+    "name": "ORIENTICA XO XCLUSIF OUD ROUGE 60ML EDP",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$3,390",
+    "providerPrice": "$3,240",
+    "regularPrice": "$3,390",
+    "salePrice": "$3,390",
+    "profit": "$150",
+    "margin": "4.4%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/orientica-xo-xclusif-oud-sport-60ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ofs5777_2_1-db5520811748c5b07b17914531889945-480-0.webp"
+  },
+  {
+    "name": "ORIENTICA XO XCLUSIF OUD SPORT 60ML EDP",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$3,390",
+    "providerPrice": "$3,390",
+    "regularPrice": "$3,390",
+    "salePrice": "$3,390",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/orientica-xo-xclusif-oud-rouge-60ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/ofs5774_2_1-96f4e87303360880c217914532093454-480-0.webp"
   },
   {
     "name": "OSCAR DE LA RENTA BELLA BOUQUET 100ML EDP",
@@ -31341,7 +31357,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$190",
     "margin": "39.6%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/196941_2-03f9464603d342fb9e17914273946718-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/196941_2-03f9464603d342fb9e17914273946718-480-0.webp"
   },
   {
     "name": "PARIS HILTON BODY MIST 236ML",
@@ -31357,7 +31373,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/paris-hilton-iconic-100ml-edp-1446089405.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/196941_2-03f9464603d342fb9e17914273946718-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/196941_2-03f9464603d342fb9e17914273946718-480-0.webp"
   },
   {
     "name": "PARIS HILTON BODY MIST 236ML",
@@ -31373,7 +31389,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/sabrina-carpenter-caramel-dream-236ml-body-mist-67572.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/196941_2-03f9464603d342fb9e17914273946718-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/196941_2-03f9464603d342fb9e17914273946718-480-0.webp"
   },
   {
     "name": "PARIS HILTON BODY MIST 236ML",
@@ -31389,7 +31405,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/sabrina-carpenter-cherry-baby-236ml-body-mist-67748.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/196941_2-03f9464603d342fb9e17914273946718-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/196941_2-03f9464603d342fb9e17914273946718-480-0.webp"
   },
   {
     "name": "PARIS HILTON BODY MIST 236ML",
@@ -31405,7 +31421,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/paris-hilton-gold-rush-100ml-edp-set.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/196941_2-03f9464603d342fb9e17914273946718-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/196941_2-03f9464603d342fb9e17914273946718-480-0.webp"
   },
   {
     "name": "PARIS HILTON BODY MIST 236ML",
@@ -31421,7 +31437,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/paris-hilton-platinum-rush-100ml-edp-set.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/196941_2-03f9464603d342fb9e17914273946718-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/196941_2-03f9464603d342fb9e17914273946718-480-0.webp"
   },
   {
     "name": "PARIS HILTON BODY MIST 236ML",
@@ -31437,7 +31453,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/paris-hilton-ruby-rush-100ml-edp-set.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/196941_2-03f9464603d342fb9e17914273946718-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/196941_2-03f9464603d342fb9e17914273946718-480-0.webp"
   },
   {
     "name": "PARIS HILTON BODY MIST 236ML",
@@ -31453,7 +31469,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/victoria-s-secret-aqua-kiss-250ml-body-mist-30664436.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/196941_2-03f9464603d342fb9e17914273946718-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/196941_2-03f9464603d342fb9e17914273946718-480-0.webp"
   },
   {
     "name": "PARIS HILTON BODY MIST 236ML",
@@ -31469,7 +31485,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/victoria-s-secret-coconut-passion-250ml-body-mist-30664435.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/196941_2-03f9464603d342fb9e17914273946718-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/196941_2-03f9464603d342fb9e17914273946718-480-0.webp"
   },
   {
     "name": "PARIS HILTON BODY MIST 236ML",
@@ -31477,7 +31493,7 @@ window.UFRA_PRODUCTS = [
     "gender": "women",
     "price": "$480",
     "providerPrice": "$290",
-    "regularPrice": "$4,700",
+    "regularPrice": "$4,400",
     "salePrice": "$480",
     "profit": "$190",
     "margin": "39.6%",
@@ -31485,7 +31501,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/viktor-rolf-flowerbomb-extreme-100ml-edp-le417500.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/196941_2-03f9464603d342fb9e17914273946718-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/196941_2-03f9464603d342fb9e17914273946718-480-0.webp"
   },
   {
     "name": "PARIS HILTON CAN CAN 100ML EDP",
@@ -31501,7 +31517,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-fitch-authentic-100ml-edt-16601.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/151430376_2_4-e149bcd0a224c9ab5d17914324230291-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/151430376_2_4-e149bcd0a224c9ab5d17914324230291-480-0.webp"
   },
   {
     "name": "PARIS HILTON CAN CAN 100ML EDP",
@@ -31517,7 +31533,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/armaf-club-de-nuit-man-105ml-edt-15159.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/151430376_2_4-e149bcd0a224c9ab5d17914324230291-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/151430376_2_4-e149bcd0a224c9ab5d17914324230291-480-0.webp"
   },
   {
     "name": "PARIS HILTON CAN CAN 100ML EDP",
@@ -31549,7 +31565,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/armaf-odyssey-aoud-100ml-edp-16614.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/151430376_2_4-e149bcd0a224c9ab5d17914324230291-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/151430376_2_4-e149bcd0a224c9ab5d17914324230291-480-0.webp"
   },
   {
     "name": "PARIS HILTON CAN CAN 100ML EDP",
@@ -31565,19 +31581,19 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/armaf-odyssey-tyrant-100ml-edp-16073.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/151430376_2_4-e149bcd0a224c9ab5d17914324230291-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/151430376_2_4-e149bcd0a224c9ab5d17914324230291-480-0.webp"
   },
   {
     "name": "PARIS HILTON CAN CAN 100ML EDP",
     "category": "fragancias",
     "gender": "women",
-    "price": "$3,320",
+    "price": "$1,250",
     "providerPrice": "$1,990",
-    "regularPrice": "$3,760",
-    "salePrice": "$3,320",
-    "profit": "$1,330",
-    "margin": "40.1%",
-    "pricingStatus": "OK 35-45%",
+    "regularPrice": "$1,250",
+    "salePrice": "$1,250",
+    "profit": "$-740",
+    "margin": "-59.2%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lattafa-asad-bourbon-100ml-edp-34036.html",
@@ -31597,7 +31613,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/lattafa-hala-100ml-edp-73809.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/151430376_2_4-e149bcd0a224c9ab5d17914324230291-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/151430376_2_4-e149bcd0a224c9ab5d17914324230291-480-0.webp"
   },
   {
     "name": "PARIS HILTON CAN CAN 100ML EDP",
@@ -31606,12 +31622,12 @@ window.UFRA_PRODUCTS = [
     "shape": "bottle",
     "category": "fragancias",
     "gender": "unisex",
-    "price": "$1,125",
+    "price": "$1,250",
     "providerPrice": "$1,990",
-    "regularPrice": "$1,125",
-    "salePrice": "$1,125",
-    "profit": "$-865",
-    "margin": "-76.9%",
+    "regularPrice": "$1,250",
+    "salePrice": "$1,250",
+    "profit": "$-740",
+    "margin": "-59.2%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/151430376_2_4-e149bcd0a224c9ab5d17914324230291-480-0.webp"
   },
@@ -31629,7 +31645,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ari-by-ariana-grande-236ml-body-mist-arglb152bm.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/198502_1_1-e6b83dab4f048fc81b17914273995547-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/198502_1_1-e6b83dab4f048fc81b17914273995547-480-0.webp"
   },
   {
     "name": "PARIS HILTON CAN CAN BODY MIST 236ML",
@@ -31645,7 +31661,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ariana-grande-cloud-body-mist-236ml-arg4lb182bm.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/198502_1_1-e6b83dab4f048fc81b17914273995547-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/198502_1_1-e6b83dab4f048fc81b17914273995547-480-0.webp"
   },
   {
     "name": "PARIS HILTON CAN CAN BODY MIST 236ML",
@@ -31661,7 +31677,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ariana-grande-moonlight-body-mist-236ml-arg3lb182bm.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/198502_1_1-e6b83dab4f048fc81b17914273995547-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/198502_1_1-e6b83dab4f048fc81b17914273995547-480-0.webp"
   },
   {
     "name": "PARIS HILTON CAN CAN BODY MIST 236ML",
@@ -31677,7 +31693,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$190",
     "margin": "39.6%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/198502_1_1-e6b83dab4f048fc81b17914273995547-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/198502_1_1-e6b83dab4f048fc81b17914273995547-480-0.webp"
   },
   {
     "name": "PARIS HILTON CAN CAN BODY MIST 236ML",
@@ -31693,7 +31709,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ariana-grande-thank-u-next-236ml-body-mist-arg5lb202bm.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/198502_1_1-e6b83dab4f048fc81b17914273995547-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/198502_1_1-e6b83dab4f048fc81b17914273995547-480-0.webp"
   },
   {
     "name": "PARIS HILTON CAN CAN BODY MIST 236ML",
@@ -31709,7 +31725,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/victoria-s-secret-amber-romance-250ml-body-mist-30664437.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/198502_1_1-e6b83dab4f048fc81b17914273995547-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/198502_1_1-e6b83dab4f048fc81b17914273995547-480-0.webp"
   },
   {
     "name": "PARIS HILTON CAN CAN BURLESQUE 100ML EDP",
@@ -31725,7 +31741,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-fitch-authentic-night-men-100ml-edt-16802.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/130669876_2-edb9f994a2ebfb8ee117914324172181-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/130669876_2-edb9f994a2ebfb8ee117914324172181-480-0.webp"
   },
   {
     "name": "PERFUMERIA NICHO",
@@ -31789,7 +31805,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/moschino-toy-2-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/23101276_2-b8073943fcee376b8917914339384931-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/23101276_2-b8073943fcee376b8917914339384931-480-0.webp"
   },
   {
     "name": "PERRY ELLIS 360° COLLECTION ROSE 100ML EDP",
@@ -31917,7 +31933,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$910",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/2552_2_1-bd8873f70050952c2c17914325323565-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/2552_2_1-bd8873f70050952c2c17914325323565-480-0.webp"
   },
   {
     "name": "PERRY ELLIS 360º RED 100ML EDT",
@@ -32013,7 +32029,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/antonio-banderas-the-secret-temptation-200ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6552_2-ebc0ca582d6cfc9ad417914326864106-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6552_2-ebc0ca582d6cfc9ad417914326864106-480-0.webp"
   },
   {
     "name": "PERRY ELLIS RESERVE 100ML EDT",
@@ -32029,7 +32045,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carolina-herrera-212-200ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6552_2-ebc0ca582d6cfc9ad417914326864106-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6552_2-ebc0ca582d6cfc9ad417914326864106-480-0.webp"
   },
   {
     "name": "PERRY ELLIS RESERVE 100ML EDT",
@@ -32045,7 +32061,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/paco-rabanne-black-xs-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6552_2-ebc0ca582d6cfc9ad417914326864106-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6552_2-ebc0ca582d6cfc9ad417914326864106-480-0.webp"
   },
   {
     "name": "PERRY ELLIS RESERVE 100ML EDT",
@@ -32061,7 +32077,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/perry-ellis-360-black-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6552_2-ebc0ca582d6cfc9ad417914326864106-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6552_2-ebc0ca582d6cfc9ad417914326864106-480-0.webp"
   },
   {
     "name": "PERRY ELLIS RESERVE 100ML EDT",
@@ -32077,7 +32093,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/perry-ellis-pure-blue-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6552_2-ebc0ca582d6cfc9ad417914326864106-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6552_2-ebc0ca582d6cfc9ad417914326864106-480-0.webp"
   },
   {
     "name": "PERRY ELLIS RESERVE 100ML EDT",
@@ -32093,7 +32109,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-polo-red-125ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/6552_2-ebc0ca582d6cfc9ad417914326864106-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/6552_2-ebc0ca582d6cfc9ad417914326864106-480-0.webp"
   },
   {
     "name": "PI GIVENCHY 100ML EDT",
@@ -32381,7 +32397,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$320",
     "margin": "9.1%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/0065037262_2_1-db040b3afce066d1e917914322892488-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/0065037262_2_1-db040b3afce066d1e917914322892488-480-0.webp"
   },
   {
     "name": "RABANNE LADY MILLION 80ML EDP",
@@ -32413,7 +32429,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$470",
     "margin": "12.8%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/0065037262_2_1-db040b3afce066d1e917914322892488-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/0065037262_2_1-db040b3afce066d1e917914322892488-480-0.webp"
   },
   {
     "name": "RABANNE LADY MILLION 80ML EDP SET",
@@ -32557,7 +32573,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-invictus-victory-absolu-200ml-edp-65215211.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/0068451301_5-70940020fb8bc1b44917914323317592-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/0068451301_5-70940020fb8bc1b44917914323317592-480-0.webp"
   },
   {
     "name": "RABANNE ONE MILLION 100ML EDT",
@@ -32573,7 +32589,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-olympea-absolu-80ml-edp-65215203.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/0068451301_5-70940020fb8bc1b44917914323317592-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/0068451301_5-70940020fb8bc1b44917914323317592-480-0.webp"
   },
   {
     "name": "RABANNE ONE MILLION 100ML EDT",
@@ -32589,7 +32605,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-one-million-gold-elixir-200ml-edp-65215778.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/0068451301_5-70940020fb8bc1b44917914323317592-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/0068451301_5-70940020fb8bc1b44917914323317592-480-0.webp"
   },
   {
     "name": "RABANNE ONE MILLION 100ML EDT",
@@ -32605,7 +32621,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-one-million-royal-200ml-edp-65190441.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/0068451301_5-70940020fb8bc1b44917914323317592-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/0068451301_5-70940020fb8bc1b44917914323317592-480-0.webp"
   },
   {
     "name": "RABANNE ONE MILLION 100ML EDT SET",
@@ -32653,7 +32669,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-one-million-gold-intense-200ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65200311_2-dad9a2525f7055f42c17914588657436-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65200311_2-dad9a2525f7055f42c17914588657436-480-0.webp"
   },
   {
     "name": "RABANNE ONE MILLION GOLD INTENSE 100ML EDP",
@@ -32669,7 +32685,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-polo-67-125ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65200311_2-dad9a2525f7055f42c17914588657436-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65200311_2-dad9a2525f7055f42c17914588657436-480-0.webp"
   },
   {
     "name": "RABANNE ONE MILLION GOLD INTENSE 100ML EDP",
@@ -32685,7 +32701,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-polo-red-parfum-125ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65200311_2-dad9a2525f7055f42c17914588657436-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65200311_2-dad9a2525f7055f42c17914588657436-480-0.webp"
   },
   {
     "name": "RABANNE ONE MILLION GOLD INTENSE 100ML EDP",
@@ -32701,7 +32717,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-polo-red-parfum-200ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65200311_2-dad9a2525f7055f42c17914588657436-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65200311_2-dad9a2525f7055f42c17914588657436-480-0.webp"
   },
   {
     "name": "RABANNE ONE MILLION GOLD INTENSE 100ML EDP",
@@ -32717,7 +32733,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-ralphs-club-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65200311_2-dad9a2525f7055f42c17914588657436-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65200311_2-dad9a2525f7055f42c17914588657436-480-0.webp"
   },
   {
     "name": "RABANNE ONE MILLION GOLD INTENSE 100ML EDP",
@@ -32733,7 +32749,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-ralphs-club-150ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65200311_2-dad9a2525f7055f42c17914588657436-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65200311_2-dad9a2525f7055f42c17914588657436-480-0.webp"
   },
   {
     "name": "RABANNE ONE MILLION GOLD INTENSE 100ML EDP",
@@ -32749,7 +32765,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-ralphs-club-elixir-75ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65200311_2-dad9a2525f7055f42c17914588657436-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65200311_2-dad9a2525f7055f42c17914588657436-480-0.webp"
   },
   {
     "name": "RABANNE ONE MILLION GOLD INTENSE 100ML EDP",
@@ -32765,7 +32781,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-ralphs-club-parfum-150ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65200311_2-dad9a2525f7055f42c17914588657436-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65200311_2-dad9a2525f7055f42c17914588657436-480-0.webp"
   },
   {
     "name": "RABANNE ONE MILLION GOLD INTENSE 100ML EDP",
@@ -32781,7 +32797,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/set-ralph-lauren-ralphs-club-parfum-2pzs.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65200311_2-dad9a2525f7055f42c17914588657436-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65200311_2-dad9a2525f7055f42c17914588657436-480-0.webp"
   },
   {
     "name": "RABANNE ONE MILLION GOLD INTENSE 100ML EDP",
@@ -32813,7 +32829,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-one-million-gold-intense-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65200312_2-3ce97751c5b8a0649e17914588708083-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65200312_2-3ce97751c5b8a0649e17914588708083-480-0.webp"
   },
   {
     "name": "RABANNE PHANTOM 100ML PARFUM SET 65240016",
@@ -32845,7 +32861,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-phantom-intense-refillable-150ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65200224_2-7f258203318e02281817914567308366-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65200224_2-7f258203318e02281817914567308366-480-0.webp"
   },
   {
     "name": "RABANNE PHANTOM INTENSE 100ML EDP SET",
@@ -32877,7 +32893,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/bharara-king-parfum-100ml-edp-refillable.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65200225_2-e4c1c27154b9c2072b17914567285648-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65200225_2-e4c1c27154b9c2072b17914567285648-480-0.webp"
   },
   {
     "name": "RABANNE PHANTOM INTENSE REFILLABLE 150ML EDP",
@@ -32893,7 +32909,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/cuba-authentic-citrus-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65200225_2-e4c1c27154b9c2072b17914567285648-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65200225_2-e4c1c27154b9c2072b17914567285648-480-0.webp"
   },
   {
     "name": "RABANNE PHANTOM INTENSE REFILLABLE 150ML EDP",
@@ -32909,7 +32925,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/cuba-fierce-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65200225_2-e4c1c27154b9c2072b17914567285648-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65200225_2-e4c1c27154b9c2072b17914567285648-480-0.webp"
   },
   {
     "name": "RABANNE PHANTOM INTENSE REFILLABLE 150ML EDP",
@@ -32925,7 +32941,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/dolce-and-gabbana-the-one-intense-100ml-edp-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65200225_2-e4c1c27154b9c2072b17914567285648-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65200225_2-e4c1c27154b9c2072b17914567285648-480-0.webp"
   },
   {
     "name": "RABANNE PHANTOM INTENSE REFILLABLE 150ML EDP",
@@ -32941,7 +32957,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-man-gold-75ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65200225_2-e4c1c27154b9c2072b17914567285648-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65200225_2-e4c1c27154b9c2072b17914567285648-480-0.webp"
   },
   {
     "name": "RABANNE PHANTOM INTENSE REFILLABLE 150ML EDP",
@@ -32957,7 +32973,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/orientica-le-motif-imperial-gold-85ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65200225_2-e4c1c27154b9c2072b17914567285648-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65200225_2-e4c1c27154b9c2072b17914567285648-480-0.webp"
   },
   {
     "name": "RABANNE PHANTOM INTENSE REFILLABLE 150ML EDP",
@@ -32973,7 +32989,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-phantom-intense-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65200225_2-e4c1c27154b9c2072b17914567285648-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65200225_2-e4c1c27154b9c2072b17914567285648-480-0.webp"
   },
   {
     "name": "RABANNE PHANTOM INTENSE REFILLABLE 150ML EDP",
@@ -32989,18 +33005,18 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/set-mini-cuba-latino-4pzs.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65200225_2-e4c1c27154b9c2072b17914567285648-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65200225_2-e4c1c27154b9c2072b17914567285648-480-0.webp"
   },
   {
     "name": "RABANNE PHANTOM INTENSE REFILLABLE 150ML EDP",
     "category": "fragancias",
     "gender": "men",
-    "price": "$4,485",
+    "price": "$570",
     "providerPrice": "$3,630",
-    "regularPrice": "$4,485",
-    "salePrice": "$4,485",
-    "profit": "$855",
-    "margin": "19.1%",
+    "regularPrice": "$570",
+    "salePrice": "$570",
+    "profit": "$-3,060",
+    "margin": "-536.8%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
@@ -33046,13 +33062,13 @@ window.UFRA_PRODUCTS = [
     "shape": "bottle",
     "category": "fragancias",
     "gender": "unisex",
-    "price": "$330",
+    "price": "$175",
     "providerPrice": "$200",
-    "regularPrice": "$2,750",
-    "salePrice": "$330",
-    "profit": "$130",
-    "margin": "39.4%",
-    "pricingStatus": "OK 35-45%",
+    "regularPrice": "$175",
+    "salePrice": "$175",
+    "profit": "$-25",
+    "margin": "-14.3%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/264864_1-d03ed4a5013af90b7b17914511735299-480-0.webp"
   },
   {
@@ -33069,7 +33085,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carolina-herrera-ch-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/fr224220023_2-7394f0d845c239ba2e17914494676807-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/fr224220023_2-7394f0d845c239ba2e17914494676807-480-0.webp"
   },
   {
     "name": "RACHELLE LOVELY NIGHT BODY MIST 236ML",
@@ -33085,7 +33101,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/dolce-and-gabbana-100ml-edp-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/fr224220023_2-7394f0d845c239ba2e17914494676807-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/fr224220023_2-7394f0d845c239ba2e17914494676807-480-0.webp"
   },
   {
     "name": "RACHELLE LOVELY NIGHT BODY MIST 236ML",
@@ -33101,7 +33117,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guerlain-samsara-75ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/fr224220023_2-7394f0d845c239ba2e17914494676807-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/fr224220023_2-7394f0d845c239ba2e17914494676807-480-0.webp"
   },
   {
     "name": "RACHELLE LOVELY NIGHT BODY MIST 236ML",
@@ -33117,7 +33133,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/mon-guerlain-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/fr224220023_2-7394f0d845c239ba2e17914494676807-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/fr224220023_2-7394f0d845c239ba2e17914494676807-480-0.webp"
   },
   {
     "name": "RACHELLE LOVELY NIGHT BODY MIST 236ML",
@@ -33341,7 +33357,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/perry-ellis-reserve-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/s09621_2-13ad2704c45d84ff9817914327140819-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/s09621_2-13ad2704c45d84ff9817914327140819-480-0.webp"
   },
   {
     "name": "RALPH LAUREN POLO RED 200ML EDT",
@@ -33357,7 +33373,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/abercrombie-fitch-first-instinct-100ml-edt-16310.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/s1376306_2_1-d0ef961e329111fe0617914435842660-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/s1376306_2_1-d0ef961e329111fe0617914435842660-480-0.webp"
   },
   {
     "name": "RALPH LAUREN POLO RED 200ML EDT",
@@ -33373,7 +33389,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/antonio-banderas-power-force-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/s1376306_2_1-d0ef961e329111fe0617914435842660-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/s1376306_2_1-d0ef961e329111fe0617914435842660-480-0.webp"
   },
   {
     "name": "RALPH LAUREN POLO RED 200ML EDT",
@@ -33389,7 +33405,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ferrioni-electric-vibes-men-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/s1376306_2_1-d0ef961e329111fe0617914435842660-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/s1376306_2_1-d0ef961e329111fe0617914435842660-480-0.webp"
   },
   {
     "name": "RALPH LAUREN POLO RED 200ML EDT",
@@ -33405,7 +33421,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/ralph-lauren-polo-red-200ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/s1376306_2_1-d0ef961e329111fe0617914435842660-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/s1376306_2_1-d0ef961e329111fe0617914435842660-480-0.webp"
   },
   {
     "name": "RALPH LAUREN POLO RED 200ML EDT",
@@ -33421,7 +33437,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/tommy-impact-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/s1376306_2_1-d0ef961e329111fe0617914435842660-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/s1376306_2_1-d0ef961e329111fe0617914435842660-480-0.webp"
   },
   {
     "name": "RALPH LAUREN POLO RED 200ML EDT",
@@ -33437,7 +33453,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/tommy-impact-spark-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/s1376306_2_1-d0ef961e329111fe0617914435842660-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/s1376306_2_1-d0ef961e329111fe0617914435842660-480-0.webp"
   },
   {
     "name": "RALPH LAUREN POLO SPORT 125ML EDT",
@@ -33661,7 +33677,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/rabanne-pacollection-genius-me-62ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/58150_2-6e83c443a60fb63f6b17914577362582-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/58150_2-6e83c443a60fb63f6b17914577362582-480-0.webp"
   },
   {
     "name": "SALVATORE FERRAGAMO GENTIL SUONO 100ML EDP",
@@ -33677,7 +33693,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/salvatore-ferragamo-bianco-di-carrara-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/58150_2-6e83c443a60fb63f6b17914577362582-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/58150_2-6e83c443a60fb63f6b17914577362582-480-0.webp"
   },
   {
     "name": "SALVATORE FERRAGAMO GENTIL SUONO 100ML EDP",
@@ -33693,7 +33709,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/salvatore-ferragamo-la-commedia-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/58150_2-6e83c443a60fb63f6b17914577362582-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/58150_2-6e83c443a60fb63f6b17914577362582-480-0.webp"
   },
   {
     "name": "SALVATORE FERRAGAMO GENTIL SUONO 100ML EDP",
@@ -33709,7 +33725,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/salvatore-ferragamo-la-corte-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/58150_2-6e83c443a60fb63f6b17914577362582-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/58150_2-6e83c443a60fb63f6b17914577362582-480-0.webp"
   },
   {
     "name": "SALVATORE FERRAGAMO GENTIL SUONO 100ML EDP",
@@ -33725,7 +33741,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/salvatore-ferragamo-punta-ala-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/58150_2-6e83c443a60fb63f6b17914577362582-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/58150_2-6e83c443a60fb63f6b17914577362582-480-0.webp"
   },
   {
     "name": "SALVATORE FERRAGAMO GENTIL SUONO 100ML EDP",
@@ -33741,7 +33757,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/salvatore-ferragamo-rinascimento-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/58150_2-6e83c443a60fb63f6b17914577362582-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/58150_2-6e83c443a60fb63f6b17914577362582-480-0.webp"
   },
   {
     "name": "SALVATORE FERRAGAMO GENTIL SUONO 100ML EDP",
@@ -33757,7 +33773,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/salvatore-ferragamo-terra-rossa-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/58150_2-6e83c443a60fb63f6b17914577362582-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/58150_2-6e83c443a60fb63f6b17914577362582-480-0.webp"
   },
   {
     "name": "SALVATORE FERRAGAMO GENTIL SUONO 100ML EDP",
@@ -33773,7 +33789,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/salvatore-ferragamo-vendemmia-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/58150_2-6e83c443a60fb63f6b17914577362582-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/58150_2-6e83c443a60fb63f6b17914577362582-480-0.webp"
   },
   {
     "name": "SALVATORE FERRAGAMO GENTIL SUONO 100ML EDP",
@@ -33789,23 +33805,23 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/salvatore-ferragamo-viola-essenziale-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/58150_2-6e83c443a60fb63f6b17914577362582-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/58150_2-6e83c443a60fb63f6b17914577362582-480-0.webp"
   },
   {
     "name": "SALVATORE FERRAGAMO GENTIL SUONO 100ML EDP",
     "category": "fragancias",
     "gender": "men",
-    "price": "$4,430",
+    "price": "$4,440",
     "providerPrice": "$4,430",
-    "regularPrice": "$4,430",
-    "salePrice": "$4,430",
-    "profit": "$0",
-    "margin": "0.0%",
+    "regularPrice": "$4,440",
+    "salePrice": "$4,440",
+    "profit": "$10",
+    "margin": "0.2%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/set-orientica-luxury-collection-velvet-gold-4pzs.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/58150_2-6e83c443a60fb63f6b17914577362582-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/58150_2-6e83c443a60fb63f6b17914577362582-480-0.webp"
   },
   {
     "name": "SALVATORE FERRAGAMO LA COMMEDIA 100ML EDP",
@@ -33821,7 +33837,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/salvatore-ferragamo-gentil-suono-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/58704_2-1ced976f01efb11a4917914577461229-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/58704_2-1ced976f01efb11a4917914577461229-480-0.webp"
   },
   {
     "name": "SALVATORE FERRAGAMO POUR FEMME 100ML EDP",
@@ -34416,20 +34432,20 @@ window.UFRA_PRODUCTS = [
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/3/2/32105_1_1.jpg"
   },
   {
-    "name": "SET CUBA GOLD 3PZS 100ML EDT | DESODORANTE 200ML | AFTER SHAVE 100ML",
+    "name": "SET CUBA ROYAL 3PZS 100ML EDT | DESODORANTE 200ML | AFTER SHAVE 100ML",
     "category": "fragancias",
     "gender": "men",
-    "price": "$1,330",
-    "providerPrice": "$800",
+    "price": "$1,240",
+    "providerPrice": "$745",
     "regularPrice": "$1,990",
-    "salePrice": "$1,330",
-    "profit": "$530",
-    "margin": "39.8%",
+    "salePrice": "$1,240",
+    "profit": "$495",
+    "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/tous-man-sport-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/32105_1_1-2f629a52e60199000717914334477372-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/1708402_1_1-82f77a572044756e2417914334501680-480-0.webp"
   },
   {
     "name": "SET CUBA GOLD 4PZS",
@@ -34723,6 +34739,38 @@ window.UFRA_PRODUCTS = [
     "name": "SET JEAN PAUL GAULTIER CLASSIQUE 3PZS",
     "category": "fragancias",
     "gender": "women",
+    "price": "$3,900",
+    "providerPrice": "$3,300",
+    "regularPrice": "$3,900",
+    "salePrice": "$3,900",
+    "profit": "$600",
+    "margin": "15.4%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/armaf-club-de-nuit-woman-105ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65193311_1-7e73b0cdf39898169017914541250781-480-0.webp"
+  },
+  {
+    "name": "SET JEAN PAUL GAULTIER CLASSIQUE 3PZS",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$3,900",
+    "providerPrice": "$3,300",
+    "regularPrice": "$3,900",
+    "salePrice": "$3,900",
+    "profit": "$600",
+    "margin": "15.4%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/carolina-herrera-pasion-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65193311_1-7e73b0cdf39898169017914541250781-480-0.webp"
+  },
+  {
+    "name": "SET JEAN PAUL GAULTIER CLASSIQUE 3PZS",
+    "category": "fragancias",
+    "gender": "women",
     "price": "$1,675",
     "providerPrice": "$3,300",
     "regularPrice": "$1,675",
@@ -34832,70 +34880,6 @@ window.UFRA_PRODUCTS = [
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/6/5/65159489_1.jpg"
   },
   {
-    "name": "ORIENTICA XO XCLUSIF OUD ROUGE 60ML EDP",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$3,250",
-    "providerPrice": "$3,100",
-    "regularPrice": "$3,250",
-    "salePrice": "$3,250",
-    "profit": "$150",
-    "margin": "4.6%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/lattafa-asad-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ofs5777_2_1-db5520811748c5b07b17914531889945-480-0.webp"
-  },
-  {
-    "name": "BRITNEY SPEARS FANTASY 100ML EDP",
-    "url": "https://ufra.com.mx/lattafa-khamrah-100ml-edp-73719.html",
-    "description": "",
-    "shape": "bottle",
-    "category": "fragancias",
-    "gender": "unisex",
-    "price": "$2,490",
-    "providerPrice": "$1,495",
-    "regularPrice": "$3,250",
-    "salePrice": "$2,490",
-    "profit": "$995",
-    "margin": "40.0%",
-    "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/bstf40003_2-9638e95674d033c7cc17914303362784-480-0.webp"
-  },
-  {
-    "name": "ORIENTICA XO XCLUSIF OUD SPORT 60ML EDP",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$3,250",
-    "providerPrice": "$3,250",
-    "regularPrice": "$3,250",
-    "salePrice": "$3,250",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/orientica-xo-xclusif-oud-rouge-60ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ofs5774_2_1-96f4e87303360880c217914532093454-480-0.webp"
-  },
-  {
-    "name": "ORIENTICA XO XCLUSIF OUD ROUGE 60ML EDP",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$3,250",
-    "providerPrice": "$3,100",
-    "regularPrice": "$3,250",
-    "salePrice": "$3,250",
-    "profit": "$150",
-    "margin": "4.6%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/orientica-xo-xclusif-oud-sport-60ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/ofs5777_2_1-db5520811748c5b07b17914531889945-480-0.webp"
-  },
-  {
     "name": "SET ORIENTICA LUXURY COLLECTION ROYAL AMBER 4PZS",
     "category": "fragancias",
     "gender": "men",
@@ -34960,6 +34944,22 @@ window.UFRA_PRODUCTS = [
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/t/m/tm11174_2.jpg"
   },
   {
+    "name": "SET RALPH LAUREN RALPH'S CLUB PARFUM 2PZS",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$4,300",
+    "providerPrice": "$3,700",
+    "regularPrice": "$4,300",
+    "salePrice": "$4,300",
+    "profit": "$600",
+    "margin": "14.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/dkny-100-ml-edp-spray.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/s5916001_2-435a6484dee6dd278b17914588884649-480-0.webp"
+  },
+  {
     "name": "SET SALVATORE FERRAGAMO SIGNORINA RIBELLE 100ML EDP",
     "category": "fragancias",
     "gender": "women",
@@ -34992,134 +34992,6 @@ window.UFRA_PRODUCTS = [
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/6/5/65228806_1.jpg"
   },
   {
-    "name": "SHAKIRA ROCK 80ML EDT",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$1,750",
-    "providerPrice": "$1,050",
-    "regularPrice": "$3,800",
-    "salePrice": "$1,750",
-    "profit": "$700",
-    "margin": "40.0%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/animale-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65085230_2-8ac10d653818c578f917914328157311-480-0.webp"
-  },
-  {
-    "name": "SHAKIRA ROCK 80ML EDT",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,750",
-    "providerPrice": "$1,050",
-    "regularPrice": "$3,800",
-    "salePrice": "$1,750",
-    "profit": "$700",
-    "margin": "40.0%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/calvin-klein-in-2u-150ml-edt-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65085230_2-8ac10d653818c578f917914328157311-480-0.webp"
-  },
-  {
-    "name": "SHAKIRA ROCK 80ML EDT",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,750",
-    "providerPrice": "$1,050",
-    "regularPrice": "$3,800",
-    "salePrice": "$1,750",
-    "profit": "$700",
-    "margin": "40.0%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/perry-ellis-18-236ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65085230_2-8ac10d653818c578f917914328157311-480-0.webp"
-  },
-  {
-    "name": "SHAKIRA ROCK 80ML EDT",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,750",
-    "providerPrice": "$1,050",
-    "regularPrice": "$3,800",
-    "salePrice": "$1,750",
-    "profit": "$700",
-    "margin": "40.0%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/perry-ellis-360-coral-236ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65085230_2-8ac10d653818c578f917914328157311-480-0.webp"
-  },
-  {
-    "name": "SHAKIRA ROCK 80ML EDT",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$1,750",
-    "providerPrice": "$1,050",
-    "regularPrice": "$3,800",
-    "salePrice": "$1,750",
-    "profit": "$700",
-    "margin": "40.0%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/perry-ellis-love-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65085230_2-8ac10d653818c578f917914328157311-480-0.webp"
-  },
-  {
-    "name": "SHAKIRA ROCK 80ML EDT",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$1,750",
-    "providerPrice": "$1,050",
-    "regularPrice": "$3,800",
-    "salePrice": "$1,750",
-    "profit": "$700",
-    "margin": "40.0%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/perry-ellis-perry-18-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65085230_2-8ac10d653818c578f917914328157311-480-0.webp"
-  },
-  {
-    "name": "SHAKIRA ROCK 80ML EDT",
-    "category": "fragancias",
-    "gender": "women",
-    "price": "$1,750",
-    "providerPrice": "$1,050",
-    "regularPrice": "$3,800",
-    "salePrice": "$1,750",
-    "profit": "$700",
-    "margin": "40.0%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/perry-ellis-perry-18-sensual-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65085230_2-8ac10d653818c578f917914328157311-480-0.webp"
-  },
-  {
-    "name": "SHAKIRA ROCK 80ML EDT",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$1,750",
-    "providerPrice": "$1,050",
-    "regularPrice": "$3,800",
-    "salePrice": "$1,750",
-    "profit": "$700",
-    "margin": "40.0%",
-    "pricingStatus": "OK 35-45%",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/revlon-charlie-blue-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65085230_2-8ac10d653818c578f917914328157311-480-0.webp"
-  },
-  {
     "name": "SHAKIRA DANCE DIAMONDS 80ML EDT",
     "category": "fragancias",
     "gender": "men",
@@ -35136,22 +35008,6 @@ window.UFRA_PRODUCTS = [
     "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65117545_5_1-d0e482679bc4c9793317914328005734-480-0.webp"
   },
   {
-    "name": "VERSACE DYLAN BLUE POUR FEMME 100ML EDP",
-    "category": "fragancias",
-    "gender": "men",
-    "price": "$3,800",
-    "providerPrice": "$3,800",
-    "regularPrice": "$3,800",
-    "salePrice": "$3,800",
-    "profit": "$0",
-    "margin": "0.0%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
-    "description": "",
-    "shape": "bottle",
-    "url": "https://ufra.com.mx/shakira-rock-80ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/702032_2_4-934cba6774d89e7d7b17914329153887-480-0.webp"
-  },
-  {
     "name": "SHAKIRA DANCE MIDNIGHT MUSE 80ML EDT",
     "category": "fragancias",
     "gender": "men",
@@ -35165,7 +35021,135 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/nina-ricci-nina-80ml-edt-refillable.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/65177265_2-e0e11009e171d3fcce17914430876955-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65177265_2-e0e11009e171d3fcce17914430876955-480-0.webp"
+  },
+  {
+    "name": "SHAKIRA ROCK 80ML EDT",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$1,750",
+    "providerPrice": "$1,050",
+    "regularPrice": "$3,800",
+    "salePrice": "$1,750",
+    "profit": "$700",
+    "margin": "40.0%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/animale-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65085230_2-8ac10d653818c578f917914328157311-480-0.webp"
+  },
+  {
+    "name": "SHAKIRA ROCK 80ML EDT",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,750",
+    "providerPrice": "$1,050",
+    "regularPrice": "$3,800",
+    "salePrice": "$1,750",
+    "profit": "$700",
+    "margin": "40.0%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/calvin-klein-in-2u-150ml-edt-1.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65085230_2-8ac10d653818c578f917914328157311-480-0.webp"
+  },
+  {
+    "name": "SHAKIRA ROCK 80ML EDT",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,750",
+    "providerPrice": "$1,050",
+    "regularPrice": "$3,800",
+    "salePrice": "$1,750",
+    "profit": "$700",
+    "margin": "40.0%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/perry-ellis-18-236ml-body-mist.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65085230_2-8ac10d653818c578f917914328157311-480-0.webp"
+  },
+  {
+    "name": "SHAKIRA ROCK 80ML EDT",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,750",
+    "providerPrice": "$1,050",
+    "regularPrice": "$3,800",
+    "salePrice": "$1,750",
+    "profit": "$700",
+    "margin": "40.0%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/perry-ellis-360-coral-236ml-body-mist.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65085230_2-8ac10d653818c578f917914328157311-480-0.webp"
+  },
+  {
+    "name": "SHAKIRA ROCK 80ML EDT",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$1,750",
+    "providerPrice": "$1,050",
+    "regularPrice": "$3,800",
+    "salePrice": "$1,750",
+    "profit": "$700",
+    "margin": "40.0%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/perry-ellis-love-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65085230_2-8ac10d653818c578f917914328157311-480-0.webp"
+  },
+  {
+    "name": "SHAKIRA ROCK 80ML EDT",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$1,750",
+    "providerPrice": "$1,050",
+    "regularPrice": "$3,800",
+    "salePrice": "$1,750",
+    "profit": "$700",
+    "margin": "40.0%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/perry-ellis-perry-18-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65085230_2-8ac10d653818c578f917914328157311-480-0.webp"
+  },
+  {
+    "name": "SHAKIRA ROCK 80ML EDT",
+    "category": "fragancias",
+    "gender": "women",
+    "price": "$1,750",
+    "providerPrice": "$1,050",
+    "regularPrice": "$3,800",
+    "salePrice": "$1,750",
+    "profit": "$700",
+    "margin": "40.0%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/perry-ellis-perry-18-sensual-100ml-edp.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65085230_2-8ac10d653818c578f917914328157311-480-0.webp"
+  },
+  {
+    "name": "SHAKIRA ROCK 80ML EDT",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$1,750",
+    "providerPrice": "$1,050",
+    "regularPrice": "$3,800",
+    "salePrice": "$1,750",
+    "profit": "$700",
+    "margin": "40.0%",
+    "pricingStatus": "OK 35-45%",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/revlon-charlie-blue-100ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/65085230_2-8ac10d653818c578f917914328157311-480-0.webp"
   },
   {
     "name": "SHAKIRA ROCK 80ML EDT",
@@ -35277,7 +35261,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/grandeur-tubbees-berry-blast-50ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/04-741061_2-506819f788dbe43fde17914331088976-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/04-741061_2-506819f788dbe43fde17914331088976-480-0.webp"
   },
   {
     "name": "TOUS BABY 100ML EDC",
@@ -35293,23 +35277,23 @@ window.UFRA_PRODUCTS = [
     "profit": "$1,000",
     "margin": "40.0%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/04-741061_2-506819f788dbe43fde17914331088976-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/04-741061_2-506819f788dbe43fde17914331088976-480-0.webp"
   },
   {
     "name": "TOUS MAN SPORT 100ML EDT",
     "category": "fragancias",
     "gender": "men",
-    "price": "$1,550",
+    "price": "$1,665",
     "providerPrice": "$1,275",
-    "regularPrice": "$1,550",
-    "salePrice": "$1,550",
-    "profit": "$275",
-    "margin": "17.7%",
+    "regularPrice": "$1,665",
+    "salePrice": "$1,665",
+    "profit": "$390",
+    "margin": "23.4%",
     "pricingStatus": "BAJO: TOPE PRECIO LISTA",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/banderas-the-icon-splendid-100ml-edp-set.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
   },
   {
     "name": "TOUS MAN SPORT 100ML EDT",
@@ -35325,7 +35309,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/set-antonio-banderas-the-secret-temptation-men-20-years-2pzs-100ml-edt-after-shave-75ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
   },
   {
     "name": "TOUS MAN SPORT 100ML EDT",
@@ -35341,23 +35325,23 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/set-antonio-banderas-the-secret-temptation-2pzs-100ml-edt-after-shave-75ml.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
   },
   {
     "name": "TOUS MAN SPORT 100ML EDT",
     "category": "fragancias",
     "gender": "men",
-    "price": "$1,665",
+    "price": "$1,990",
     "providerPrice": "$1,275",
-    "regularPrice": "$1,665",
-    "salePrice": "$1,665",
-    "profit": "$390",
-    "margin": "23.4%",
-    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "regularPrice": "$1,990",
+    "salePrice": "$1,990",
+    "profit": "$715",
+    "margin": "35.9%",
+    "pricingStatus": "OK 35-45%",
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/calvin-klein-in-2u-150ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
   },
   {
     "name": "TOUS MAN SPORT 100ML EDT",
@@ -35373,7 +35357,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guerlain-lhomme-ideal-lintense-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
   },
   {
     "name": "TOUS MAN SPORT 100ML EDT",
@@ -35389,7 +35373,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$845",
     "margin": "39.9%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
   },
   {
     "name": "TOUS MAN SPORT 100ML EDT",
@@ -35405,7 +35389,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/montblanc-explorer-100ml-edp.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
   },
   {
     "name": "TOUS MAN SPORT 100ML EDT",
@@ -35421,7 +35405,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/set-perry-ellis-360-very-blue-4pzs-100ml-edt-shower-gel-90ml-desodorante-200ml-7-5ml-edt-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
   },
   {
     "name": "TOUS MAN SPORT 100ML EDT",
@@ -35437,7 +35421,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/perry-ellis-360-very-blue-men-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
   },
   {
     "name": "TOUS MAN SPORT 100ML EDT",
@@ -35453,7 +35437,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/perry-ellis-perry-18-100ml-edt.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
   },
   {
     "name": "TOUS MAN SPORT 100ML EDT",
@@ -35469,7 +35453,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/carolina-herrera-ch-men-insignia-leather-100ml-edp-set.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
   },
   {
     "name": "TOUS MAN SPORT 100ML EDT",
@@ -35485,7 +35469,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/set-paris-hilton-men-4-pz-100ml-edt-body-lotion-90ml-7-5ml-edt-desodorante-stick-78g.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/781071_6-a94a01bd72b06e250417914333909706-480-0.webp"
   },
   {
     "name": "TOUS MAN SPRITZ 100ML EDT",
@@ -35517,7 +35501,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-sexy-skin-metallique-champagne-250ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/26140_2-c052db89cdf02948a117914589466289-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/26140_2-c052db89cdf02948a117914589466289-480-0.webp"
   },
   {
     "name": "VALENTINO DONNA BORN IN ROMA YELLOW DREAM FOR HER 100ML EDP",
@@ -35533,7 +35517,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-sexy-skin-metallique-martini-250ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/26140_2-c052db89cdf02948a117914589466289-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/26140_2-c052db89cdf02948a117914589466289-480-0.webp"
   },
   {
     "name": "VALENTINO DONNA BORN IN ROMA YELLOW DREAM FOR HER 100ML EDP",
@@ -35549,7 +35533,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-sexy-skin-metallique-mojito-250ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/26140_2-c052db89cdf02948a117914589466289-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/26140_2-c052db89cdf02948a117914589466289-480-0.webp"
   },
   {
     "name": "VALENTINO DONNA BORN IN ROMA YELLOW DREAM FOR HER 100ML EDP",
@@ -35565,7 +35549,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/guess-sexy-skin-metallique-rose-250ml-body-mist.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/26140_2-c052db89cdf02948a117914589466289-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/26140_2-c052db89cdf02948a117914589466289-480-0.webp"
   },
   {
     "name": "VALENTINO DONNA BORN IN ROMA YELLOW DREAM FOR HER 100ML EDP",
@@ -35581,7 +35565,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/loewe-esencia-100ml-edt-4.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/26140_2-c052db89cdf02948a117914589466289-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/26140_2-c052db89cdf02948a117914589466289-480-0.webp"
   },
   {
     "name": "VALENTINO DONNA BORN IN ROMA YELLOW DREAM FOR HER 100ML EDP",
@@ -35597,7 +35581,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/loewe-solo-ella-100ml-edp-1.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/26140_2-c052db89cdf02948a117914589466289-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/26140_2-c052db89cdf02948a117914589466289-480-0.webp"
   },
   {
     "name": "VALENTINO DONNA BORN IN ROMA YELLOW DREAM FOR HER 100ML EDP",
@@ -35645,7 +35629,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/cuba-black-100ml-edt-set-736110.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/26075_6-9bda050ffe8c0411dc17914328712748-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/26075_6-9bda050ffe8c0411dc17914328712748-480-0.webp"
   },
   {
     "name": "VERSACE BLUE JEANS 75ML EDT",
@@ -35661,7 +35645,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/grandeur-tubbees-blueberry-sorbet-50ml-edp-p5690.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/26075_6-9bda050ffe8c0411dc17914328712748-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/26075_6-9bda050ffe8c0411dc17914328712748-480-0.webp"
   },
   {
     "name": "VERSACE BLUE JEANS 75ML EDT",
@@ -35693,7 +35677,7 @@ window.UFRA_PRODUCTS = [
     "profit": "$490",
     "margin": "40.2%",
     "pricingStatus": "OK 35-45%",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/26075_6-9bda050ffe8c0411dc17914328712748-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/26075_6-9bda050ffe8c0411dc17914328712748-480-0.webp"
   },
   {
     "name": "VERSACE BLUE JEANS 75ML EDT",
@@ -35709,7 +35693,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/versace-dylan-blue-pour-homme-200ml-edt-1300721012.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/26075_6-9bda050ffe8c0411dc17914328712748-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/26075_6-9bda050ffe8c0411dc17914328712748-480-0.webp"
   },
   {
     "name": "VERSACE BLUE JEANS 75ML EDT",
@@ -35725,7 +35709,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/versace-eros-200ml-edp-1300740111.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/26075_6-9bda050ffe8c0411dc17914328712748-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/26075_6-9bda050ffe8c0411dc17914328712748-480-0.webp"
   },
   {
     "name": "VERSACE BLUE JEANS 75ML EDT",
@@ -35741,7 +35725,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/versace-eros-200ml-edt-1300740011.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/26075_6-9bda050ffe8c0411dc17914328712748-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/26075_6-9bda050ffe8c0411dc17914328712748-480-0.webp"
   },
   {
     "name": "VERSACE BLUE JEANS 75ML EDT",
@@ -35757,7 +35741,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/versace-eros-energy-100ml-edp1300742010.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/26075_6-9bda050ffe8c0411dc17914328712748-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/26075_6-9bda050ffe8c0411dc17914328712748-480-0.webp"
   },
   {
     "name": "VERSACE BLUE JEANS 75ML EDT",
@@ -35838,6 +35822,22 @@ window.UFRA_PRODUCTS = [
     "shape": "bottle",
     "url": "https://ufra.com.mx/versace-dylan-blue-100ml-edt.html",
     "image": "https://ufra.com.mx/media/catalog/product/cache/ee76532a7456f8cf6cbb794ab46d0dbd/1/3/1300721010_6_1.jpg"
+  },
+  {
+    "name": "VERSACE DYLAN BLUE POUR FEMME 100ML EDP",
+    "category": "fragancias",
+    "gender": "men",
+    "price": "$3,800",
+    "providerPrice": "$3,800",
+    "regularPrice": "$3,800",
+    "salePrice": "$3,800",
+    "profit": "$0",
+    "margin": "0.0%",
+    "pricingStatus": "BAJO: TOPE PRECIO LISTA",
+    "description": "",
+    "shape": "bottle",
+    "url": "https://ufra.com.mx/shakira-rock-80ml-edt.html",
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/702032_2_4-934cba6774d89e7d7b17914329153887-480-0.webp"
   },
   {
     "name": "VERSACE DYLAN BLUE POUR FEMME 100ML EDP",
@@ -36333,7 +36333,7 @@ window.UFRA_PRODUCTS = [
     "description": "",
     "shape": "bottle",
     "url": "https://ufra.com.mx/yves-saint-laurent-black-opium-glitter-90ml-edp-le929400.html",
-    "image": "https://dcdn-us.mitiendanube.com/stores/008/228/574/products/117582_2-0735556e1beb5873e917914523017988-480-0.webp"
+    "image": "https://acdn-us.mitiendanube.com/stores/008/228/574/products/117582_2-0735556e1beb5873e917914523017988-480-0.webp"
   },
   {
     "name": "YVES SAINT LAURENT LIBRE 90ML EDT",
